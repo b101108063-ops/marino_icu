@@ -8,8 +8,8 @@
 
 ## 進度總覽
 
-- ✅ 已完成：**40 / 53 章**
-- ⬜ 待做：**13 章**（另有 Ch54 Appendices 尚未收錄）
+- ✅ 已完成：**44 / 53 章**
+- ⬜ 待做：**9 章**（另有 Ch54 Appendices 尚未收錄）
 
 ## 章節狀態
 
@@ -18,8 +18,8 @@
 | 01 | Vascular Access Primer | ⬜ 待做 | 第 4 組（原約 63%） |
 | 02 | Central Venous Access | ✅ | PR #5 |
 | 03 | The Indwelling Vascular Catheter | ⬜ 待做 | 第 4 組（原約 51%） |
-| 04 | Alimentary Prophylaxis | ⬜ 待做 | **第 2 組・下一批**（原約 39%） |
-| 05 | Venous Thromboprophylaxis | ⬜ 待做 | **第 2 組・下一批**（原約 39%） |
+| 04 | Alimentary Prophylaxis | ✅ | PR #14 |
+| 05 | Venous Thromboprophylaxis | ✅ | PR #14 |
 | 06 | Analgesia and Sedation in the ICU | ✅ | PR #8 |
 | 07 | Oximetry and Capnography | ✅ | PR #7 |
 | 08 | The Pulmonary Artery Catheter | ✅ | PR #7 |
@@ -28,21 +28,21 @@
 | 11 | Fluid Management | ✅ | PR #5 |
 | 12 | Anemia and Red Blood Cell Transfusions | ✅ | PR #5 |
 | 13 | Platelets and Plasma | ⬜ 待做 | 第 4 組（原約 51%） |
-| 14 | Approaches to Clinical Shock | ⬜ 待做 | **第 2 組・下一批**（原約 40%） |
-| 15 | Hemorrhagic Shock | ⬜ 待做 | **第 2 組・下一批**（原約 35%） |
+| 14 | Approaches to Clinical Shock | ✅ | PR #14 |
+| 15 | Hemorrhagic Shock | ✅ | PR #14 |
 | 16 | Cardiogenic Shock | ✅ | PR #8 |
 | 17 | Inflammatory Shock Syndromes | ✅ | PR #9 |
 | 18 | Acute Heart Failure(s) | ✅ | PR #4 |
 | 19 | Tachyarrhythmias | ✅ | PR #9 |
 | 20 | Acute Coronary Syndromes | ✅ | PR #4 |
-| 21 | Cardiac Arrest | ⬜ 待做 | 第 2 組（原約 35%） |
+| 21 | Cardiac Arrest | ⬜ 待做 | **第 2 組・下一批**（原約 35%） |
 | 22 | Acute Pulmonary Embolism | ✅ | PR #4 |
 | 23 | Asthma and COPD in the ICU | ✅ | PR #4 |
-| 24 | Acute Respiratory Distress Syndrome | ⬜ 待做 | 第 2 組（原約 41%） |
+| 24 | Acute Respiratory Distress Syndrome | ⬜ 待做 | **第 2 組・下一批**（原約 41%） |
 | 25 | Oxygen Inhalation | ✅ | PR #3 |
-| 26 | Noninvasive Ventilation | ⬜ 待做 | 第 2 組（原約 34%） |
+| 26 | Noninvasive Ventilation | ⬜ 待做 | **第 2 組・下一批**（原約 34%） |
 | 27 | Conventional Mechanical Ventilation | ✅ | PR #5 |
-| 28 | The Ventilator-Dependent Patient | ⬜ 待做 | 第 2 組（原約 42%） |
+| 28 | The Ventilator-Dependent Patient | ⬜ 待做 | **第 2 組・下一批**（原約 42%） |
 | 29 | Ventilator-Associated Pneumonia | ✅ | PR #4 |
 | 30 | Discontinuing Mechanical Ventilation | ✅ | PR #4 |
 | 31 | Acid-Base Analysis | ✅ | PR #11 |
@@ -75,7 +75,7 @@
 ## 剩餘工作順序
 
 1. ~~**第 1 組**（筆記太薄，12 章）~~：✅ 全部完成（PR #11、#12、#13）
-2. **第 2 組**（中等份量，12 章）：**CH04、05、14、15（下一批）** → CH21、24、26、28 → CH33、40、51、53
+2. **第 2 組**（中等份量，剩 8 章）：~~CH04、05、14、15~~（PR #14）→ **CH21、24、26、28（下一批）** → CH33、40、51、53
 3. **第 4 組**（份量 50–65%，但仍是舊格式，3 章）：CH01、03、13
 4. 視需要補 Ch54 Appendices
 
