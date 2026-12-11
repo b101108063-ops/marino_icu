@@ -4,161 +4,244 @@ specialty: "Critical Care Medicine"
 weight: 7
 chapter: "CH07"
 title: "Oximetry and Capnography"
+format: "精讀筆記"
 ---
 
-> The killing vice of a young doctor is intellectual laziness.  
-> — Sir William Osler
+## Chapter 7: Oximetry and Capnography（精讀筆記）
 
-## Introduction
+> 本頁是依原書第 7 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 7.x）供對照原書使用。
 
-光學技術的引入，用於非侵入性且持續監測血液中的 **oxyhemoglobin** 飽和度（**oximetry**）以及呼出氣體中的二氧化碳（**capnography**）濃度，是重症監護監測自加護病房問世以來最有用的創新。儘管 **pulse oximetry** 和 **capnography** 無所不在且前景可期，但證據顯示，人們對這些技術的了解遠遠不夠令人滿意。
+**本章主軸**：Marino 認為 pulse oximetry 與 capnography 是 ICU 問世以來最有用的監測創新——前者被提議為「第五生命徵象」，後者是程序鎮靜的安全工具與 CPR 的預後指標。但臨床人員對它們的了解常常不夠。本章分別談兩者的原理與應用，包括 venous oximetry、dual oximetry 與 PaCO₂–PETCO₂ 差。
 
----
+## 導讀摘要
 
-## Oximetry: Methodology
+- Oximetry 原理：不同型態的 Hb 吸收光譜不同；**660 nm（紅光）**HbO₂ 吸收少於 Hb，**940 nm（紅外光）**相反
+- **Pulse oximetry**：只分析脈動（收縮期）部分 → 聚焦在動脈血
+- **前額探頭**（反射式）：較不受周邊血管收縮影響；要用**彈性頭帶**減少靜脈脈動干擾
+- 一般 pulse oximeter **偵測不到 COHb、metHb** → CO 中毒與 methemoglobinemia 時 **SpO₂ 高估 SaO₂** → 送動脈血做 **CO-oximetry**
+- SpO₂ 準確度：單次 3–4%、連續 2–3%；**深色皮膚高估更多**（1–3%），未偵測到的低血氧較常見
+- SpO₂ 目標：一般 **90–94%**、高碳酸血症呼吸衰竭 **88–92%**；變化 3–4% 才有意義
+- **SvO₂ = 1 − VO₂/DO₂**；正常 70–75%；變化 **> 5% 且持續 > 10 分鐘**才有意義
+- ScvO₂ 休克時高於 SvO₂；單次可差 10%，**看趨勢**
+- **Dual oximetry（SpO₂ − SvO₂）**：> 25% DO₂ 相對下降；**≥ 50% 有氧代謝受威脅**（也可作為輸血指標）
+- Capnogram 四期：phase II 上升緩慢 → 肺泡死腔增加（如 COPD）
+- **程序鎮靜**：PETCO₂ 上升比 SpO₂ 下降更早 → 建議所有程序鎮靜都監測
+- **插管確認**：CO₂ 偵測是標準（緊急插管約每 18 次就有 1 次未察覺的食道插管）；心跳停止時可能偵測不到 CO₂
+- PETCO₂ 變化與 **CO 變化**相關；**CPR 20 分鐘後 PETCO₂ ≤ 10 mm Hg** → ROSC 不太可能
+- **PaCO₂ − PETCO₂ 差增加**反映死腔通氣增加
 
-### 血紅蛋白的光吸收特性（Light Absorption by Hemoglobin）
-
-Hemoglobin 參與化學反應時會改變其結構構型，每種構型都有獨特的光吸收特徵。有四種不同的形式具有臨床意義：
-
-- **Oxygenated hemoglobin (HbO₂)：** 較有效吸收紅外光
-- **Deoxygenated hemoglobin (Hb)：** 較有效吸收紅光
-- **Methemoglobin (metHb)：** 對兩種波長的吸收程度相近
-- **Carboxyhemoglobin (COHb)：** 光吸收特性類似 oxygenated hemoglobin
-
-臨床上利用兩種波長的光（**660 nm** 和 **940 nm**）來區分 oxygenated 與 **deoxygenated hemoglobin**。
-
-### 血氧飽和度監測儀（Pulse Oximetry）
-
-當光束穿過搏動的 artery 時，arterial blood volume 的相位變化會造成穿透光束強度的搏動性變化。將分析限定在收縮期部分，可將焦點置於 arterial blood，減少來自靜脈血和其他組織的誤差。
-
-Fingertip probe 內含兩個發光二極體（LED），發射波長 **660 nm** 和 **940 nm** 的單色光。這些光線穿過手指後由光偵測器接收。**Pulse oximeter** saturation（SpO₂）的計算公式為：
-
-$$\text{SpO}_2 = \frac{\text{HbO}_2}{\text{Hb} + \text{HbO}_2} \times 100$$
-
-### 額頭式血氧飽和度監測（Forehead Pulse Oximetry）
-
-額頭是理想位置，因為 arterial circulation 較不容易發生血管收縮，優於手指动脉。不同於 fingertip **oximetry**（穿透式），額頭 **oximetry** 採用**反射式**光偵測。臨床上使用彈性頭帶來減少靜脈搏動的干擾。
-
-### 一氧化碳血氧飽和度儀（CO-Oximetry）
-
-標準 **pulse oximeter** 無法偵測 **carboxyhemoglobin** 或 **methemoglobin**。這需要稱為「**CO-oximeter**」的設備所提供之額外波長，可產生多達 **8 種波長**的光線。
-
-### 準確度（Accuracy）
-
-單次 SpO₂ 測量的準確度為 **3–4%**，連續測量為 **2–3%**。SpO₂ 通常高於 arterial O₂ saturation（**SaO₂**）。在深色皮膚色素沉著的人中，差異更大。
+| 關鍵數值 | 內容 |
+|---|---|
+| Pulse oximetry 波長 | 660 nm、940 nm |
+| COHb + metHb 正常 | < 5% 總 Hb |
+| SpO₂ 準確度 | 單次 3–4%、連續 2–3% |
+| 未偵測低血氧（SaO₂ < 88% 但 SpO₂ ≥ 92%） | 黑人 6.9%、西裔 6.0%、白人與亞裔 4.9% |
+| SpO₂ 目標 | 90–94%；高碳酸血症 88–92% |
+| Oximetry 導管更新 | 每 5 秒 |
+| PA oximetry 導管準確度 | 1–2% |
+| SvO₂ 有意義變化 | > 5% 且 > 10 分鐘 |
+| Dual oximetry | 正常 ~25%；≥ 50% 有氧代謝受威脅 |
+| 緊急插管未察覺食道插管 | 約 1/18 |
+| CPR 預後 | 20 分鐘後 PETCO₂ ≤ 10 mm Hg → ROSC 不太可能 |
 
 ---
 
-## Oximetry: Applications
+### 一、Oximetry：原理
 
-### 目標 SpO₂
+#### Hb 的吸光特性（Figure 7.1）
 
-- 大多數患者的目標 SpO₂ 為 **90–94%**
-- 有 **hypercapnic respiratory failure** 的患者為 **88–92%**
-- SpO₂ 變化 **3–4%** 即視為具有臨床意義
+- **Spectrophotometry**：分子吸收特定波長的光；用於辨識 Hb 型態即 **oximetry**
+- 四種 Hb：**HbO₂、Hb（deoxy）、metHb、COHb**，吸光型態各不相同
 
-### 靜脈血氧監測（Venous Oximetry）
+| 波長 | 吸光較多 |
+|---|---|
+| **660 nm（紅光）** | **Hb** > HbO₂（所以氧合血看起來更紅） |
+| **940 nm（紅外光）** | **HbO₂** > Hb |
 
-Oxymetry 可測量肺动脉（**mixed venous blood**）或上腔靜脈（central venous blood）抽取的靜脈血 O₂ saturation。專用 **oximetry** 導管內含光纖束，從尖端發射兩種波長的光線。
+→ 用這兩個波長即可區分 HbO₂ 與 Hb。
 
-### 靜脈 O₂ Saturation
+#### 早期 oximetry
 
-靜脈 O₂ saturation（**SvO₂**）反映 systemic O₂ delivery（DO₂）與 O₂ consumption（VO₂）之間的平衡：
+- 1940 年代用於偵測戰鬥機飛行員低血氧，以紅光/紅外光穿過耳垂
+- 兩大缺點：
+  1. 光穿透受 Hb 以外因素影響（皮膚色素、組織厚度）
+  2. **無法區分動脈與靜脈 Hb**
+- → 直到 1970 年代 pulse oximetry 出現才被接受
 
-$$\text{SvO}_2 = 1 - \frac{\text{VO}_2}{\text{DO}_2}$$
+#### Pulse oximetry
 
-- **正常 SvO₂：70–75%**
-- SvO₂ 下降表示 O₂ delivery 低於 consumption
+**原理（Figure 7.2）**
+- 光穿過脈動的動脈時，收縮期動脈血量增加 → 透光度下降，形成 **photoplethysmogram**
+- **只分析收縮期脈動部分（A/B）** → 聚焦在動脈血，排除靜脈等非脈動成分
 
-### 中心靜脈 O₂ Saturation（ScvO₂）
+**指尖探頭（Figure 7.3）**
+- 一側兩個 LED 發出 660 nm 與 940 nm 光，對側 photodetector 接收
+- 收縮期透光強度分別代表 Hb（660 nm）與 HbO₂（940 nm）
 
-由 central venous **oximetry** 導管測得的 ScvO₂，在健康人中略低於 SvO₂，但在重症患者中則高於 SvO₂。ScvO₂ 的變化趨勢與 SvO₂ 大致相符。
+> **SpO₂ = HbO₂ / (Hb + HbO₂) × 100**
 
-### 雙重血氧監測（Dual Oximetry）
+**前額探頭（Figure 7.4）**
+- 前額動脈來自 **internal carotid**，比手指動脈**不易血管收縮**
+- 低血壓或周邊血管收縮使指尖數值不可靠時，前額可提供合適的 SpO₂
+- 原理是**反射式**（LED 與偵測器並排，量下方動脈反射回來的光）——智慧手錶也用這個方法
+- **彈性頭帶**：前額靜脈脈動明顯（尤其正壓通氣時）可能被誤認為動脈脈動 → 頭帶可減少干擾，常規使用
 
-將 **pulse oximetry** 的 SpO₂ 與 SvO₂ 監測相結合，可增強解讀價值。兩者的差值（SpO₂ – SvO₂）大致相當於 capillary blood 的 O₂ extraction：
+#### CO-oximetry
 
-| SpO₂ – SvO₂ 差值 | 臨床意義 |
-|:------------------|:---------|
-| **正常：25%** | O₂ delivery 與 consumption 平衡 |
-| **> 25%** | O₂ delivery 下降 |
-| **> 50%** | 威脅 aerobic metabolism |
+- 一般 pulse oximeter **偵測不到 COHb、metHb**；需要更多波長
+- **CO-oximeter** 用最多 8 種波長量所有 Hb 型態；在檢驗室，需要**動脈血**
+- 攜帶型 pulse CO-oximeter（消防與急救使用）準確度不一致
+- 正常 metHb + COHb < 5%
+- 兩者異常升高時 SaO₂ 下降（HbO₂ 占比變小），但 **SpO₂ 幾乎不受影響**
+- → **CO 中毒、methemoglobinemia 時 SpO₂ 高估實際 SaO₂**，不可靠 → 懷疑時送動脈血做完整 oximetry（見 Ch53）
 
----
+#### 準確度
 
-## Capnography: Methodology
+- 單次 SpO₂ 準確度 **3–4%**，連續測量 **2–3%**
+- SpO₂ 通常**高於** SaO₂（可能反映少量 COHb、metHb 未被偵測）
+- **深色皮膚**者差異更大（多 1–3%）
 
-### 紅外線 Capnography
-
-呼出 CO₂ 的定量監測方法是基於 CO₂ 吸收紅外光譜範圍內光線的能力。紅外線 CO₂ 探頭放置於呼吸器與患者之間，發射連續的紅外線光束穿過呼吸氣體。
-
-### Capnogram 的四個階段
-
-| 階段 | 內容 | 特徵 |
-|:-----|:-----|:-----|
-| **Phase I** | Anatomical dead space | CO₂ 含量可忽略 |
-| **Phase II** | 快速上升期 | Alveolar gas 進入 |
-| **Phase III** | 平臺期 | Alveolar emptying |
-| **Phase IV** | 吸氣開始 | 曲線下降 |
-
-> **臨床提示：** Phase II 緩慢上升表示 alveolar dead space 增加（如 **COPD**）。
-
----
-
-## Capnography: Applications
-
-### 程序性鎮靜（Procedural Sedation）
-
-Capnography 在偵測程序性鎮靜期間的 **hypoventilation** 方面優於 **oximetry**。建議對所有程序性鎮靜患者監測 **PETCO₂**。
-
-### 氣管內插管（Endotracheal Intubation）
-
-以呼出 CO₂ 偵測確認氣管放置位置是「**standard of care**」，原因如下：
-
-- 未被偵測的食道插管發生率：每 18 次緊急插管中有 1 次
-- 臨床評估無法完全區分氣管與食道插管
-
-### 心輸出量變化（Changes in Cardiac Output）
-
-**PETCO₂** 監測可能可用於偵測干預措施對心輸出量的反應。**PETCO₂** 的變化可用於預測機械通氣患者的液體反應性。
-
-### 心肺復甦（Cardiopulmonary Resuscitation）
-
-若心肺復甦 20 分鐘後 **PETCO₂** ≤ **10 mm Hg**，恢復自發循環的可能性極低。
-
-### PaCO₂ – PETCO₂ 差值
-
-當 dead space ventilation 增加時，**PETCO₂** 會相對於 **PaCO₂** 下降。
-
-### 影響 PaCO₂ – PETCO₂ 關係的臨床情境
-
-| **PETCO₂ < PaCO₂** | **PETCO₂ > PaCO₂** |
-|:--------------------|:--------------------|
-| 呼吸器管路漏氣 | Pneumonia |
-| 肺部過度擴張 | 阻塞性肺疾病 |
-| 肺水腫 | Pulmonary embolism |
-| 急性心輸出量下降 | Hypermetabolism |
-| Pulmonary embolism | 代謝性酸中毒 |
-| | Hyperoxia |
+**未偵測到的低血氧**
+- 88,000 組配對：SaO₂ < 88% 但 SpO₂ ≥ 92% 的比例——**黑人 6.9%**、西裔 6.0%、白人與亞裔 4.9%
+- 是單一時間點紀錄，臨床意義不明
 
 ---
 
-## Key Takeaways
+### 二、Oximetry：應用
 
-1. **Pulse oximetry** 測量 SpO₂，準確度為 3–4%。
-2. 大多數患者的目標 SpO₂ 為 **90–94%**。
-3. **SvO₂** 反映 O₂ delivery 與 consumption 之間的平衡。
-4. **Capnography** 在偵測 hypoventilation 方面優於 **oximetry**。
-5. **PETCO₂** 可反映心肺復甦期間的心輸出量變化及預後。
-6. Dead space ventilation 增加時，PaCO₂ – PETCO₂ 差值擴大。
+- 任何擔心動脈氧合的情況都適用；ICU 與手術室是**病人安全的必要配備**
+- → 重點不是什麼時候用，而是**怎麼用**
+
+#### 動脈氧合
+
+> CaO₂ = 1.34 × Hb × SaO₂
+
+- 健康成人：1.34 × 15 × 0.98 = **19.7 mL/dL**
+
+**目標 SpO₂**
+- 最新 O₂ 治療指引：大多數病人 **90–94%**；**高碳酸血症呼吸衰竭 88–92%**（見 Ch25）
+- **SpO₂ 變化 3–4%** 才算有意義
+
+#### Venous oximetry
+
+- 可量 **肺動脈（mixed venous）**或 **SVC（central venous）**血氧
+- 方法：抽血送 CO-oximetry；或用 **oximetry 導管**連續監測（Figure 7.5）
+  - 導管內光纖從尖端發出兩種波長（同 pulse oximeter），另一通道接收紅血球反射回來的光（**反射式**，類似前額探頭）
+  - **每 5 秒**更新一次
+
+**SvO₂**
+
+> **SvO₂ = 1 − VO₂ / DO₂**（推導見 Ch9）
+
+- 正常 **70–75%**；下降代表 DO₂ 相對 VO₂ 下降
+
+**Mixed venous SvO₂**
+- 肺動脈血 = 所有靜脈回流的「平均」（bronchial veins 除外，流入肺靜脈）
+- 需要 PAC（見 Ch8）；PA oximetry 導管準確度 **1–2%**
+- 插管但穩定的病人，數小時內 SvO₂ 平均就會變動 5–6%
+- → **變化 > 5% 且持續 > 10 分鐘**才算有意義
+
+**Central venous ScvO₂**
+- PAC 式微後，SVC 的 ScvO₂ 被用來替代 SvO₂
+- 一般 ScvO₂ **略低於** SvO₂；但**循環休克時 ScvO₂ 高於 SvO₂**（血流重新分布到腦）
+- 血行動力學不穩時單次差距可達 **10%**，多次測量可縮小到 5% 以內
+- → **最有價值的是看 DO₂/VO₂ 平衡的趨勢**
+
+#### Dual oximetry
+
+- 加上 SpO₂ → **(SpO₂ − SvO₂) ≈ O₂ extraction**
+
+> VO₂ = DO₂ × (SpO₂ − SvO₂)
+
+- DO₂ 下降（CO 下降、貧血、低血氧）→ extraction 增加以維持 VO₂
+- (SpO₂ − SvO₂) 從正常約 **25%** 線性增加到約 **50%**；超過後代償不足 → **O₂ 受限代謝**開始
+
+| SpO₂ − SvO₂ | 判讀 |
+|---|---|
+| > 25% | DO₂ 相對 VO₂ 下降 |
+| > 25% 但 < 50% | DO₂ 下降，但尚未影響有氧代謝 |
+| **≥ 50%** | **有氧代謝受威脅** |
+
+- 研究顯示 **(SpO₂ − SvO₂) ≥ 50%** 是矯正貧血輸 PRBC 的有效指標
 
 ---
 
-## References
+### 三、Capnography：原理
 
-1. Barker SJ, Tremper KK. Pulse **oximetry**: applications and limitations. *Int Anesthesiol Clin* 1987; 25:155–175.
+- 呼出 CO₂ 偵測可以是**定性**（比色式 CO₂ 偵測器，確認插入氣管）或**定量**（infrared capnography）；本章著重後者
 
-2. Nitzan M, Romem A, Koppel R. Pulse **oximetry**: fundamentals and technology update. *Med Devices* 2014; 7:231–239.
+#### Infrared capnography（Figure 7.6）
 
-3. Nassar BS, Schmidt GA. Capnography during critical illness. *Chest* 2016; 149:576–585.
+- CO₂ 會吸收**紅外光**
+- 插管時，CO₂ 探頭放在呼吸器與病人之間，持續發出紅外光穿過呼吸氣體；對側快速反應偵測器處理後，顯示每次吐氣的 PCO₂ 變化 = **capnogram**
+
+#### Capnogram 四期
+
+| Phase | 意義 |
+|---|---|
+| **I** | 吐氣剛開始：解剖死腔氣體，幾乎沒有 CO₂ |
+| **II** | CO₂ 穩定上升；通氣灌流匹配好時上升快；**上升緩慢 → 肺泡死腔增加**（如 COPD） |
+| **III** | 正常為**平台**：肺泡排空達穩定狀態 |
+| **IV** | 吸氣開始 |
+
+#### 未插管病人
+
+- 有專為**鼻導管、面罩**設計的紅外 CO₂ 探頭（Figure 7.7）：小型探頭與鼻導管串接，另有收集口呼氣的轉接器，O₂ 由另一管路給予
+
+---
+
+### 四、Capnography：應用
+
+#### 程序鎮靜
+
+- 鎮靜有**通氣不足**風險，尤其：高齡、肥胖、睡眠呼吸中止、慢性 CO₂ 滯留
+- 通氣不足時 **PETCO₂ 上升會比 SpO₂ 下降更早**
+- Capnography 偵測通氣不足**優於 oximetry** → **建議所有程序鎮靜都監測 PETCO₂**
+
+#### 氣管內插管
+
+- 用呼出 CO₂（比色或紅外線）確認導管在氣管內已是**標準照護**：
+  1. 重症緊急插管中，**約每 18 次就有 1 次未察覺的食道插管**（可能致命）
+  2. 聽診呼吸音等臨床評估**不一定能區分**氣管與食道插管
+- **導管在氣管內但 CO₂ 很少**：主要是**心跳停止**（幾乎沒有 venous return 把 CO₂ 帶到肺泡）；嚴重支氣管痙攣也被提出，但未充分證實
+
+#### Cardiac output 變化
+
+- **PETCO₂ 變化與 CO 變化相關**（Figure 7.8，術後病人）
+- 可用來偵測介入（如輸液）後的 CO 反應：
+  - **插管病人**：PETCO₂ 變化可預測 fluid responsiveness
+  - **自發呼吸的健康人**：不行
+- 值得進一步研究
+
+#### CPR
+
+- PETCO₂ 與 CO 的關係在 CPR 中的成功應用：**CPR 20 分鐘後 PETCO₂ ≤ 10 mm Hg → ROSC 不太可能**（詳見 Ch21）
+
+#### PaCO₂ − PETCO₂ 差
+
+- 健康人 PETCO₂ ≈ PaCO₂
+- **死腔通氣增加**（肺泡通氣大於灌流）時，PETCO₂ 相對 PaCO₂ 下降 → 差距變大
+- 大多數呼吸衰竭都有生理死腔增加，**(PaCO₂ − PETCO₂) 可用來追蹤病程**
+- 呼吸器病人差距增加，部分可能是**過度通氣**（潮氣量太大）→ 可協助找出最適潮氣量
+
+**影響兩者關係的情況（Table 7.1 整理）**
+
+| PETCO₂ < PaCO₂（死腔增加等） | PETCO₂ > PaCO₂ |
+|---|---|
+| 呼吸器管路漏氣、肺過度充氣、肺炎、阻塞性肺病、肺水腫、**肺栓塞**、**CO 急性下降** | 高代謝、代謝性酸中毒、高濃度 O₂ |
+
+> 原書 Table 7.1 版面排列不易判讀，此處依死腔通氣的生理機轉整理分欄。
+
+---
+
+### 五、A Final Word：填補空缺
+
+- PAC 式微後，評估組織灌流與氧合出現空缺；oximetry 與 capnography 可幫忙填補：
+  1. **SpO₂ 本身不提供組織氧合資訊**；但 **dual oximetry（SpO₂ − SvO₂）** 可顯示組織氧合是否受威脅
+  2. **PETCO₂** 可偵測 CO 的急性變化，在 **CPR 中作為預後指標**特別有價值
+
+---
+
+### 延伸閱讀
+
+完整文獻清單請見原書第 7 章。
