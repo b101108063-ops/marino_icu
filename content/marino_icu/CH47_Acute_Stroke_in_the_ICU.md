@@ -4,241 +4,360 @@ specialty: "Critical Care Medicine"
 weight: 47
 chapter: "CH47"
 title: "Acute Stroke in the ICU"
+format: "精讀筆記"
 ---
 
-## Chapter 47: Acute Stroke in the ICU
+## Chapter 47: Acute Stroke in the ICU（精讀筆記）
 
-> "Disease makes men more physical, it leaves them nothing but body."
-> — Thomas Mann
+> 本頁是依原書第 47 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 47.x）供對照原書使用。
 
-This chapter focuses on cerebrovascular disorders that produce a variety of acute and often devastating neurologic deficits. Ischemic strokes account for about 85% of all strokes. Most are the result of atherosclerotic plaques that rupture and trigger thrombotic occlusion (similar to the pathogenesis of myocardial infarctions), but about 20% are embolic strokes. Most emboli originate from the left side of the heart, though a small fraction begins as deep vein thrombosis in the legs and reaches the brain through a patent foramen ovale.
-
-This chapter describes the management of ischemic strokes, strokes caused by spontaneous intracerebral hemorrhage, and subarachnoid hemorrhage, with a focus on management in the ICU.
-
----
-
-## Introduction
+**本章主軸**：中風病人**住進 ICU 之後**的照護（不談急診的 thrombolysis 決策），分三種：**ischemic stroke**、**spontaneous intracerebral hemorrhage（ICH）**、**aneurysmal subarachnoid hemorrhage（SAH）**。重點是氧氣、血壓、血糖、發燒等一般支持，抗栓藥物的反轉，以及各自的 CNS 併發症。
 
 ## 導讀摘要
 
-- **缺血性中風**（Ischemic Stroke）佔所有中風 **85%**，ICU支持性治療重點包括：維持**血氧饱和度90–92%**（高血氧有害）、血壓>220/120 mmHg才需降壓（血栓溶解/取栓術後24小時內維持**<180/105 mmHg**）、血糖控制在 **140–180 mg/dL**。
-- **血栓溶解後出血轉化**（Hemorrhagic Transformation）症狀性發生率 **6.4–8.8%**，需冷沉澱（fibrinogen <200 mg/dL時再加）、tranexamic acid 1,000 mg IV及神經外科諮詢。
-- **自發性顱內出血**（Spontaneous ICH）占中風10–15%，預後差（30天死亡率約50%），需立即逆轉抗血栓藥物；**Warfarin** 用 **Vitamin K + 4-factor PCC**；**Dabigatran** 用 **Idarucizumab**；**Apixaban/Rivaroxaban** 用 **Andexanet alfa**。
-- **蜘蛛膜下腔出血**（SAH）30天內死亡率近50%，再出血為首要威脅（需3天內閉鎖动脉瘤）；遲發性腦缺血（DCI）發生於 **30%** 患者（4–14天），**Nimodipine**（60 mg PO q4h，3週）為標準預防。
-- **高滲鹽水**（Hypertonic Saline）用於顱內壓管理：目標血鈉 **145–155 mEq/L**，常用 **3%**（250 mL over 20 min）或 **23.4%**（30 mL over 20 min）。
+- **Ischemic stroke**：O₂ 只給低血氧者，Marino 建議 SaO₂ 維持 **90–92%** 就好（O₂ 會收縮腦血管、產生 ROS）
+- 血壓：未打 lytic → **> 220/120 才降**（72 小時內），24 小時內降幅 ≤ 15%；打過 lytic 或取栓 → **< 180/105 維持 24 小時**
+- 血糖 > 180 才治療，目標 **140–180**；**前 24–48 小時積極退燒**；aspirin 325 mg 第 1 天開始（lytic 後等 24 小時）；LMWH 預防 DVT
+- **tPA 後症狀性 ICH** 6.4–8.8%：cryoprecipitate（或 fibrinogen concentrate）、TXA、會診神經外科
+- 腦水腫：不建議 ICP monitoring；惡化時用 **hypertonic saline**（優於 mannitol），目標 Na 145–155
+- **ICH**：首要是**阻止血腫擴大** → 立刻反轉抗栓藥（warfarin → **4F-PCC + vit K**；dabigatran → **idarucizumab**；Xa inhibitor → **andexanet**）；SBP **< 140**
+- **SAH**：SBP ≤ 140、**盡早處理動脈瘤（3 天內）**、**nimodipine 60 mg PO q4h × 3 週**預防 DCI；TXA 不建議
+- Final word：reperfusion therapy 真正受益的只佔 ischemic stroke 約 **0.8%**
 
-### General Support Measures
-
-進入 ICU 後，以下支持措施值得注意。
-
-**TABLE 47.1 — 缺血性 Stroke 的一般支持措施**
-
-| 考量 | 建議 |
+| 關鍵數值 | 內容 |
 |---|---|
-| **氧氣** | 只對缺氧患者（SaO₂ <90%）使用補充 O₂。維持 SaO₂ 在 90–92%。 |
-| **高血壓** | 血栓溶解治療或機械取栓術後，24 小時內維持血壓 <180/105 mmHg。否則，除非有心臟衰竭，否則前 72 小時只在 >220/120 mmHg 時才降壓。 |
-| **高血糖** | 如果血糖 >180 mg/dL 就降低；24–48 小時內維持在 140–180 mg/dL。避免含葡萄糖的靜脈輸液。 |
-| **發燒** | 前 24–48 小時積極治療發燒。尋找 infection 作為發燒來源。 |
-| **血栓預防** | 第 1 天開始 aspirin 325 mg，每日一次（預防早期復發）。血栓溶解治療後，等待 24 小時再開始 aspirin。所有患者都應接受低分子量肝素的 DVT 預防。血栓溶解治療後，前 24 小時使用間歇性壓迫裝置。 |
+| Ischemic / ICH 比例 | Ischemic 約 85%（其中約 20% 為 embolic）；ICH 10–15% |
+| 100% O₂ | 腦血流下降 15–30% |
+| Labetalol | 10 mg IV，接 2–8 mg/min |
+| Nicardipine | 5 mg/hr 起，每次加 2.5 mg/hr，最高 15 mg/hr |
+| Clevidipine | 1–2 mg/hr 起，每 2–5 分鐘加倍，最高 21 mg/hr |
+| 取栓再通後 metoprolol | 5–10 mg IV q6h |
+| 中風後 hyperglycemia | 30–50%；目標 140–180 mg/dL |
+| 中風後發燒 | 可達 60% |
+| tPA 後症狀性 ICH | 6.4–8.8% |
+| Cryoprecipitate | 10 U，fibrinogen < 200 mg/dL 可重複 |
+| TXA | 1,000 mg IV 10 分鐘 |
+| Hypertonic saline 目標 Na | 145–155 mEq/L |
+| 缺血性中風第一週 seizure | 約 20%（約 1/4 在 4 年內再發）；ICH 約 15% |
+| ICH 30 天死亡 | 約一半；存活者 2/3 有明顯神經缺損 |
+| ICH ICP / CPP 目標 | ICP < 20；CPP 50–70 mm Hg |
+| SAH 預後 | 到院前死亡可達 25%，住院中再死 20%；6 個月時 35% 死亡或失能 |
+| DCI | 約 1/3，第 4–14 天 |
+| Nimodipine | 60 mg PO q4h × 3 週（**不要 IV**） |
+| SAH VTE 發生率 | 可達 25%；enoxaparin 40 mg SC qd（動脈瘤處理後） |
 
-### Respiratory Support
+---
 
-**氧氣：** 氧氣在急性 stroke 有兩種有害作用。首先，氧氣在除肺部外的所有主要血管床中作為血管收縮劑，導致吸入 100% O₂ 時腦血流量減少 15–30%。其次，氧氣通過活性氧物質促進氧化細胞損傷。維持 SaO₂ 高於 94% 已被證明對神經系統結局有負面影響。
+### 一、Ischemic Stroke
 
-**建議：** 只對缺氧患者（SaO₂ <90%）使用補充 O₂。維持 SaO₂ 在 90–92%。
+- 約佔中風 **85%**；多為動脈粥狀硬化斑塊破裂引起血栓阻塞（類似 MI），約 **20%** 為 embolic
+- 栓子多來自左心；少部分是腿部 DVT 經 **PFO** 到腦
 
-**Mechanical Ventilation：** 插管和機械通氣的適應症包括：
+#### 一般支持措施（Table 47.1 整理）
 
-- 意識受損無法保護氣道免於誤吸的患者
-- 急性呼吸衰竭患者（缺氧和/或高碳酸血症）
+| 項目 | 建議 |
+|---|---|
+| 氧氣 | **只給低血氧（SaO₂ < 90%）者** |
+| 高血壓 | lytic 或取栓後：**< 180/105 維持 24 小時**；其他：前 72 小時只有 **> 220/120** 才降（除非合併心衰竭等） |
+| 高血糖 | > 180 mg/dL 才降，前 24–48 小時維持 **140–180**；避免含 dextrose 輸液 |
+| 發燒 | 前 24–48 小時**積極退燒**；同時找感染 |
+| 抗血小板 | **Aspirin 325 mg/day 第 1 天開始**；lytic 後**等 24 小時** |
+| 血栓預防 | 所有病人用 **LMWH**；lytic 後前 24 小時用間歇性氣壓裝置 |
 
-> **注意：** 正壓通氣可通過增加顱內壓來降低腦灌注壓，因此建議謹慎使用。
+#### 呼吸支持
 
-### Blood Pressure Management
+**氧氣**
 
-**TABLE 47.2 — 急性 Stroke 的降壓藥物**
+- O₂ 對急性中風可能有害：
+  1. 除了肺以外，對各大血管床都是**血管收縮劑**：吸 100% O₂ 腦血流下降 15–30%
+  2. 產生 **reactive oxygen species**，造成氧化性細胞傷害
+- 有研究發現 SaO₂ 維持 > 94% 反而神經預後較差
+- 指引一方面說只給低血氧者，另一方面又說 SaO₂ 維持 > 94%（正好是與預後較差有關的程度）
+- → **Marino 建議 SaO₂ 維持 90–92%，不要更高**
+
+**機械通氣**
+
+- 適應症：意識下降無法保護呼吸道；或其他方法處理不了的急性呼吸衰竭
+- 正壓通氣會升高 ICP、降低腦灌流壓 → **審慎使用**
+
+#### 血壓
+
+- 急性中風 > 60% 有高血壓；被視為維持 **penumbra** 血流的**生理反應**
+- 急性中風時**腦血流自動調節受損** → 腦血流高度依賴血壓；這或許解釋了早期降壓沒有改善預後
+
+**建議**
+
+1. **未打 lytic**：前 72 小時只有 **> 220/120** 才降（左心衰竭等例外），且**前 24 小時降幅最好不超過 15%**
+2. **打過 lytic**：**< 180/105 維持 24 小時**
+3. **取栓成功再通**：最佳血壓沒有共識；指引建議 < 180/105 × 24 小時，也有流程以正常血壓（< 140/90）為目標
+
+**降壓藥（Table 47.2）**
 
 | 藥物 | 劑量 | 備註 |
 |---|---|---|
-| **Labetalol** | 10 mg 靜脈推注；然後以 2–8 mg/min 輸注 | 療效和安全性與 nicardipine 相當 |
-| **Nicardipine** | 以 5 mg/hr 輸注；增加 2.5 mg/hr 至 15 mg/hr | 療效和安全性與 labetalol 相當 |
-| **Clevidipine** | 以 1–2 mg/hr 輸注；每 2–5 分鐘加倍劑量至 21 mg/hr | 療效和安全性與 nicardipine 相當 |
+| **Labetalol**（α + β blocker） | **10 mg IV bolus**，接 **2–8 mg/min**，依血壓調整 | 與 nicardipine 療效、安全性相當 |
+| **Nicardipine**（CCB） | **5 mg/hr** 起，需要時每次加 **2.5 mg/hr**，最高 **15 mg/hr** | 與 labetalol 相當 |
+| **Clevidipine**（CCB） | **1–2 mg/hr** 起，需要時每 2–5 分鐘加倍，最高 **21 mg/hr** | 與 nicardipine 相當，較不常用 |
 
-### CNS Complications
+- **單純 β-blocker 不建議**（降低心輸出量）；但**取栓成功再通後**可用 **metoprolol 5–10 mg IV q6h**
+- **Nitroprusside 避免**：會升高 ICP
 
-#### Intracerebral Hemorrhage
+#### 低血壓
 
-Stroke 管理中最具破壞性的併發症是出血性轉化。血栓溶解治療後有症狀性顱內出血的發生率為 6.4–8.8%。風險因子包括高齡、血壓高於 180/105 mmHg，以及佔據大腦半球超過三分之一的 stroke。
+- 腦血流自動調節受損 → **一定要立刻矯正低血壓**
+1. 輸液：指引建議 **isotonic saline**（colloid 與 crystalloid 預後無差異）；但 Marino 認為 crystalloid 較易造成水腫，**低白蛋白者可考慮部分用 5% albumin**
+2. 升壓劑：**快速 AF 用 phenylephrine**，其他用 **norepinephrine**
+3. 目標血壓沒有建議；因自動調節受損，Marino 認為目標應**高於一般的 MAP 65**
 
-**處理：**
+#### 血糖
 
-1. **冷沉澱物**（10 單位）作為 fibrinogen 的來源；如果血清 fibrinogen 低於 200 mg/dL 則重複。（Fibrinogen 濃縮物更優——無需解凍，濃度更一致，為 20 g/L。）
-2. 如果冷沉澱物不是立即可用的，**tranexamic acid** 1,000 mg 靜脈注射超過 10 分鐘。
-3. 神經外科諮詢（考慮減壓半顱骨切除術）。
+- 中風後 24 小時內 30–50%（不論是否糖尿病）有高血糖，**不利神經恢復**（與心跳停止後類似，見 Ch21）
+- 可能機轉：局部 lactic acid 與 acidosis、glucose 引發 ROS 造成氧化壓力、blood-brain barrier 破壞使 penumbra 水腫
+- 建議：**> 180 mg/dL 才治療，目標 140–180**；高血糖是暫時的，控太緊容易低血糖；**避免含 dextrose 輸液**
 
-#### Cerebral Edema
+#### 發燒
 
-Cerebral edema 有兩種類型：
+- 可達 **60%**；**前 24–48 小時發燒**對神經恢復與死亡率都不利（與心跳停止後類似，即 TTM 的依據）
+- 多在到院時或 72 小時內出現，提示**非感染**來源（組織壞死、腦內血液）；但也有研究發現多數有感染 → **所有中風相關發燒都要找感染**
+- **前 24–48 小時要盡快退燒**（acetaminophen 劑量見 Ch44）
+- **TTM 對缺血性中風預後沒有改善**
 
-- **細胞毒性水腫** — 細胞壞死的結果
-- **血管源性水腫** — 血管控制機制喪失和血腦屏障破壞
+#### 其他措施
 
-**處理：**
+**血栓預防**
 
-- 不建議對併發 cerebral edema 的急性缺血性 stroke 患者進行 ICP 監測。
-- **高滲鹽水**可用於降低 ICP。Mannitol 也能降低 ICP，但不如高滲鹽水有效。
-- 目標血漿鈉：145–155 mEq/L。
+- PE 傳統上被認為是常見併發症，但德國 12 年、300 萬中風病人的調查中 PE 只有 **0.4%**
+- 仍應預防 DVT：**LMWH**（劑量見 Table 5.2）；**lytic 後前 24 小時**用間歇性氣壓裝置
 
-**TABLE 47.3 — Cerebral Edema 的高滲鹽水溶液**
+**抗血小板**
 
-| 溶液 | 濃度 | 滲透壓 (mOsm/L) | 典型推注劑量 |
-|---|---|---|---|
-| 高滲鹽水 | 3% | 1,027 | 250 mL 超過 20 分鐘 |
-| 高滲鹽水 | 5% | 1,717 | 150 mL 超過 20 分鐘 |
-| 高滲鹽水 | 7.5% | 2,575 | 100 mL 超過 20 分鐘 |
-| 高滲鹽水 | 23.4% | 8,012 | 30 mL 超過 20 分鐘 |
+- **Aspirin 325 mg/day**，入 ICU 就開始（**lytic 者第 2 天**）
+- 目的：預防早期再中風，約每治療 100 人避免 1 次中風
+- 可口服或肛塞
+- **抗凝血劑不建議**用於急性中風
 
-*推注給藥優於持續輸注（效果更快）。*
+**心臟超音波適應症**
 
-#### Seizures
+1. 懷疑 embolic stroke（如影像顯示多處梗塞）
+2. 心房顫動（過去或現在）
+3. 透壁性 MI 病史（找 mural thrombus）
+4. 血液培養陽性（找 endocarditis）
+5. VTE 病史（找 PFO）
+6. Cryptogenic stroke（同上）
 
-約 20% 的患者在缺血性 stroke 後第一週有有症狀的癲癇發作，約四分之一的癲癇在 4 年內復發。建議對卒中後癲癇進行抗癲癇治療（如 levetiracetam），並應在出院後繼續。不建議癲癇預防。
+- **TEE** 偵測瓣膜贅生物與心內血栓最敏感，但可以先做 TTE，沒發現再做 TEE
 
----
+**Patent foramen ovale（PFO）**
 
-## Spontaneous Intracerebral Hemorrhage
+- 腿部血栓經 PFO 造成腦栓塞雖少見，但在**找不到其他中風原因時**（如 < 55 歲）或**有 VTE 病史**時要考慮
+- **Bubble test**（Figure 47.1）：TEE 或 TTE（TTE 用 apical 4-chamber view）
+  - 約 10 mL 生理食鹽水以兩支空針接三向活塞來回推打出微氣泡
+  - 經中心靜脈或上臂周邊靜脈快速注射
+  - 微氣泡先出現在右心；**數個心跳週期後出現在左心 = right-to-left shunt（PFO）**
+- 有 PFO 不代表就是中風原因；但神經恢復良好者，日後可考慮**經導管關閉 PFO**
 
-自發性（非創傷性）顱內出血約佔急性 strokes 的 10–15%。易感條件包括高血壓和全身性抗凝治療。預後比缺血性 strokes 差——約一半的患者在 30 天內無法存活，三分之二的存活者有顯著的神經缺陷。
+#### CNS 併發症
 
-### Reversing Antithrombotic Agents
+**Intracerebral hemorrhage（出血轉化）**
 
-顱內出血（ICH）後早期幾小時內的快速惡化歸因於血腫擴大。必須立即逆轉正在進行的抗血栓治療。
+- 最具破壞性的併發症（Figure 47.2：tPA 後 5 小時意識惡化，CT 顯示大量腦出血合併 mass effect）
+- **tPA 後症狀性 ICH 6.4–8.8%**
+- 危險因子：**高齡、血壓 > 180/105、梗塞範圍 > 1/3 大腦半球**
+- 所以 lytic 後要在 ICU 或 stroke unit 監測 24 小時，**24 小時內不給抗凝與抗血小板**
 
-**TABLE 47.4 — ICH 中抗血栓藥物的逆轉**
+**處置**（沒有經過驗證的治療，以下為指引建議）
 
-| 抗血栓藥物 | 逆轉劑 | 劑量 |
-|---|---|---|
-| **Warfarin** | Vitamin K + 4因子 PCC | Vitamin K 10 mg 靜脈注射；PCC 劑量根據 INR（見產品說明） |
-| **Dabigatran** | Idarucizumab | 2.5 mg 靜脈推注；15 分鐘內重複 |
-| **Apixaban / Rivaroxaban** | Andexanet alfa | 根據藥物和時間見表 47.5 的劑量 |
-| **普通肝素** | Protamine sulfate | 每給予 100 單位 heparin 1 mg |
-| **Enoxaparin** | Protamine sulfate | 每給予 1 mg enoxaparin 1 mg（比對 UFH 效果差） |
-| **Aspirin / Clopidogrel** | Desmopressin | 3 mcg/kg 皮下或靜脈注射；可重複一次 |
+1. **Cryoprecipitate 10 U** 補充 fibrinogen，**fibrinogen < 200 mg/dL** 可重複；但需解凍，至少延遲 20 分鐘 → Marino 認為 **fibrinogen concentrate** 較好（不用解凍、濃度穩定，約 20 g/L）
+2. 沒有 cryoprecipitate 時：**tranexamic acid 1,000 mg IV 10 分鐘**
+3. **會診神經外科**（考慮 decompressive hemicraniectomy）
 
-**TABLE 47.5 — Andexanet Alfa 用於 Factor Xa 抑制劑逆轉的劑量**
+**腦水腫**
 
-| 藥物 | 初始推注 | 持續輸注 |
-|---|---|---|
-| Apixaban 5 mg（低劑量） | 400 mg at <5 mcg/mL | 4 mg/min 最長 120 分鐘 |
-| Apixaban 10 mg（高劑量） | 800 mg at ≥5 mcg/mL | 8 mg/min 最長 120 分鐘 |
-| Rivaroxaban（任何劑量） | 800 mg | 8 mg/min 最長 120 分鐘 |
+- 出血與腦水腫是中風預後不良的主要決定因素
+- 兩型：**cytotoxic**（細胞壞死）、**vasogenic**（血管控制機制喪失、blood-brain barrier 破壞）；梗塞越大水腫越嚴重
+- **不建議 ICP monitoring**，監測神經症狀即可
+- 神經狀態惡化時用 **hypertonic saline** 降 ICP；mannitol 也可以，但在中風後 ICP 升高的病人**效果不如 hypertonic saline**
+- **沒有證據顯示高張治療改變預後**
+- **Bolus 優於持續滴注**（起效較快）；目標 **Na 145–155 mEq/L**
 
-*如果 andexanet 不可用，使用高劑量 4 因子 PCC（50 IU/kg）。*
+**Hypertonic saline 比較（Table 47.3）**
 
-### Other Measures
+| | 3% | 5% | 7.5% | 14.6% | 23.4% |
+|---|---|---|---|---|---|
+| Na (mEq/L) | 513 | 856 | 1,293 | 2,500 | 4,000 |
+| Osmolality (mOsm/L) | 1,027 | 1,711 | 2,566 | 5,000 | 8,008 |
+| 市售 | 有 | 有 | 無 | 有 | 有 |
+| 腦水腫 bolus 劑量 | 250 mL 或 5 mL/kg | 100 mL | 100 mL 或 2–4 mL/kg | 24–48 mL | 30 mL 或 0.68–2 mL/kg |
 
-1. **血壓：** 維持收縮壓低於 140 mmHg。
-2. **DVT 預防：** 入院時開始使用間歇性壓迫裝置；根據臨床狀況可稍後開始肝素製劑。
-3. **癲癇預防：** 不建議。然而，約 15% 的患者在第一週有有症狀的癲癇，需要抗癲癇治療（如 levetiracetam）。
-4. **EEG 監測：** 意識受損的患者應通過 24–36 小時的持續 EEG 評估是否有非痙攣性 status epilepticus。
-5. **神經外科會診：** 適用於大或正在擴大的血腫，或出血延伸至腦室（阻塞性水腦症的風險）。
+- 濃度越高，所需體積越小
 
-### Intracranial Pressure Management
+**Seizure**
 
-以下情況建議 ICP 監測：
-
-- Glasgow Coma Scale ≤8
-- 腦室系統中有血液
-- 有小腦幕切開術的臨床證據
-
-維持 ICP 低於 20 mmHg。ICP 測量也允許估計腦灌注壓（CPP = MAP − ICP）。目標 CPP：50–70 mmHg。
-
----
-
-## Subarachnoid Hemorrhage
-
-最嚴重的 stroke 類型發生在大腦动脉中一個囊狀动脉瘤破裂時，導致血液積聚在蜘蛛膜下腔。
-
-### Severity of Illness
-
-- 25% 的囊狀 SAH 患者在到達醫院前就死亡了。
-- 另有 20% 在住院期間無法存活。
-- 入院後六個月，35% 的患者死亡或殘疾。
-- SAH 影響比其他 strokes 更年輕的年齡組（平均年齡約 55 歲）。
-
-### Sources of Tissue Injury
-
-1. **發炎反應：** 蜘蛛膜下腔中的血液觸發發炎，損害血腦屏障，促進血管源性 cerebral edema，並產生氧化損傷。血液外滲中的鐵促進高毒性的氫氧自由基和ferroptosis。
-
-2. **Hydrocephalus：** 蜘蛛膜下腔中的血液阻塞 CSF 流動，常導致阻塞性 hydrocephalus 和 ICP 增加。
-
-3. **延遲性腦缺血（DCI）：** 約三分之一的患者，在第 4 到 14 天之間發生缺血性組織損傷的第二階段。DCI 歸因於血管痙攣和脑血管血檢性阻塞。
-
-4. **全身性發炎：** SAH 常與 ARDS 和急性腎損傷相關。
-
-### Management
-
-#### Immediate Concerns
-
-1. 立即逆轉正在進行的抗血栓治療。
-2. 糾正高血壓——目標收縮壓 ≤140 mmHg。Labetalol 是合適的（避免增加心輸出量）。
-3. 不建議使用抗纖維蛋白溶解劑（如 tranexamic acid）。
-
-#### Aneurysm Treatment
-
-防止再出血的最佳方法是封閉破裂的动脉瘤。如果在 3 天內進行治療，結局會改善，不應延遲超過 7–10 天。
-
-#### Delayed Cerebral Ischemia (DCI)
-
-1. **Nimodipine：** 60 mg 口服，每 4 小時一次，盡可能在診斷後盡快開始，持續 3 週。減少神經缺陷但不影響生存。不建議靜脈注射途徑（低血壓風險）。
-
-2. **監測：** 頻繁的神經學評估；CTA 和經顱都卜勒超聲（約 90% 敏感度檢測血管痙攣）。
-
-3. **嚴重血管痙攣的治療：** 考慮使用動脈內血管擴張劑或血管成形術。
-
-#### ICP Management
-
-與 ICH 相似。對於發生 hydrocephalus 的患者放置引流導管。維持 ICP 低於 20 mmHg。存活者需要將 CSF 永久分流至腹腔。
-
-#### General Measures
-
-1. **血栓預防：** 靜脈血栓栓塞症的發生率高达 25%；动脉瘤修補後已安全使用 enoxaparin 40 mg 皮下，每日一次。
-
-2. **發燒：** 常見；對結局有負面影響，但使用 antipyretics 和降溫設備抑制尚未改善結局。
-
-3. **高血糖：** 前 72 小時有負面影響；SAH 指南中沒有具體建議。
-
-4. **低鈉血症：** 見於 35% 的 SAH 患者；可能與腦性鹽耗損有關。
+- 缺血性中風後第一週約 **20%** 出現症狀性 seizure，其中約 1/4 在之後 4 年內再發
+- 有發作者給抗癲癇藥（如 **levetiracetam**），出院後繼續
+- **不建議早期預防性**使用抗癲癇藥
 
 ---
 
-## A Final Word: Where's the Beef?
+### 二、Spontaneous Intracerebral Hemorrhage（ICH）
 
-The ability of thrombolytic therapy and mechanical thrombectomy to re-establish flow has created high expectations for the management of ischemic strokes. These expectations fueled a massive effort to create "stroke centers" with specialized "stroke teams." However:
+- 非創傷性 ICH 約佔中風 **10–15%**；危險因子：**高血壓、全身性抗凝**
+- 預後比缺血性中風差：約**一半活不過 30 天**，存活者 2/3 有明顯神經缺損
+- 大血腫可佔一側腦約一半體積，並延伸進腦室（Figure 47.3）→ 有阻塞性水腦風險
 
-| Metric | Value |
+#### 反轉抗栓藥物
+
+- ICH 早期常快速惡化，歸因於**血腫擴大** → 首要是**立刻反轉抗栓藥物**
+
+**反轉藥物（Table 47.4）**
+
+| 抗栓藥 | 反轉 |
 |---|---|
-| Number of strokes per year in the United States | 795,000 |
-| Number of ischemic strokes (85%) | 676,000 |
-| Number receiving lytic therapy (5%) and/or mechanical thrombectomy (2%) | ~47,320 |
-| Number of patients who benefit from reperfusion therapy (1 in 9) | ~5,258 |
-| Percent of strokes that benefit from reperfusion therapy | **0.8%** |
+| **Warfarin** | **Vitamin K 10 mg IV** + **4F-PCC**：INR 2–4 → 25 U/kg；4–6 → 35 U/kg；> 6 → 50 U/kg |
+| **Dabigatran** | **Idarucizumab** 2.5 g IV bolus，15 分鐘內重複（共 5 g）；沒有時考慮高劑量 4F-PCC（50 IU/kg） |
+| **Apixaban、rivaroxaban** | **Andexanet alfa**（見 Table 47.5）；沒有時考慮高劑量 4F-PCC（50 IU/kg） |
+| Unfractionated heparin | **Protamine 1 mg / 100 U** heparin（以最後一劑計） |
+| Enoxaparin | **Protamine 1 mg / 1 mg** enoxaparin（以最後一劑計）；效果不如對 UFH |
+| Aspirin、clopidogrel | **Desmopressin**，可重複一次 |
+
+> 註：原書 Table 47.4 把 idarucizumab 寫成「2.5 mg」，實際劑量單位為 **g**（2.5 g × 2 = 5 g）。Desmopressin 原書寫「3 μg/kg」，一般用於抗血小板相關出血的劑量是 **0.3 μg/kg**，原書數值應為漏了小數點。
+
+**Warfarin**
+
+- **4F-PCC**（含 factor II、VII、IX、X）矯正 INR 比 FFP 快得多、體積也小：一項研究中 30 分鐘內 INR 正常化，PCC 60% vs FFP 9%
+- **Vitamin K** 要一起給，但作用慢（約 2 小時開始，24 小時最大）
+
+**Dabigatran**
+
+- **Idarucizumab**（Praxbind）：單株抗體結合 dabigatran，**10–30 分鐘**反轉
+- 替代：高劑量 4F-PCC（50 IU/kg），經驗有限
+
+**Factor Xa inhibitors**
+
+- **Andexanet alfa**：假的 factor Xa，結合藥物但不具抗凝作用
+- 出血病人使用後約 10 分鐘 anti-Xa 活性下降 90%，約 12 小時止血完全恢復
+- ⚠️ 約 **10%** 發生 VTE
+- 沒有 andexanet 時：高劑量 4F-PCC（50 IU/kg）
+
+**Andexanet 劑量（Table 47.5）**
+
+| 方案 | 條件 | 劑量 |
+|---|---|---|
+| 低劑量 | 最後一劑 apixaban ≤ 5 mg 或 rivaroxaban ≤ 10 mg，**或**距最後一劑 ≥ 8 小時 | **400 mg** IV bolus（30 mg/min），接 **4 mg/min** 最多 120 分鐘 |
+| 高劑量 | 最後一劑 apixaban > 5 mg 或 rivaroxaban > 10 mg，**或**距最後一劑 < 8 小時或不明 | **800 mg** IV bolus（30 mg/min），接 **8 mg/min** 最多 120 分鐘 |
+
+**抗血小板藥**
+
+- Aspirin、clopidogrel 不可逆抑制血小板，效果持續血小板一生（7–10 天）
+- **Desmopressin** 促進內皮釋放 von Willebrand factor，可拮抗其作用
+
+#### 其他措施
+
+缺血性中風的許多措施（血壓、血糖控制等）也適用於 ICH：
+
+1. 高血壓在出血時特別有害 → **SBP < 140 mm Hg**
+2. **入院即開始 DVT 預防**，前 24 小時用間歇性氣壓裝置；之後是否改 heparin 依病情穩定度決定
+3. **不建議預防性抗癲癇藥**；但第一週約 **15%** 有症狀性 seizure，這些人要治療（如 levetiracetam）
+4. 意識下降者若可行，做 **24–36 小時連續 EEG** 找 nonconvulsive status epilepticus
+5. 多數 ICH 要**會診神經外科**，尤其大或擴大中的血腫、延伸進腦室者；腦室內出血常造成**阻塞性水腦** → 放腦室導管引流並可做腦室內 thrombolysis，導管也可監測 ICP
+
+> 註：原書引用的 ICH 指引是 AHA/ASA 2015 年版；AHA/ASA 於 2022 年已發布新版 spontaneous ICH 指引，血壓目標、抗栓反轉等細節請對照新版。
+
+#### ICP 與 CPP
+
+**ICP monitoring 適應症**（ICH 指引）
+
+- **GCS ≤ 8**
+- 腦室內有血
+- 臨床上有 **transtentorial herniation** 徵象（如單側瞳孔放大）
+
+- **ICP 維持 < 20 mm Hg**（通常靠定期經腦室導管引流）
+
+**CPP**
+
+- **CPP = MAP − ICP**，是腦循環的驅動壓
+- 對腦血流的影響取決於腦血管阻力與自動調節是否存在
+- ICH 合理目標：**CPP 50–70 mm Hg**
 
 ---
 
-## References
+### 三、Subarachnoid Hemorrhage（SAH）
 
-1. Hilkens NA, et al. Stroke. *Lancet* 2024 [epub ahead of print].
+- 最具破壞性的中風：腦動脈的 **saccular aneurysm** 破裂，血液積在蜘蛛膜下腔（Figure 47.4）
+- 嚴重度：
+  1. 到院前死亡可達 **25%**，住院中再死 **20%**
+  2. 6 個月時 **35%** 死亡或失能
+  3. 合起來超過一半在 6 個月內死亡或失能
+- 患者較年輕（一項調查平均 55 歲）→ 常是家庭經濟支柱
 
-**Clinical Practice Guidelines**
-2. Powers WJ, et al. Guidelines for the early management of patients with acute ischemic stroke. *Stroke* 2018; 49:e46–e99.
-3. Hemphill JC, et al. Guidelines for the management of spontaneous intracerebral hemorrhage. *Stroke* 2015; 46:2032–2060.
-4. Hoh BL, et al. 2023 guideline for the management of patients with aneurysmal subarachnoid hemorrhage. *Stroke* 2023; 54:e314–e379.
-5. Sacco RL, et al. An updated definition of stroke. *Stroke* 2013; 44:2064–2089.
+#### 組織傷害的來源
 
-**Ischemic Stroke**
-6. Watson NA, et al. Effect of hyperoxia on cerebral blood flow. *Eur J Anaesthesiol* 2000; 17:152–159.
-7. Marino PL. *Oxygen: Creating a New Paradigm*. Philadelphia: Wolters Kluwer, 2022.
-8. Lopez HV, et al. Association between post-procedural hyperoxia and poor functional outcome after mechanical thrombectomy. *Ann Intensive Care* 2019; 9:59.
+1. **發炎反應**：破壞 blood-brain barrier（vasogenic edema），並造成神經元與膠質細胞氧化傷害（cytotoxic edema）；血中的**鐵**促進 hydroxyl radical 產生，游離鐵氧化膜脂質造成細胞死亡（**ferroptosis**）
+2. **阻塞 CSF 流動** → 阻塞性水腦、ICP 上升
+3. **Delayed cerebral ischemia（DCI）**：約 **1/3**，**第 4–14 天**；歸因於腦動脈與小動脈的 vasospasm 與血栓阻塞；是重要的併發症與死因
+4. **腦以外的發炎性傷害**：常見 **ARDS**、**AKI**
 
-**Additional references as cited in source text.**
+#### 處置
+
+**立即處理：降低再出血風險**
+
+1. **盡快反轉抗栓藥物**（Table 47.4、47.5）
+2. **矯正高血壓**：指引沒有目標值，但有證據顯示 SBP < 140 時再出血少 → **SBP ≤ 140** 是合理目標；降壓時不應增加心輸出量（可能促進出血）→ **labetalol** 合適
+3. **抗纖溶藥（TXA）無法預防再出血，不建議**
+
+**處理動脈瘤**
+
+- 預防再出血最好的方法是**閉塞動脈瘤**（如 clipping），需要神經外科或介入放射科
+- 病人不穩時可能困難，但**3 天內**處理預後較好，**不要拖過 7–10 天**
+
+**Delayed cerebral ischemia**
+
+1. **Nimodipine 60 mg PO q4h**，診斷後盡快開始，**持續 3 週**；可減少神經缺損，但**不影響存活**；**不建議 IV**（低血壓風險）
+2. **監測 DCI**：
+   - 臨床：新的局部缺損，或 **GCS 下降 2 分** → 要頻繁神經評估
+   - **CTA**、**TCD**（通常測 MCA 流速）偵測 vasospasm 敏感度約 90%
+3. 嚴重 vasospasm：考慮**動脈內血管擴張劑或血管成形術**
+
+**ICP**
+
+- ICP monitoring 建議同 ICH
+- 發生水腦者放引流導管，也可監測 ICP；一般以定期引流維持 **ICP < 20 mm Hg**
+- 存活者常需要永久性 CSF 分流到腹腔
+
+**一般措施**
+
+1. **VTE 可達 25%** → **一定要血栓預防**；動脈瘤處理後 **enoxaparin 40 mg SC qd** 已被安全使用
+2. **發燒**常見且不利預後，但用退燒藥或降溫裝置壓燒**沒有改善預後**
+3. 前 72 小時**高血糖**不利預後，但 SAH 指引沒有血糖控制建議
+4. **低鈉**約 **35%**，可能是 cerebral salt wasting，臨床意義未定
+
+---
+
+### 四、A Final Word：成效在哪裡？
+
+Thrombolysis 與 mechanical thrombectomy 帶來很高的期待，也推動了醫院廣設 stroke center 與 stroke team。Marino 估算實際成效（美國數據）：
+
+| 項目 | 數字 |
+|---|---|
+| 每年中風 | 795,000 |
+| Ischemic stroke（85%） | 676,000 |
+| 接受 lytic（5%）和/或取栓（2%）（7%） | 47,320 |
+| 從 reperfusion 受益（每 9 人 1 人） | 5,258 |
+| **受益者佔 ischemic stroke 比例** | **0.8%** |
+
+> 註：原書此處寫「7% of 696,000」，與上一行的 676,000 不一致；47,320 是 676,000 的 7%，696,000 應為筆誤。
+
+---
+
+### 延伸閱讀（原書引用的指引與綜論，節選）
+
+- Powers WJ, et al. Guidelines for the early management of patients with acute ischemic stroke (AHA/ASA). *Stroke* 2018; 49:e46–e99.
+- Hemphill JC, et al. Guidelines for the management of spontaneous intracerebral hemorrhage (AHA/ASA). *Stroke* 2015; 46:2032–2060.
+- Hoh BL, et al. 2023 guideline for the management of patients with aneurysmal subarachnoid hemorrhage (AHA/ASA). *Stroke* 2023; 54:e314–e379.
+- Frontera JA, et al. Guideline for reversal of antithrombotics in intracranial hemorrhage (NCS/SCCM). *Neurocrit Care* 2016; 24:6–46.
+- Holden DN, et al. Hypertonic saline use in neurocritical care for treating cerebral edema. *Am J Health Syst Pharm* 2023; 80:331–342.
+- Sarode R, et al. Efficacy and safety of a 4-factor PCC in patients on vitamin K antagonists presenting with major bleeding. *Circulation* 2013; 128:1234–1243.
+- Connolly SJ, et al. Full study report of andexanet alfa for bleeding associated with factor Xa inhibitors. *N Engl J Med* 2019; 380:1326–1335.
+- Dorhout Mees S, et al. Calcium antagonists for aneurysmal subarachnoid haemorrhage. *Cochrane Database Syst Rev* 2007; CD000277.
+
+完整文獻清單請見原書第 47 章。
