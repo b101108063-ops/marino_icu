@@ -4,924 +4,364 @@ specialty: "Critical Care Medicine"
 weight: 46
 chapter: "CH46"
 title: "Disorders of Movement"
-status: "只做部分詞彙替換，尚待完整翻譯"
+format: "精讀筆記"
 ---
-> ⚠️ 本章狀態：只做部分詞彙替換，尚待完整翻譯。
 
-## 第46章：運動障礙
-
-When we contemplate this life, we see motion as its principal
-characteristic, and when we take a farther view, we see that this
-motion must necessarily waste the machine in which it resides.
-
-This chapter describes three movement disorders that you are likely to encounter in the ICU: (a)
-involuntary movements (i.e., 癲癇發作), (b) weak or ineffective movements (i.e., 神經肌肉
-weakness), and (c) no movements (i.e., drug-induced 癱瘓). These conditions are aberrations
-of the motion described by John Young in the introductory quote, but they retain the ability to
-“waste” the human machine.
-
-John Young (a)
-
-### 癲癇發作（Seizures）
-
-The risk of 癲癇發作 in critically ill patients is determined primarily by the presence and type of
-brain injury, rather than the general condition of the patient (e.g., severity of shock). The
-conditions that typically produce new-onset 癲癇發作 are listed in Table 46.1, along with the
-reported frequency of 癲癇發作 (1–3). Also included in Table 46.1 is the frequency of
-troublesome 癲癇發作 that either persist or recur before the patient recovers from the prior one.
-This condition is known as 癲癇重積狀態（status epilepticus）, and it is the principal focus of this section.
-
-TABLE 46.1
-
-Reported Occurrence Rates of 癲癇發作（Seizures）
-
-Condition
-
-Traumatic Brain Injury
-
-Ischemic Brain Injury
-
-Encephalitis*
-
-Intracerebral Hemorrhage
-
-Subarachnoid Hemorrhage
-
-癲癇發作（Seizures）
-
-20–50%
-
-40%
-
-35–45%
-
-20–30%
-
-10–20%
-
-癲癇重積狀態
-
-15–25%
-
-30%
-
-20%
-
-10–20%
-
-15%
-
-No Neurologic Illness
-
-Acute Ischemic Stroke†
-
-4–15%
-
-2–5%
-
-<1%
-
-—
-
-*Includes infectious and autoimmune encephalitis.
-† Includes only the early period (one week) after acute stroke.
-Data from References 1–3.
-
-Types of 癲癇發作（Seizures）
-癲癇發作（Seizures） are classified by the presence or absence of abnormal movements (convulsive versus
-nonconvulsive 癲癇發作), the type of abnormal movement (e.g., tonic–clonic, myoclonic), and the
-extent of involvement (generalized versus focal 癲癇發作).
-
-Abnormal Movements
-The movements associated with 癲癇發作 can be tonic (caused by sustained muscle contraction),
-clonic (rhythmic movements with a regular amplitude and frequency) or myoclonic (irregular,
-jerky movements that vary in amplitude and frequency). The abnormal movements can also be
-familiar but repetitive (e.g., chewing or lip smacking); these are called automatisms. Of interest,
-myoclonus is not universally regarded as a 癲癇發作 because it is not associated with rhythmic
-discharges on the EEG (4).
-
-Generalized vs. Focal 癲癇發作（Seizures）
-Generalized 癲癇發作 arise from synchronous, rhythmic electrical discharges that involve most of
-the cerebral cortex, and they are always associated with loss of consciousness. However, they are
-not always associated with abnormal (convulsive) movements. Focal 癲癇發作 arise from discrete
-areas of the brain, and may or may not be accompanied by loss of consciousness. However, focal
-癲癇發作 often progress to generalized 癲癇發作 (1).
-
-Partial Complex 癲癇發作（Seizures）
-Partial complex 癲癇發作 are nonconvulsive 癲癇發作 that produce behavioral changes. The typical
-manifestation is a patient who is awake but not aware of the surroundings (similar to absence
-癲癇發作). These are often preceded by an aura (e.g., a particular smell), and can be accompanied
-by automatisms.
-
-癲癇重積狀態
-Status epilepticus (SE) in adults is traditionally defined as ≥5 minutes of continuous 癲癇發作
-activity, or two or more discrete 癲癇發作 without an intervening period of consciousness (5).
-There are about 20 different types of SE (5), but the ones most likely to be seen in the ICU are
-(a) generalized convulsive and nonconvulsive SE, (b) myoclonic SE, and (c) focal motor SE
-(with and without loss of consciousness). Nonconvulsive SE is of particular interest as a source
-of impaired consciousness.
-
-TABLE 46.2
-
-Clinical Manifestations of Nonconvulsive 癲癇重積狀態
-
-#### Impaired Consciousness
-
-Others
-Confusion (49%)
-Coma (22%)
-Lethargy (21%)
-
-Speech Disturbances (15%)
-Myoclonus (13%)
-Bizarre Behavior (11%)
-Agitation or Delirium (8%)
-Hallucinations (6%)
-
-Frequency of occurrence in parentheses. From Reference 6.
-
-Nonconvulsive SE
-Nonconvulsive SE is an elusive diagnosis because the clinical manifestations are varied and
-atypical for 癲癇發作. This is demonstrated in Table 46.2, which shows the clinical manifestations
-in 105 reported cases of nonconvulsive SE (6). Impaired consciousness (i.e., confusion, coma, or
-lethargy) was the most common manifestation, and was present in about 80% of cases. The
-remaining manifestations included speech disturbances, bizarre behavior, agitation, delirium, and
-hallucinations.
-
-The importance of nonconvulsive 癲癇發作 as a cause of impaired consciousness is
-
-demonstrated by the following observations:
-
-1. In ICU patients with impaired consciousness, nonconvulsive 癲癇發作 have been detected in
-16% of the patients when continuous EEG monitoring is used (usually for 1–2 days) (7), and in
-4–8% of the patients when intermittent EEG recordings are used (7,8).
-
-2. Nonconvulsive 癲癇發作 have been detected in 37% of the EEGs obtained for the evaluation of
-
-impaired consciousness (9).
-
-Observations like these emphasize the need to consider nonconvulsive 癲癇發作 in any ICU
-patient with impaired consciousness, and to use continuous EEG monitoring when available.
-
-Treatment
-The pharmacotherapy of SE is divided into three steps, and the drugs involved in each of these
-steps are presented in Tables 46.3 and 46.4. 癲癇發作（Seizures） that continue uninterrupted for longer than
-30 minutes can result in permanent neuronal injury (5), emphasizing the need for prompt
-suppression of SE. Note: The treatment of SE presented here is primarily intended for
-generalized convulsive SE (10), but it is also used (with less success) for nonconvulsive SE.
-
-Step 1: Benzodiazepines
-Benzodiazepines are the first-line drugs of choice for the rapid termination of generalized SE
-(10). Intravenous lorazepam is the preferred agent (10,11), and intramuscular midazolam is
-effective when IV access is problematic (12). Intravenous diazepam is also effective, but is not
-favored because of rapid washout from the brain, which increases the risk of 癲癇發作 recurrence
-(1).
-
-LORAZEPAM: Intravenous lorazepam can terminate generalized convulsive SE in about two
-minutes, and the effect lasts for 6–12 hours (11). The recommended dosage is 0.05–0.1 mg/kg
-(or 4 mg) IV over 2 minutes, which can be repeated once if needed.
-
-MIDAZOLAM: Midazolam can be given by IV or intramuscular (IM) injection, and the
-
-recommended dose is 0.15 mg/kg, or 10 mg (10). IM midazolam is as effective as IV lorazepam
-(12), and the IM route is advantageous when IV access is problematic (e.g., in the prehospital
-setting).
-
-Step 2: Anticonvulsants
-About one-third of cases of generalized SE do not respond to 苯二氮平類藥物（benzodiazepines） (13), and the next
-step is the administration of a nonsedating anticonvulsant: i.e., levetiracetam, fosphenytoin, or
-valproic acid. All are equivalent in terminating SE (which occurs in about half of the cases) (14),
-but levetiracetam is often favored because it has fewer side effects.
-
-LEVETIRACETAM (KEPPRA®): The recommended dose of levetiracetam in generalized SE is 60
-mg/kg IV, infused over 5–15 minutes, with a maximum single dose of 4,500 mg (10). If
-necessary, the drug can be continued at a dose of 1,000 mg IV every 12 hours, and serum drug
-levels can be used to adjust dosage. There is no risk of hypotension or respiratory depression,
-and no drug interactions.
-
-FOSPHENYTOIN: Fosphenytoin is a water-soluble prodrug that produces less cardiac depression
-and hypotension than phenytoin because it does not contain the solvent propylene glycol. (See
-Chapter 6 for a description of propylene glycol toxicity.) As a result, fosphenytoin can be infused
-three times faster than phenytoin (at 150 mg/min) (15). The dosing is the same as phenytoin, but
-is expressed as phenytoin equivalents (PE), as shown in Table 46.3. If the drug is effective,
-maintenance therapy is started at 100 mg PE IV every 8 hours, and serum levels are monitored to
-guide dosing.
-
-The parent drug, phenytoin, has several undesirable features, including CNS toxicity
-(lethargy, confusion, ataxia) and multiple drug interactions (due to its metabolism by the
-cytochrome P450 system in the liver). The conversion of fosphenytoin to phenytoin is increased
-in liver failure, and careful monitoring of serum phenytoin levels is advised in patients with
-hepatic insufficiency.
-
-TABLE 46.3
-
-Drugs Regimens for 癲癇重積狀態
-
-Drug
-
-Recommendations
-
-Step 1: Benzodiazepines
-
-Lorazepam
-
-Midazolam
-
-Dosing: 0.1 mg/kg (or 4 mg) IV over 2 min. Repeat in 5 min, if needed.
-Comment: The preferred drug regimen for terminating SE. Onset of action is <2 min, and effect
-
-lasts 6–12 hrs.
-
-Dosing: 0.15 mg/kg (or 10 mg) IV, or by intramuscular (IM) injection.
-Comment: IM midazolam is as effective as IV lorazepam, and the IM route is advantageous
-
-when IV access is problematic (e.g., in the field).
-
-Step 2: Anticonvulsants
-
-Levetiracetam
-
-Dosing: 60 mg/kg IV over 5–10 min. Max single dose is 4,500 mg.
-Comment: Is often preferred to the other anticonvulsants because it has few side effects.
-
-
-
-Fosphenytoin
-
-Dosing: 20 mg PE/kg IV at ≤150 mg/min. Max single dose is 1,500 mg PE.
-
-Comment: A water soluble prodrug with less risk of hypotension than phenytoin because it does
-
-not contain the solvent propylene glycol.
-
-Valproic Acid
-
-Dosing: 40 mg/kg IV over 5–10 min. Max single dose is 3,000 mg.
-Comment: As effective as the other anticonvulsants. Only side effect of con-cern is
-
-hyperammonemia, which creates a risk of encephalopathy.
-
-Drug dosing from the guidelines in Reference 10. PE = phenytoin equivalents.
-
-VALPROIC ACID: Valproic acid is equivalent to the other anticonvulsants for terminating SE (14)
-(see Table 46.3 for the recommended dose), and has relatively few side effects (16). However, it
-is far less popular than the other anticonvulsants (author’s observation). One side effect that has
-gained some attention is a 40% risk of hyperammonemia (17), which can produce an
-encephalopathy.
-
-Step 3: Refractory 癲癇重積狀態
-About 10–15% of cases of generalized SE are refractory to step 1 and 2 drugs, and the treatment
-for these cases is anesthetic doses of one of the drugs in Table 46.4. There is no evidence that
-one drug regimen is superior to the others, and selection is often based on familiarity. Patients
-should be intubated and on 機械通氣 prior to starting these drugs, as they all
-depress ventilation in the recommended doses. Continuous EEG monitoring is also advised, and
-at this point, consultation with a critical care neurologist or epileptologist is the best option.
-(Note: Drugs other than those in Table 46.4 can be used for refractory SE, including thiopental,
-phenobarbital, and ketamine. The dosing regimens for these drugs are available in Reference 1.)
-
-Outcomes
-The in-hospital mortality rates are as high as 21% for generalized convulsive SE, about 50% for
-generalized nonconvulsive SE, and as high as 61% for refractory SE (7).
-
-TABLE 46.4
-
-Drug Regimens for Refractory 癲癇重積狀態
-
-Drug
-
-Propofol
-
-Start with an IV bolus dose of 1–2 mg/kg, and begin infusion at 1 mg/kg/hr. Titrate upward as
-needed to max dose rate of 15 mg/kg/hr (or 5 mg/kg/hr if infusion longer than 48 hrs).
-
-Dosing Regimens
-
-Midazolam Load with 0.2 mg/kg IV, then infuse at 0.2 mg/kg/hr, and titrate upward as needed to a max. dose
-
-rate of 4 mg/kg/hr.
-
-Pentobarbital Load with 5–15 mg/kg IV over one hr, then begin infusion at 1 mg/kg/hr. Titrate upward, if needed,
-
-to a max. dose rate of 5 mg/kg/hr.
-
-Dosing regimens from Reference 1.
-
-### Neuromuscular Weakness Syndromes
-
-The following is a description of 神經肌肉 weakness syndromes that you may encounter in
-the ICU.
-
-重症肌無力
-Myasthenia gravis (MG) is an autoimmune disease produced by antibody-mediated destruction
-of 乙醯膽鹼 receptors on the postsynaptic side of 神經肌肉 junctions (18). Skeletal
-muscles are the only target of this illness.
-
-Predisposing Conditions
-MG can be triggered by major surgery or a concurrent illness. Thymomas are responsible for
-10% of cases of MG (18). MG can also be aggravated by major surgery, physiological stress, and
-drugs that can impair 神經肌肉 transmission. The drugs that can aggravate MG are listed in
-Table 46.5. These drugs should not be used in patients with MG. However, note that high-dose
-corticosteroids are listed as aggravating MG, which is concerning because high-dose steroids are
-used to treat MG. (For more on this, see Reference 20.)
-
-TABLE 46.5
-
-Drugs that can Exacerbate 重症肌無力
-
-1. Antibiotics: aminoglycosides, fluoroquinolones, macrolides, penicillins
-
-2. Cardiovascular Drugs: β-blockers, calcium channel blockers, class Ia antiarrhythmics (procainamide, quinidine,
-
-disopyramide)
-
-3. Neuromuscular Blockers: both depolarizing and non-depolarizing agents
-
-4. Others: high-dose steroids*, inhalational anesthetics, magnesium, lithium
-
-*High-dose steroids are also used to treat 重症肌無力（myasthenia gravis）. The list of drugs is from References 19 and 20.
-
-Clinical Features
-Skeletal muscle weakness is the sole manifestation of MG, and the weakness has the following
-characteristics:
-
-1. The eye muscles (i.e., eyelid and oculomotor muscles) are always involved, and the earliest
-signs of MG are diplopia and ptosis. Symmetrical limb weakness usually follows, but in 15%
-of cases, the weakness is confined to the eye muscles (18).
-
-2. The muscle weakness typically worsens with muscle activity, and improves with rest.
-
-3. The deficit is purely motor, and deep tendon reflexes are preserved.
-
-4. Progressive disease leads to weakness of the diaphragm and chest wall muscles, and rapid
-progression to 呼吸衰竭, called myasthenic crisis, occurs in 15–20% of patients (21).
-
-Diagnosis
-The diagnosis of MG is suggested by the pattern of muscle weakness, with ptosis as a dominant
-feature. Confirmatory diagnostic tests include the ice test, and serum antibody levels.
-
-ICE TEST: The ice test is based on the premise that cooling can improve 神經肌肉
-transmission in MG. The test is performed on an eyelid with ptosis, and the distance between the
-upper and lower eyelids (the edges of the palpebral fissure) is measured. An ice pack (or plastic
-glove filled with ice) is then placed on the eyelid (with the eyes closed) for 2 minutes. An
-increase of 2 mm in the distance between the upper and lower eyelids is a positive test, and helps
-confirm the diagnosis of MG. This is illustrated in Figure 46.1. A positive ice test has a
-sensitivity and specificity of 80% for the diagnosis of MG (22).
-
-AUTOANTIBODY ASSAYS: The presence of 乙醯膽鹼 (Ach) receptor antibodies in the serum
-confirms the diagnosis of MG. About 10–15% of patients with MG will not have Ach antibodies
-in the blood (18), and for these cases, a muscle-specific kinase (MuSK) antibody should be
-assayed. This antibody is present in about 40% of MG patients who have no detectable Ach
-antibodies (23).
-
-Management in the ICU
-Most cases of MG that are severe enough to warrant ICU-level care have respiratory muscle
-weakness, with some degree of respiratory insufficiency. The principal concern in these patients
-is determining when 氣管內插管 is necessary.
-
-FIGURE 46.1 Illustration of a positive ice test for the diagnosis of 重症肌無力（myasthenia gravis）. An
-icepack is applied to the eyelid with ptosis for 2 minutes, and this results in an increase in the
-distance between the upper and lower eyelids.
-
-INTUBATION: The deterioration in 呼吸器y status can be very rapid in MG, so 氣管內插管 should
-not be delayed until the patient is in extremis. Measurements of 肺活量 and maximum
-inspiratory pressure (i.e., the negative pressure generated by a maximum inspiratory effort
-against a closed valve) can be used to guide decisions about 氣管內插管. A 肺活量 of ≤15
-mL/kg (or <1 liter), and a maximum inspiratory pressure of –20 cm H2O (normal being >–100
-cm H2O) should prompt serious consideration of 氣管內插管 and 機械通氣 (21).
-Noninvasive ventilation with BIPAP (described in Chapter 26) should only be considered if an
-improvement in respiratory status is expected in the next few days (which is usually not the
-case).
-
-TREATMENT FOR MYASTHENIC CRISIS: There are two options for treating severe MG with
-
-呼吸衰竭 (i.e., myasthenic crisis) (21):
-
-1. Intravenous immunoglobulin, or IVIG, (to neutralize the pathologic antibodies) in a dose of 2
-
-grams per kilogram body weight, administered over 2–5 days.
-
-2. Plasmapheresis (to remove the pathologic antibodies from the bloodstream), which typically
-involves 5 sessions over 7–10 days, with each session exchanging 1.0 to 1.5 plasma volumes.
-
-Both treatments are equally effective, and will produce a favorable response in about 70% of
-patients (21). However, 血漿置换（plasmapheresis） is favored because it produces a faster response: i.e., the
-response to IVIG is not evident for 4–5 days, while the response to 血漿置换（plasmapheresis） may be
-apparent after the second session (21).
-
-PYRIDOSTIGMINE: Pyridostigmine (Mestinon®) is an 乙醯膽鹼sterase inhibitor that is typically
-given to patients with mild-to-moderate MG (24,25). However, the drug is not used when MG
-progresses to 呼吸衰竭, because one of the side effects is to increase respiratory
-secretions (cholinergic effect).
-
-CORTICOSTEROIDS: High-dose methylprednisolone (2 grams daily for two days) has been used to
-treat myasthenic crisis, with some evidence of success (26). However, this treatment is debated
-because of reports that high-dose corticosteroids can also aggravate MG, as mentioned earlier. It
-certainly seems wise to withhold this treatment in patients who are responding satisfactorily to
-IVIG or 血漿置换（plasmapheresis）.
-
-OTHER CONSIDERATIONS:
-
-1. Prophylaxis for venous thromboembolism (e.g., enoxaparin 40 mg daily) is considered
-particularly important in diseases with 神經肌肉 weakness, because of limited mobility.
-
-2. Patients with bulbar weakness can also have difficulty swallowing, which creates a risk of
-aspiration of saliva into the airways. Patients who are not intubated should therefore have a
-swallowing evaluation to assess the risk of aspiration.
-
-3. Patient’s with new-onset MG should have a contrast-enhanced CT of the chest to search for a
-thymoma. If one is present, a thymectomy may be appropriate to reduce the need for
-immunotherapy. This decision, and the use of immunotherapy for long-term management of
-MG, will be the purview of a neurologist.
-
-Outcomes
-About 95% of patients who are hospitalized with MG will survive the hospitalization (21), but
-few will recover completely (18).
-
-Guillain–Barré Syndrome
-The Guillain–Barré syndrome (GBS) is an inflammatory demyelinating polyneuropathy that
-often follows an acute infectious illness (by 1 to 3 weeks). Infectious organisms that predispose
-to GBS include Campylobacter jejuni, Zika virus, and SARS coronavirus-2 (27). An immune
-mechanism is suspected, and molecular mimicry has been implicated (27). (Note: In molecular
-mimicry, antibodies to a component of pathogens cross-react with a component of peripheral
-nerves.)
-
-Clinical Features
-The clinical presentation of GBS is characterized by paresthesias and symmetrical limb
-weakness (upper and lower limbs) that progresses over a few days to a few weeks. Progression to
-呼吸衰竭 occurs in 25% of cases (28), and autonomic instability is a feature in advanced
-cases (29). The condition resolves spontaneously in about 80% of cases, but residual
-neurological deficits are common (28).
-
-The features that distinguish GBS from 重症肌無力（myasthenia gravis） are shown in Table 46.6. There is
-no oculomotor weakness in GBS, although there is a GBS variant known as the Miller Fisher
-syndrome that presents with ophthalmoplegia and ataxia (30). Another characteristic feature of
-GBS is the deep tendon reflexes, which are diminished or absent.
-
-Diagnosis
-The diagnosis of GBS is based on the clinical presentation (symmetrical limb weakness
-presenting within a few weeks of an infection), and nerve conduction studies that show a
-decrease in nerve conduction velocity. Lumbar puncture is often performed to rule out other
-conditions, and the cerebrospinal fluid shows elevated protein levels in patients with GBS (31).
-
-TABLE 46.6
-
-Features that Distinguish Guillain–Barré Syndrome from
-重症肌無力
-
-Feature
-
-Guillain–Barré Syndrome
-
-重症肌無力
-
-Oculomotor Weakness
-
-Fatigable Weakness
-
-No
-
-No
-
-Deep Tendon Reflexes
-
-Diminished
-
-Autonomic Instability
-
-Nerve Conduction
-
-Cerebrospinal Fluid
-
-Yes
-
-Slowed
-
-↑ Protein
-
-Yes
-
-Yes
-
-Intact
-
-No
-
-Normal
-
-Normal
-
-Treatment
-Patients with GBS who require ICU-level care are managed in a very similar fashion to the
-management described for 重症肌無力（myasthenia gravis）.
-
-1. Respiratory deterioration can be rapid, and monitoring the 肺活量 and negative
-
-inspiratory pressure can help in timely 氣管內插管, before the patient is in extremis.
-
-2. Patients who are unable to walk unaided, or have 呼吸衰竭, should be treated with
-intravenous immunoglobulin or 血漿置换（plasmapheresis） (31), using the same regimens described
-earlier for 重症肌無力（myasthenia gravis）. Both treatments are considered equivalent, and no preference is
-given in the most recent guidelines on GBS (31).
-
-PAIN: Pain can be prominent in the acute and resolving stages of GBS, and is considered to be
-neuropathic rather than nociceptive pain. The recommendation from the guidelines on GBS is
-gabapentin (Neurontin®) in a dose of 300 mg three times daily (31). However, opioids should
-also be considered for more immediate pain relief, since they can be effective for relieving
-neuropathic pain (32).
-
-Outcomes
-In the United States, about 97% of patients who are hospitalized for GBS will survive the
-hospital stay (33), but 10–15% of these patients will be severely disabled (34).
-
-Critical Illness Neuromyopathy
-The disorders known as ICU相關多發性神經病變（CIP） (CIP) and ICU相關肌肉病變（CIM）
-(CIM) are secondary disorders, and typically occur in patients with severe systemic
-inflammatory diseases (35–37). These disorders often co-exist in the same patient, and become
-apparent when patients fail to wean from 機械通氣.
-
-Pathogenesis
-
-1. CIP is a diffuse sensory and motor axonal neuropathy that is particularly prevalent in patients
-with severe sepsis and septic shock (37). It affects both limb and truncal muscles, and is
-considered the most common peripheral neuropathy in critically ill patients (38).
-
-2. CIM is a diffuse inflammatory myopathy that involves both limb and truncal muscles (39).
-Predisposing conditions include severe sepsis and septic shock, immobility (e.g., by
-神經肌肉 癱瘓), and hyperglycemia (36,37). An acute myopathy that resembles CIM
-has also been reported in 呼吸器-dependent asthmatic patients who were 癱瘓 and
-treated with high dose steroids (40).
-
-The common denominator in both CIP and CIM is severe or progressive systemic inflammation
-(36,37), so both conditions could represent inflammatory organ injury. This would then add to
-the spectrum of inflammatory organ injury described in critically ill patients (see Table 17.1).
-This topic is revisited in the very last section of the chapter (A FINAL WORD).
-
-Clinical Features
-Both CIP and CIM produce a flaccid 癱瘓 in limb and truncal muscles, associated with
-hyporeflexia or areflexia (36). However as just mentioned, these conditions often go undetected
-until there is an unexplained failure to remove a patient from 機械通氣.
-
-1. The diagnosis of CIP is secured by nerve conduction studies, which show slowed conduction
-
-in sensory and motor fibers (41).
-
-2. The diagnosis of CIM can be confirmed by electromyography (which shows myopathic
-change) and by muscle biopsy (which shows loss of myosin filaments, and inflammatory
-infiltration) (39).
-
-Management
-There is no treatment for CIP or CIM. Several measures have been proposed to reduce the risk of
-these disorders (e.g., early ambulation, improved nutrition), but none have been validated (and
-none are directed at the inflammatory nature of the disorders).
-
-Outcomes
-These conditions can be devastating in 呼吸器-dependent patients, because they prevent
-weaning from 呼吸器y support. Complete recovery is expected in about half the patients (41),
-but it can takes months to recover.
-
-### Drug-Induced Paralysis
-
-Neuromuscular blocking agents produce a flaccid 癱瘓 that is used in the following
-situations: (a) to facilitate endotracheal 氣管內插管, (b) to prevent shivering during induced
-hypothermia, and (c) to promote synchronous 機械通氣 in patients who are
-severely agitated (42).
-
-These agents act by binding to 乙醯膽鹼 (Ach) receptors on the postsynaptic side of
-神經肌肉 junctions. Once bound, there are two different modes of action: (a) depolarizing
-agents produce a sustained depolarization of the postsynaptic membrane, and (b) non-
-depolarizing agents act by competitive inhibition of Ach binding to the postsynaptic receptors.
-Both actions effectively block the transmission of electrical impulses from nerve to muscle.
-
-Commonly Used Agents
-The comparative features of three commonly used 神經肌肉 blocking agents are shown in
-Table 46.7 (43). Note: Many experts recommend that ideal body weight be used for dosing of
-神經肌肉 blockers (42).
-
-TABLE 46.7
-
-Properties of Commonly-Used Neuromuscular Blocking
-Agents
-
-Intubating Dose (IV)
-
-Onset Time
-
-Clinical Duration
-
-Infusion Dose
-
-Cardiovascular Effects
-
-Contraindications
-
-Succinylcholine
-
-Rocuronium
-
-Cisatracurium
-
-1–1.5 mg/kg
-
-1–1.5 min
-
-7–12 min
-
-1.0 mg/kg
-
-1.5–3 min
-
-0.15–0.2 mg/kg
-
-5–7 min
-
-50–70 min
-
-35–50 min
-
-—
-
-5–12 µg/kg/min
-
-1–3 µg/kg/min
-
-Bradycardia
-
-Multiple†
-
-None
-
-None
-
-None
-
-None
-
-None
-
-#### Influence of Renal or Hepatic Dysfunction
-
-None
-
-Prolonged effect with liver failure
-
-†Contraindications to succinylcholine include 高血鉀, malignant hyperthermia, rhabdomyolysis, burns, and
-immobility from spinal chord injury.
-Properties of the 神經肌肉 blockers from Reference 43.
-
-Succinylcholine
-
-Succinylcholine is the only depolarizing agent available, and has both a rapid onset of action
-(60–90 seconds) and a rapid recovery time (7–12 minutes). Because of these features,
-succinylcholine is popular for rapid-sequence endotracheal 氣管內插管.
-
-SIDE EFFECTS: Succinylcholine-induced depolarization of skeletal muscle promotes the efflux of
-K+ from muscle cells. This can be associated with up to a 0.5 mEq/L rise in the serum K+ (44),
-but this effect is without consequence if the baseline serum K+ is not elevated. However, life-
-threatening 高血鉀 can occur when succinylcholine is given to patients with 高血鉀,
-or to patients with malignant hyperthermia, rhabdomyolysis, burns, or immobility from spinal
-cord injury. As a result, succinylcholine is contraindicated in these conditions.
-
-Rocuronium
-Rocuronium is a non-depolarizing 神經肌肉 blocker with a rapid onset of action (1.5–3
-minutes) and an “intermediate” duration of clinical effect (30–70 min). It has no cardiovascular
-side effects, and has gradually replaced vecuronium, a related drug with a more delayed onset of
-action. Rocuronium has a prolonged effect in patients with hepatic dysfunction (43), but the
-extent of the prolongation has not been adequately studied.
-
-INTUBATION: Because of the rapid onset of action, rocuronium can be used for endotracheal
-氣管內插管 when succinylcholine is contraindicated. At a dose of 1.0 mg/kg, rocuronium has a
-rapid onset that is equivalent to a 1.0 mg/kg dose of succinylcholine (45). The only concern with
-rocuronium is the prolonged duration of effect (about one hour), which can be problematic if the
-airway is not secured in a timely fashion. In this situation, rapid reversal of rocuronium with
-sugammadex (16 mg/kg) is advised. (See later for reversal agents.)
-
-Cisatracurium
-Cisatracurium is a non-depolarizing agent with a prolonged onset of action (5–7 min) and an
-intermediate duration of effect (35–50 min). Unlike a related agent (atracurium), cisatracurium
-does not cause histamine release, and it has no cardiovascular side effects (43). Blood levels of
-cisatracurium are not influenced by renal or liver failure, which makes it an appealing
-神經肌肉 blocker for ICU patients.
-
-Monitoring
-The standard method of monitoring drug-induced 癱瘓 is to apply a series of four low-
-frequency (2 Hz) electrical pulses to the ulnar nerve at the forearm, and observe for adduction of
-the thumb. Total absence of thumb adduction is evidence of excessive block. The desired goal is
-1 or 2 perceptible twitches, and the drug infusion is adjusted to achieve that end-point (30).
-
-Reversal Agents
-There are two agents that can reverse 神經肌肉 blockade: neostigmine and sugammadex.
-
-Neostigmine
-Neostigmine blocks the breakdown of Ach (by inhibiting the 乙醯膽鹼sterase enzyme), and
-the subsequent increase in Ach is enough to overcome the competitive blockade by the
-nondepolarizing agents. (There are
-pyridostigmine, but neither is used as a reversal agent.)
-
-two other “anticholinesterases”, edrophonium and
-
-DOSAGE: The dose of neostigmine needed to reverse 神經肌肉 癱瘓 is dependent on
-several factors, including the 神經肌肉 blocker, the depth of 癱瘓, and the anesthetic
-agent that is used. An intravenous neostigmine dose of 70 μg/kg can reverse a moderate level of
-癱瘓, but the recovery time can vary from 8 to 45 minutes, depending on the other factors
-just mentioned (43). The dose of neostigmine should never exceed 70 μg/kg because of the risk
-of parasympathomimetic side effects (43).
-
-Sugammadex
-Sugammadex is a reversal agent that binds directly to the aminosteroid class of 神經肌肉
-blockers (i.e., rocuronium, vecuronium, and pancuronium). It binds most tightly to rocuronium,
-but is equally effective for vecuronium. (The binding to pancuronium is far less extensive.)
-
-DOSAGE: The dose of sugammadex depends on the depth of 癱瘓. To reverse rocuronium
-within minutes after it is administered (i.e., after an 氣管內插管), the sugammadex dose is 16
-mg/kg, and the reversal time is only 2–3 minutes (which is less than the recovery time for
-succinylcholine) (43). With deep 癱瘓, the dose of sugammadex is 4 mg/kg; with moderate
-癱瘓, the dose is 2 mg/kg, and the time for reversal is always 2–3 minutes (43). The reversal
-with sugammadex is much faster than with neostigmine, and there are no cholinergic side effects.
-
-A Plea to Avoid Prolonged Paralysis
-The experience of being awake while 癱瘓 is both horrifying and painful (46), and it is
-imperative to use heavy sedation, and at least some analgesia, while patients are 癱瘓.
-However, it is not possible to evaluate the adequacy of sedation or pain control while a patient is
-癱瘓 without continuous EEG monitoring (which is often not available for this purpose).
-The inability to ensure adequate sedation and pain control is a major reason to avoid prolonged
-periods of 神經肌肉 癱瘓 whenever possible. This will also reduce the risk of the
-following complications: (a) ICU相關肌肉病變（CIM）, (b) “hypostatic” pneumonia (from pooling
-of respiratory secretions in dependent lung regions), (c) venous thromboembolism, and (d)
-pressure ulcers on the skin.
-
-### A Final Word
-
-Inflammation Strikes Again
-One of the central themes in this book is the harm inflicted by severe or progressive systemic
-inflammation in critically ill patients. Inflammatory injury is responsible for the acute respiratory
-distress syndrome (see Chapter 24) and for many cases of acute kidney injury (see Chapter 34),
-and inflammation has a pivotal role in the multiorgan failure associated with septic shock (see
-Chapter 17) and with the post-cardiac arrest period (see Chapter 21). This chapter adds to this list
-by revealing
-illness
-polyneuropathy) and skeletal muscle (i.e., ICU相關肌肉病變（CIM）). Considering the swath of
-
-inflammation can damage peripheral nerves (i.e., critical
-
-that
-
-damage that can be inflicted by inflammation, it seems apparent that inflammation is the most
-lethal force that you (and the patients) will face in the ICU.
-
-References
-a. Young J. Senior Dissertation: University of Pennsylvania School of Medicine, 1803.
-
-癲癇發作（Seizures）
-
-1. Rosetti AO, Claasen J, Gaspard N. Status epilepticus in the ICU. Intensive Care Med 2024; 50:1–16.
-2. Sutter R. Are we prepared to detect subtle and nonconvulsive 癲癇重積狀態（status epilepticus） in critically ill patients? J Clin Neurophysiol
-
-2016; 33:25–31.
-
-3. Camilo O, Goldstein LB. 癲癇發作（Seizures） and epilepsy after acute ischemic stroke. Stroke 2004; 36:1769–1775.
-4. Meierkord H, Boon P, Engelsen B, et al. EFNS guideline on the management of 癲癇重積狀態（status epilepticus） in adults. Eur J Neurol
-
-2010; 17:348–355.
-
-5. Trinka E, Cock H, Hesdorffer D, et al. A definition and classification of 癲癇重積狀態（status epilepticus） – Report of the ILAE Task Force
-
-on Classification of 癲癇重積狀態. Epilepsia 2015; 56:1515–1523.
-
-6. Sutter R, Rüegg S, Kaplan PW. Epidemiology, diagnosis, and management of nonconvulsive 癲癇重積狀態（status epilepticus）. Neurol Clin
-
-Pract 2012; 2:275–286.
-
-7. Rossetti AO, Schindler K, Sutter R, et al. Continuous vs routine 腦電圖（EEG） in critically ill adults with altered
-
-consciousness and no recent 癲癇發作: a multicenter randomized clinical trial. JAMA Neurol 2020; 77:1225–1232.
-
-8. Towne AR, Waterhouse EJ, Boggs JG, et al. Prevalence of nonconvulsive 癲癇重積狀態（status epilepticus） in comatose patients. Neurology
-
-2000; 54:340–345.
-
-9. Privitera M, Hoffman M, Moore JL, Jester D. EEG detection of nontonic-clonic 癲癇重積狀態（status epilepticus） in patients with altered
-
-consciousness. Epilepsy Res 1994; 18:155–166
-
-10. Glauser T, Shinnar S, Gloss D, et al. Evidence-based guidelines: Treatment of convulsive 癲癇重積狀態（status epilepticus） in children and
-
-adults: Report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr 2016; 16:48–61.
-
-11. Kienitz R, Kay L, Beuchat I, et al. Benzodiazepines in the management of 癲癇發作 and 癲癇重積狀態（status epilepticus）: a review of routes
-
-of delivery, pharmacokinetics, efficacy, and tolerability. CNS Drugs 2022; 36:951–975.
-
-12. Silbergleit R, Durkalski V, Lowenstein D, et al. Intramuscular versus intravenous therapy for prehospital 癲癇重積狀態（status epilepticus）. N
-
-Engl J Med 2012; 366:591–600.
-
-13. Treiman DM, Meyers PD, Walton NY, et al. A comparison of four treatments for generalized convulsive 癲癇重積狀態（status epilepticus）. N
-
-Engl J Med 1998; 339:792–798.
-
-14. Kapur J, Elm J, Chamberlain JM, et al. Randomized trial of three anticonvulsant medications for 癲癇重積狀態（status epilepticus）. N Engl J
-
-Med 2019; 381:2103–2113.
-
-15. Fischer JH, Patel TV, Fischer PA. Fosphenytoin: clinical pharmacokinetics and comparative advantages in the acute treatment
-
-of 癲癇發作. Clin Pharmacokinetics 2003; 42:33–58.
-
-16. Trinka E, Höfler J, Zerbs A, Brigo F. Efficacy and safety of intravenous valproate for 癲癇重積狀態（status epilepticus）: a systematic review.
-
-CNS drugs 2014; 28:623–639.
-
-17. Nordlund LJ. Intravenous use of valproic acid in 癲癇重積狀態（status epilepticus） is associated with a high risk of hyperammonemia. Seizure
-
-2019; 69:20–24.
-
-重症肌無力
-
-18. Gilhus NE. Myasthenia gravis. N Engl J Med 2016; 375:2570–2581.
-19. Sheikh S, Alvi U, Soliven B, Rezania K. Drugs that can induce or cause deterioration of 重症肌無力（myasthenia gravis）: an update. J Clin
-
-Med 2021; 10:1537.
-
-20. Lotan I, Hellmann MA, Wilf-Yarkoni A, Steiner I. Exacerbation of 重症肌無力（myasthenia gravis） following corticosteroid treatment:
-
-what is the evidence? A systematic review. J Neurol 2021; 268:4573–4586.
-21. Claytor B, Cho S-M, Li Y. Myasthenic Crisis. Muscle Nerve 2023; 68:8–19.
-22. Golnik KC, Oena R, Lee AG, Eggenberger ER. An ice test for the diagnosis of 重症肌無力（myasthenia gravis）. Ophthalmology 1999;
-
-106:1282–1286.
-
-23. McConville J, Farrugia ME, Beeson D, et al. Detection and characterization of MuSK antibodies in seronegative myasthenia
-
-gravis. Ann Neurol 2004; 55:580–584.
-
-24. Berrouschot J, Baumann I, Kalischewski P, et al. Therapy of myasthenic crisis. Crit Care Med 1997; 25:1228–1235.
-25. Saperstein DS, Barohn RJ. Management of 重症肌無力（myasthenia gravis）. Semin Neurol 2004; 24:41–48.
-26. Lindberg C, Andersen O, Lefvert AK. Treatment of 重症肌無力（myasthenia gravis） with methylprednisolone pulse: a double blind study.
-
-Acta Neurol Scand 1998; 97:370–373.
-
-Guillain-Barré Syndrome
-
-27. Shahrizaila N, Lehmann HC, Kuwabara S. 格林-巴利症候群（Guillain-Barré syndrome）. Lancet 2021; 397:1214–1228.
-28. Hughes RA, Cornblath DR. 格林-巴利症候群（Guillain-Barré syndrome）. Lancet 2005; 366:1653–1666.
-29. Pfeiffer G, Schiller B, Kruse J, et al. Indicators of dysautonomia in severe 格林-巴利症候群（Guillain-Barré syndrome）. J Neurol 1999;
-
-246:1015–1022.
-
-30. Teener JW. Miller Fisher’s syndrome. Semin Neurol 2012; 32:512–516.
-31. van Doorn PA, Van den Bergh PYK, Hadden RDM, et al. European Academy of Neurology/Peripheral Nerve Society
-
-guideline on diagnosis and treatment of 格林-巴利症候群（Guillain-Barré syndrome）. Eur J Neurol 2023; 30:3646–3674.
-
-32. Eisenberg E, McNicol ED, Carr DB. Efficacy and safety of opioid agonists in the treatment of neuropathic pain of
-nonmalignant origin: systematic review and meta-analysis of randomized controlled trials. JAMA 2005; 293:3043–3052.
-33. Alshekhlee A, Hussain Z, Sultan B, Katiriji B. 格林-巴利症候群（Guillain-Barré syndrome）: incidence and mortality rates in US hospitals.
-
-Neurology 2008; 70:1608–1613,
-
-34. Jasti AK, Selmi C, Sarmiento-Monroy JC, et al. 格林-巴利症候群（Guillain-Barré syndrome）: causes, immuno-pathogenic mechanisms and
-
-treatment. Expert Rev Clin Immunol 2016; 12:1175–1180.
-
-Critical Illness Neuromyopathy
-
-35. Vanhorebeek I, Latronico N, Van den Berghe G. ICU-acquired weakness. Intensive Care Med 2020; 46:637–653.
-36. Chueng K, Rathbone A, Melanson M, et al. Pathophysiology and management of ICU相關多發性神經病變（CIP） and
-
-myopathy. J Appl Physiol 2021; 130:1479–1489.
-
-37. Hund E. Neurological complications of sepsis: ICU相關多發性神經病變（CIP） and myopathy. J Neurol 2001; 248:929–934.
-38. Maramatton BV, Wijdicks EFM. Acute 神經肌肉 weakness in the intensive care unit. Crit Care Med 2006; 34:2835–
-
-2841.
-
-39. Lacomis D. Critical illness myopathy. Curr Rheumatol Rep 2002; 4:403–408.
-40. Griffin D, Fairman N, Coursin D, et al. Acute myopathy during treatment of status asthmaticus with corticosteroids and
-
-steroidal muscle relaxants. Chest 1992; 102:510–514.
-
-41. van Mook WN, Hulsewe-Evers RP. Critical illness polyneuropathy. Curr Opin Crit Care 2002; 8:302–310.
-
-Drug-Induced Paralysis
-42. Murray MJ, DeBlock H, Erstad B, et al. Clinical practice guidelines for sustained 神經肌肉 blockade in the adult
-
-critically ill patient. Crit Care Med 2016; 40:2079–2103.
-
-43. Brull SJ. Neuromuscular blocking agents. In: Barash PG, Cullen BF, Stoelting RK, et al, eds. Clinical Anesthesia. 8th ed.
-
-Philadelphia: Wolters Kluwer, 2017:527–563.
-
-44. Koide M, Waud BE. Serum potassium concentrations after succinylcholine in patients with renal failure. Anesthesiology
-
-1972; 36:142–145.
-
-45. Andrews JI, Kumar N van den Brom RH, et al. A large simple randomized trial of rocuronium versus succinylcholine in
-
-rapid-sequence induction of anesthesia along with propofol. Acta Anaesthsiol Scand 1999; 43:4–8.
-
-46. Parker MM, Schubert W, Shelhamer JH, et al. Perceptions of a critically ill patient experiencing therapeutic 癱瘓 in an
-
-ICU. Crit Care Med 1984; 12:69–71.
+## Chapter 46: Disorders of Movement（精讀筆記）
+
+> 本頁是依原書第 46 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 46.x）供對照原書使用。
+
+**本章主軸**：ICU 常見的三種「動作異常」——**不自主的動（seizures）**、**無力的動（neuromuscular weakness）**、**完全不動（drug-induced paralysis）**。重點放在 status epilepticus 的三階段用藥、MG 與 GBS 的辨識和插管時機、critical illness neuromyopathy，以及 NMBA 的使用、監測與拮抗。
+
+## 導讀摘要
+
+- ICU seizure 風險主要取決於**腦傷的有無與種類**，而不是全身狀況
+- **Status epilepticus（SE）**：連續發作 ≥ 5 分鐘，或兩次發作之間意識沒有恢復；持續 > 30 分鐘可能造成永久神經損傷
+- **Nonconvulsive SE** 很常被漏掉：約 80% 以意識障礙表現；意識障礙的 ICU 病人用 continuous EEG 約 16% 可抓到 nonconvulsive seizure
+- SE 三步驟：**① benzodiazepine（IV lorazepam 或 IM midazolam）→ ② levetiracetam / fosphenytoin / valproate → ③ 麻醉劑量 propofol / midazolam / pentobarbital（先插管）**
+- **MG**：眼肌必然受影響、運動後加重、反射正常；**VC ≤ 15 mL/kg 或 MIP 達 −20 cm H₂O** 要認真考慮插管
+- Myasthenic crisis：**IVIG 2 g/kg 或 plasmapheresis**，效果相當，plasmapheresis 起效較快；危象時**不用 pyridostigmine**
+- **GBS**：感染後 1–3 週、對稱性上行無力、**反射減弱或消失**、自主神經不穩定、CSF protein 上升
+- **CIP/CIM**：常在**脫離呼吸器失敗**時才被發現；沒有特效治療
+- **Succinylcholine 禁忌**：hyperkalemia、malignant hyperthermia、rhabdomyolysis、燒傷、脊髓損傷造成的長期不動
+- **Cisatracurium** 不受肝腎功能影響，適合 ICU；監測 TOF 目標 **1–2 個 twitch**
+- **Sugammadex** 拮抗 rocuronium：插管後立即拮抗 16 mg/kg，2–3 分鐘內恢復
+- 肌肉鬆弛時一定要**足夠鎮靜與止痛**，並盡量避免長時間麻痺
+
+| 關鍵數值 | 內容 |
+|---|---|
+| SE 定義 | 連續 ≥ 5 min，或兩次發作間意識未恢復 |
+| Lorazepam | 0.1 mg/kg（或 4 mg）IV，2 分鐘內給完，必要時 5 分鐘後重複一次 |
+| Midazolam（IV/IM） | 0.15 mg/kg（或 10 mg） |
+| Levetiracetam | 60 mg/kg IV，最大 4,500 mg |
+| Fosphenytoin | 20 mg PE/kg IV，≤ 150 mg/min，最大 1,500 mg PE |
+| Valproic acid | 40 mg/kg IV，最大 3,000 mg |
+| MG 插管參考 | VC ≤ 15 mL/kg（或 < 1 L）、MIP 達 −20 cm H₂O |
+| IVIG | 2 g/kg，分 2–5 天 |
+| Plasmapheresis | 7–10 天內 5 次，每次交換 1.0–1.5 個血漿容積 |
+| Ice test 陽性 | 冰敷 2 分鐘後眼瞼裂增加 ≥ 2 mm |
+| Succinylcholine 使 K⁺ 上升 | 最多約 0.5 mEq/L |
+| Sugammadex | 立即拮抗 16 mg/kg；深度 4 mg/kg；中度 2 mg/kg |
+| Neostigmine 上限 | 70 µg/kg |
 
 ---
 
+### 一、Seizures
+
+#### 各種腦部疾病的發生率（Table 46.1 整理）
+
+| 疾病 | Seizure | Status epilepticus |
+|---|---|---|
+| Traumatic brain injury | 20–50% | 15–25% |
+| Ischemic brain injury（如心跳停止後） | ~40% | ~30% |
+| Encephalitis（感染性、自體免疫） | 35–45% | ~20% |
+| Intracerebral hemorrhage | 20–30% | 10–20% |
+| Subarachnoid hemorrhage | 10–20% | ~15% |
+| 無神經疾病 | 4–15% | < 1% |
+| Acute ischemic stroke（發病第一週） | 2–5% | — |
+
+#### Seizure 分類
+
+**依動作型態**
+
+| 型態 | 特徵 |
+|---|---|
+| Tonic | 持續性肌肉收縮 |
+| Clonic | 節律性、振幅與頻率規則的動作 |
+| Myoclonic | 不規則、抽動式，振幅頻率不一；因 EEG 上沒有節律性放電，**不一定被視為 seizure** |
+| Automatisms | 重複的熟悉動作，如咀嚼、咂嘴 |
+
+**依範圍**
+
+- **Generalized**：大部分皮質同步放電，**一定會失去意識**，但不一定有抽搐動作
+- **Focal**：局部放電，意識可保留或喪失，常進展為 generalized
+- **Partial complex**：非抽搐型、以行為改變表現；病人醒著但對外界無反應（類似 absence），常有 aura（如特殊氣味）與 automatisms
+
+#### Status epilepticus
+
+- 定義：成人**連續發作 ≥ 5 分鐘**，或**兩次以上發作且中間意識沒有恢復**
+- SE 有約 20 種類型，ICU 常見：generalized convulsive / nonconvulsive SE、myoclonic SE、focal motor SE
+
+#### Nonconvulsive SE（Table 46.2 整理）
+
+| 表現 | 比例 |
+|---|---|
+| 意識障礙（confusion、coma、lethargy） | 合計約 80% |
+| 言語障礙 | ~15% |
+| Myoclonus | ~13% |
+| 怪異行為 | ~11% |
+| 躁動或 delirium | ~8% |
+| 幻覺 | ~6% |
+
+- 意識障礙的 ICU 病人：**continuous EEG（通常 1–2 天）約 16%** 可偵測到 nonconvulsive seizure；間歇 EEG 只有 4–8%
+- 因意識障礙安排的 EEG 中，約 37% 有 nonconvulsive seizure
+- → **任何意識障礙的 ICU 病人都要想到 nonconvulsive seizure，可行時用 continuous EEG**
+
+#### SE 治療（Table 46.3、46.4 整理）
+
+> 以下流程主要針對 **generalized convulsive SE**；用在 nonconvulsive SE 效果較差。持續 > 30 分鐘可能造成永久神經元損傷，必須盡快終止。
+
+**Step 1：Benzodiazepines（首選）**
+
+| 藥物 | 劑量 | 重點 |
+|---|---|---|
+| **Lorazepam IV**（首選） | 0.1 mg/kg（或 4 mg），2 分鐘內給完；必要時 5 分鐘後重複一次 | 約 2 分鐘內起效，效果維持 6–12 小時 |
+| **Midazolam IM/IV** | 0.15 mg/kg（或 10 mg） | **IM midazolam 效果等同 IV lorazepam**，適合沒有 IV 時（如院前） |
+| Diazepam IV | — | 有效，但很快從腦部洗出，**復發風險高**，較不推薦 |
+
+> 原書內文寫 lorazepam 0.05–0.1 mg/kg，Table 46.3 寫 0.1 mg/kg；這裡依表格（指引）劑量。
+
+**Step 2：非鎮靜型抗癲癇藥**（約 1/3 對 benzodiazepine 沒反應）
+
+三者終止 SE 的效果**相當**（約一半有效）；levetiracetam 副作用最少，常被優先選用。
+
+| 藥物 | 劑量 | 重點 |
+|---|---|---|
+| **Levetiracetam（Keppra®）** | **60 mg/kg IV**，5–15 分鐘輸注，單次最大 4,500 mg；需要時維持 1,000 mg IV q12h | 不會低血壓、不抑制呼吸、沒有藥物交互作用 |
+| **Fosphenytoin** | **20 mg PE/kg IV**，≤ 150 mg/min，單次最大 1,500 mg PE；有效則維持 100 mg PE IV q8h，監測血中濃度 | Phenytoin 的水溶性前驅藥；**不含 propylene glycol**，心臟抑制與低血壓較少，可比 phenytoin 快 3 倍輸注 |
+| **Valproic acid** | **40 mg/kg IV**，5–10 分鐘，單次最大 3,000 mg | 副作用少；約 40% 出現 **hyperammonemia**，可能導致腦病變 |
+
+**Phenytoin 的缺點**：CNS 毒性（嗜睡、混亂、ataxia）、經 CYP450 代謝造成大量藥物交互作用；**肝衰竭時 fosphenytoin 轉換成 phenytoin 加快**，需密切監測濃度。
+
+**Step 3：Refractory SE**（約 10–15%）
+
+- 麻醉劑量的鎮靜藥，**彼此沒有優劣之分**，依熟悉度選擇
+- 開始前**先插管、接呼吸器**（都會抑制呼吸）
+- 建議 **continuous EEG**，並會診神經重症或癲癇專家
+
+| 藥物 | 劑量 |
+|---|---|
+| **Propofol** | Bolus 1–2 mg/kg → 1 mg/kg/hr 起，往上調；最大 15 mg/kg/hr（若輸注 > 48 小時，最大 5 mg/kg/hr） |
+| **Midazolam** | Loading 0.2 mg/kg → 0.2 mg/kg/hr 起，最大 4 mg/kg/hr |
+| **Pentobarbital** | Loading 5–15 mg/kg，1 小時內給完 → 1 mg/kg/hr 起，最大 5 mg/kg/hr |
+
+其他選項：thiopental、phenobarbital、ketamine。
+
+#### 預後（院內死亡率）
+
+| 類型 | 死亡率 |
+|---|---|
+| Generalized convulsive SE | 最高約 21% |
+| Generalized nonconvulsive SE | 約 50% |
+| Refractory SE | 最高約 61% |
+
+---
+
+### 二、Neuromuscular weakness syndromes
+
+#### Myasthenia gravis（MG）
+
+**病理**：抗體破壞神經肌肉接合處**突觸後的 acetylcholine receptor**；只影響骨骼肌。
+
+**誘發與加重因素**
+
+- 大手術、合併疾病、生理壓力
+- **Thymoma** 約占 10%
+- 會加重 MG 的藥物（Table 46.5 整理），MG 病人應避免：
+
+| 類別 | 藥物 |
+|---|---|
+| 抗生素 | **Aminoglycosides、fluoroquinolones、macrolides**、penicillins |
+| 心血管 | β-blockers、CCB、class Ia antiarrhythmics（procainamide、quinidine、disopyramide） |
+| NMBA | Depolarizing 與 non-depolarizing 都會 |
+| 其他 | **高劑量 steroids**、吸入性麻醉劑、**magnesium**、lithium |
+
+> 高劑量 steroid 既列為加重因子，也被用來治療 MG，這點有爭議。
+
+**臨床特徵**
+
+1. **眼肌必然受影響**：最早是 **diplopia、ptosis**；之後常出現對稱性肢體無力；約 15% 只侷限於眼肌
+2. **活動後加重、休息後改善**（fatigable weakness）
+3. **純運動障礙，DTR 保留**
+4. 進展到橫膈與胸壁肌肉 → 15–20% 會快速進展為呼吸衰竭（**myasthenic crisis**）
+
+**診斷**
+
+| 檢查 | 做法與判讀 |
+|---|---|
+| **Ice test** | 量 ptosis 側上下眼瞼距離 → 閉眼冰敷 2 分鐘 → 距離增加 **≥ 2 mm** 為陽性（Figure 46.1）；敏感度與特異度約 80% |
+| **AChR antibody** | 陽性即可確診；約 10–15% 病人驗不到 |
+| **MuSK antibody** | AChR 陰性者再驗，其中約 40% 陽性 |
+
+**ICU 處置**
+
+*插管時機*
+- MG 呼吸功能可**急速惡化**，不要等到病人瀕危才插管
+- 參考指標：**VC ≤ 15 mL/kg（或 < 1 L）**、**MIP 達 −20 cm H₂O**（正常比 −100 更負）→ 認真考慮插管
+- BiPAP 只適用於預期幾天內會改善的情況（通常不是）
+
+*Myasthenic crisis 治療*
+
+| 治療 | 方式 | 特點 |
+|---|---|---|
+| **IVIG** | 2 g/kg，分 2–5 天 | 起效約需 4–5 天 |
+| **Plasmapheresis** | 7–10 天內 5 次，每次交換 1.0–1.5 個血漿容積 | **起效較快**（第二次後可能就看得到） |
+
+兩者效果相當（約 70% 有好的反應），因為起效快，**plasmapheresis 較受偏好**。
+
+*其他藥物*
+- **Pyridostigmine（Mestinon®）**：用於輕中度 MG；**呼吸衰竭時不用**（cholinergic 作用會增加呼吸道分泌物）
+- **高劑量 methylprednisolone**（2 g/day × 2 天）：有成功報告但有爭議；對 IVIG / plasmapheresis 反應良好者不必使用
+
+*其他注意事項*
+1. **VTE 預防特別重要**（如 enoxaparin 40 mg/day）
+2. Bulbar weakness 會吞嚥困難 → 未插管者要做**吞嚥評估**，預防吸入
+3. 新診斷 MG → **胸部顯影 CT 找 thymoma**；thymectomy 與長期免疫治療由神經科決定
+
+**預後**：住院存活約 95%，但完全恢復的很少。
+
+#### Guillain–Barré syndrome（GBS）
+
+- **發炎性脫髓鞘多發神經病變**，常在急性感染後 1–3 週出現
+- 相關病原：***Campylobacter jejuni***、Zika virus、SARS-CoV-2
+- 機轉：免疫媒介，懷疑 **molecular mimicry**（對病原的抗體與周邊神經交叉反應）
+
+**臨床特徵**
+
+- 感覺異常 + **對稱性四肢無力**，數天到數週內進展
+- 約 **25% 進展到呼吸衰竭**；晚期出現**自主神經不穩定**
+- 約 80% 自行緩解，但常留下神經後遺症
+- 沒有眼肌無力；但變異型 **Miller Fisher syndrome** 以 ophthalmoplegia + ataxia 表現
+- **DTR 減弱或消失**
+
+**診斷**
+
+- 臨床表現（感染後數週內出現對稱性肢體無力）
+- **Nerve conduction study**：傳導速度變慢
+- **腰椎穿刺**：排除其他疾病；GBS 時 **CSF protein 上升**
+
+**GBS vs MG（Table 46.6 整理）**
+
+| 特徵 | GBS | MG |
+|---|---|---|
+| 眼肌無力 | 無（Miller Fisher 例外） | 有 |
+| Fatigable weakness | 無 | 有 |
+| DTR | 減弱 | 正常 |
+| 自主神經不穩定 | 有 | 無 |
+| 神經傳導 | 變慢 | 正常 |
+| CSF | Protein ↑ | 正常 |
+
+**治療**（與 MG 類似）
+
+1. 呼吸可能快速惡化 → **追蹤 VC 與 NIF**，在瀕危前插管
+2. **無法獨自行走或有呼吸衰竭** → IVIG 或 plasmapheresis（劑量同 MG），最新指引兩者無偏好
+3. **疼痛**：屬神經病變性疼痛，指引建議 **gabapentin 300 mg TID**；需要較快止痛時也可考慮 opioids
+
+**預後**：美國住院存活約 97%，但 10–15% 留下嚴重失能。
+
+#### Critical illness polyneuropathy / myopathy（CIP / CIM）
+
+- 屬於**續發性**疾病，多發生在嚴重全身性發炎的病人；兩者常同時存在
+- **通常在脫離呼吸器失敗時才被發現**
+
+| | CIP | CIM |
+|---|---|---|
+| 本質 | 瀰漫性感覺 + 運動 **axonal neuropathy** | 瀰漫性**發炎性肌病變** |
+| 好發 | Severe sepsis、septic shock；ICU 最常見的周邊神經病變 | Sepsis、不動（如 NMBA 麻痺）、高血糖；插管氣喘病人併用 NMBA + 高劑量 steroid 也有類似肌病變 |
+| 診斷 | **Nerve conduction**：感覺與運動纖維傳導變慢 | **EMG**（myopathic change）、**肌肉切片**（myosin filament 流失、發炎浸潤） |
+
+- 共通點：**嚴重或進行性全身發炎** → 可視為發炎性器官傷害的一種（見 Ch17）
+- 表現：四肢與軀幹**弛緩性麻痺**，反射減弱或消失
+- **沒有特效治療**；早期活動、改善營養等預防措施都尚未證實有效
+- 預後：約一半能完全恢復，但可能需要數月
+
+---
+
+### 三、Drug-induced paralysis
+
+#### 適應症
+
+1. 協助**氣管內插管**
+2. 誘導低體溫時**預防寒顫**
+3. 嚴重躁動病人，促進與呼吸器同步
+
+#### 作用機轉
+
+- 結合突觸後 **AChR**
+- **Depolarizing**：造成突觸後膜持續去極化
+- **Non-depolarizing**：與 ACh 競爭性抑制
+- 很多專家建議用**理想體重**計算劑量
+
+#### 常用 NMBA 比較（Table 46.7 整理）
+
+| | Succinylcholine | Rocuronium | Cisatracurium |
+|---|---|---|---|
+| 類型 | Depolarizing | Non-depolarizing（aminosteroid） | Non-depolarizing |
+| 插管劑量 | 1–1.5 mg/kg | 1.0 mg/kg | 0.15–0.2 mg/kg |
+| 起效 | 1–1.5 min | 1.5–3 min | 5–7 min |
+| 臨床作用時間 | 7–12 min | 約 30–70 min | 35–50 min |
+| 持續輸注 | — | 5–12 µg/kg/min | 1–3 µg/kg/min |
+| 心血管作用 | Bradycardia | 無 | 無 |
+| 肝腎功能影響 | 無 | **肝衰竭時作用延長** | **無** |
+| 禁忌 | 多項（見下） | 無 | 無 |
+
+#### Succinylcholine
+
+- 唯一的 depolarizing agent；起效快、恢復快 → **RSI 常用**
+- 去極化使 K⁺ 從肌肉流出，血清 K⁺ 最多升約 0.5 mEq/L；baseline 正常時無妨
+- ⚠️ **禁忌**（可能造成致命 hyperkalemia）：
+  - 已有 **hyperkalemia**
+  - **Malignant hyperthermia**
+  - **Rhabdomyolysis**
+  - **燒傷**
+  - **脊髓損傷造成的長期不動**
+
+#### Rocuronium
+
+- 起效快、中等作用時間、無心血管副作用；已逐漸取代起效較慢的 vecuronium
+- 肝功能不全時作用延長（延長程度研究不足）
+- **Succinylcholine 禁忌時可用於插管**：1.0 mg/kg 起效速度與 succinylcholine 1.0 mg/kg 相當
+- 缺點是作用約一小時，**插管失敗時**可用 **sugammadex 16 mg/kg** 快速拮抗
+
+#### Cisatracurium
+
+- 起效慢、中等作用時間
+- 與 atracurium 不同，**不會釋放 histamine**，無心血管副作用
+- **不受腎或肝衰竭影響** → ICU 中很有吸引力
+
+#### 監測（Train-of-four）
+
+- 在前臂刺激 **ulnar nerve**，給 4 個低頻（2 Hz）電刺激，觀察**拇指內收**
+- 完全沒有內收 = 阻斷過深
+- **目標：1–2 個可察覺的 twitch**，據此調整輸注速率
+
+#### 拮抗劑
+
+| | Neostigmine | Sugammadex |
+|---|---|---|
+| 機轉 | 抑制 acetylcholinesterase → ACh 增加，勝過 non-depolarizing 的競爭抑制 | **直接包覆 aminosteroid 類 NMBA**（rocuronium 最強，vecuronium 一樣有效，pancuronium 差很多） |
+| 劑量 | 70 µg/kg 可拮抗中度阻斷；**不可超過 70 µg/kg**（parasympathomimetic 副作用） | 插管後立即拮抗：**16 mg/kg**；深度：**4 mg/kg**；中度：**2 mg/kg** |
+| 恢復時間 | 8–45 分鐘，變異大 | **2–3 分鐘**（比 succinylcholine 自然恢復還快） |
+| 副作用 | Cholinergic 作用 | 無 cholinergic 副作用 |
+
+（Edrophonium、pyridostigmine 也是 anticholinesterase，但不用於拮抗。）
+
+#### 盡量避免長時間麻痺
+
+- **清醒但被麻痺**的經驗既恐怖又痛苦 → 麻痺期間必須**深度鎮靜並給予止痛**
+- 但沒有 continuous EEG 時，**無法評估**鎮靜與止痛是否足夠 → 這是避免長時間麻痺的主要理由
+- 長時間麻痺也增加：
+  1. Critical illness myopathy
+  2. Hypostatic pneumonia（分泌物積在下垂肺區）
+  3. Venous thromboembolism
+  4. 壓瘡
+
+---
+
+### 四、A Final Word：發炎再次出手
+
+- 全書主題之一：**嚴重或進行性全身發炎**是 ICU 病人受傷害的核心
+- 已知發炎造成 ARDS（Ch24）、許多 AKI（Ch34）、septic shock 與心跳停止後的多重器官衰竭（Ch17、Ch21）
+- 本章再加上**周邊神經（CIP）**與**骨骼肌（CIM）**
+- Marino 的結論：發炎可能是你和病人在 ICU 面對的**最致命的力量**
+
+---
+
+### 延伸閱讀（原書引用的指引與綜論，節選）
+
+- Glauser T, et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults (American Epilepsy Society). *Epilepsy Curr* 2016; 16:48–61.
+- Rossetti AO, Claassen J, Gaspard N. Status epilepticus in the ICU. *Intensive Care Med* 2024; 50:1–16.
+- Claytor B, Cho S-M, Li Y. Myasthenic crisis. *Muscle Nerve* 2023; 68:8–19.
+- van Doorn PA, et al. EAN/PNS guideline on diagnosis and treatment of Guillain-Barré syndrome. *Eur J Neurol* 2023; 30:3646–3674.
+
+完整文獻清單請見原書第 46 章。
