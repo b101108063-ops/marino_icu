@@ -1,9 +1,10 @@
 ---
-source: "Marino's ICU Book (4th Edition)"
+source: "Marino's The ICU Book (5th Edition)"
 specialty: "Critical Care Medicine"
 weight: 12
 chapter: "CH12"
-title: "Anemia and Red Blood Cell"
+title: "Anemia and Red Blood Cell Transfusions"
+aliases: ["/marino_icu/ch12_anemia_and_red_blood_cell/"]
 ---
 
 > A conscientious man would be cautious how he dealt in blood.

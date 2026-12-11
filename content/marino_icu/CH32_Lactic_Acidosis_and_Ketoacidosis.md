@@ -1,7 +1,12 @@
 ---
-source: "Marino's ICU Book (4th Edition)"
+source: "Marino's The ICU Book (5th Edition)"
 specialty: "Critical Care Medicine"
+weight: 32
+chapter: "CH32"
+title: "Lactic Acidosis and Ketoacidosis"
+status: "內容截斷（僅含 Lactic Acidosis 前段），尚待補齊"
 ---
+> ⚠️ 本章狀態：內容截斷（僅含 Lactic Acidosis 前段），尚待補齊。
 
 ## Chapter 32: Lactic Acidosis and Ketoacidosis
 

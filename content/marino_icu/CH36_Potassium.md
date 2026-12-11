@@ -1,9 +1,9 @@
 ---
-source: "Marino's ICU Book (4th Edition)"
+source: "Marino's The ICU Book (5th Edition)"
 specialty: "Critical Care Medicine"
 weight: 36
 chapter: "CH36"
-title: "Potassium（鉀離子）"
+title: "Potassium"
 ---
 
 ## Chapter 36: Potassium（鉀離子）

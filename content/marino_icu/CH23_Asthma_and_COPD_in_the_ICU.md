@@ -1,6 +1,9 @@
 ---
-title: "Chapter 23: Asthma and COPD in the ICU"
-source: Marino ICU
+source: "Marino's The ICU Book (5th Edition)"
+specialty: "Critical Care Medicine"
+weight: 23
+chapter: "CH23"
+title: "Asthma and COPD in the ICU"
 ---
 
 ## 第23章：加護病房中的氣喘與慢性阻塞性肺病

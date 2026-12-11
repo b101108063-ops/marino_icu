@@ -1,3 +1,13 @@
+---
+source: "Marino's The ICU Book (5th Edition)"
+specialty: "Critical Care Medicine"
+weight: 46
+chapter: "CH46"
+title: "Disorders of Movement"
+status: "只做部分詞彙替換，尚待完整翻譯"
+---
+> ⚠️ 本章狀態：只做部分詞彙替換，尚待完整翻譯。
+
 ## 第46章：運動障礙
 
 When we contemplate this life, we see motion as its principal

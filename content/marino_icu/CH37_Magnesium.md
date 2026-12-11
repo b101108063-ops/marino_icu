@@ -1,9 +1,9 @@
 ---
-source: "Marino's ICU Book (4th Edition)"
+source: "Marino's The ICU Book (5th Edition)"
 specialty: "Critical Care Medicine"
 weight: 37
 chapter: "CH37"
-title: "Magnesium（鎂離子）"
+title: "Magnesium"
 ---
 
 ## Chapter 37: Magnesium（鎂離子）
