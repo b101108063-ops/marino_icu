@@ -1,3 +1,13 @@
+---
+source: "Marino's The ICU Book (5th Edition)"
+specialty: "Critical Care Medicine"
+weight: 50
+chapter: "CH50"
+title: "Parenteral Nutrition"
+status: "只做部分詞彙替換，尚待完整翻譯"
+---
+> ⚠️ 本章狀態：只做部分詞彙替換，尚待完整翻譯。
+
 ## 第50章：腸胃外營養
 
 To lengthen thy life, lessen thy meals.

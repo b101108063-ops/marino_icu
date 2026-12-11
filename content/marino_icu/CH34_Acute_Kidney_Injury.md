@@ -1,3 +1,13 @@
+---
+source: "Marino's The ICU Book (5th Edition)"
+specialty: "Critical Care Medicine"
+weight: 34
+chapter: "CH34"
+title: "Acute Kidney Injury"
+status: "只做部分詞彙替換，尚待完整翻譯"
+---
+> ⚠️ 本章狀態：只做部分詞彙替換，尚待完整翻譯。
+
 ## Chapter 34: 急性腎損傷（Acute Kidney Injury）
 
 You can never solve all difficulties at once.

@@ -1,3 +1,13 @@
+---
+source: "Marino's The ICU Book (5th Edition)"
+specialty: "Critical Care Medicine"
+weight: 25
+chapter: "CH25"
+title: "Oxygen Inhalation"
+status: "只做部分詞彙替換，尚待完整翻譯"
+---
+> ⚠️ 本章狀態：只做部分詞彙替換，尚待完整翻譯。
+
 ## 第25章：氧氣吸入
 
 I brought fire into your midst, and it consumed you, and reduced you

@@ -1,9 +1,10 @@
 ---
-source: "Marino's ICU Book (4th Edition)"
+source: "Marino's The ICU Book (5th Edition)"
 specialty: "Critical Care Medicine"
 weight: 18
 chapter: "CH18"
 title: "Acute Heart Failure(s)"
+aliases: ["/marino_icu/ch18_acute_heart_failure(s)/"]
 ---
 
 ## 第18章：Acute Heart Failure(s)（急性心臟衰竭）運動是一切生命的根源。

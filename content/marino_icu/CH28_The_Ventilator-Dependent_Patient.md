@@ -1,9 +1,10 @@
 ---
-source: "Marino's ICU Book (4th Edition)"
+source: "Marino's The ICU Book (5th Edition)"
 specialty: "Critical Care Medicine"
 weight: 28
 chapter: "CH28"
-title: "High Frequency Ventilation and Prone Positioning"
+title: "The Ventilator-Dependent Patient"
+aliases: ["/marino_icu/ch28_high_frequency_ventilation_and_prone_positioning/"]
 ---
 
 ## Chapter 28: The Ventilator-Dependent Patient

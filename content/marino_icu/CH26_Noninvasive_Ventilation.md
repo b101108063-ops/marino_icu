@@ -1,9 +1,10 @@
 ---
-source: "Marino's ICU Book (4th Edition)"
+source: "Marino's The ICU Book (5th Edition)"
 specialty: "Critical Care Medicine"
 weight: 26
 chapter: "CH26"
-title: "Noninvasive Positive Pressure Ventilation"
+title: "Noninvasive Ventilation"
+aliases: ["/marino_icu/ch26_noninvasive_positive_pressure_ventilation/"]
 ---
 
 ## Chapter 26: Noninvasive Positive Pressure Ventilation
