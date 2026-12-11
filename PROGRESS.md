@@ -8,8 +8,8 @@
 
 ## 進度總覽
 
-- ✅ 已完成：**33 / 53 章**
-- ⬜ 待做：**20 章**（另有 Ch54 Appendices 尚未收錄）
+- ✅ 已完成：**36 / 53 章**
+- ⬜ 待做：**17 章**（另有 Ch54 Appendices 尚未收錄）
 
 ## 章節狀態
 
@@ -57,16 +57,16 @@
 | 40 | Acute Pancreatitis | ⬜ 待做 | 第 2 組（原約 37%） |
 | 41 | Abdominal Infections in the ICU | ✅ | PR #5 |
 | 42 | Urinary Tract Infections in the ICU | ✅ | PR #5 |
-| 43 | Thermoregulatory Disorders | ⬜ 待做 | **第 1 組・下一批**（原約 32%） |
-| 44 | Fever in the ICU | ⬜ 待做 | **第 1 組・下一批**（原約 20%） |
-| 45 | Disorders of Consciousness | ⬜ 待做 | **第 1 組・下一批**（原約 27%） |
+| 43 | Thermoregulatory Disorders | ✅ | PR #12 |
+| 44 | Fever in the ICU | ✅ | PR #12 |
+| 45 | Disorders of Consciousness | ✅ | PR #12 |
 | 46 | Disorders of Movement | ✅ | PR #3 |
-| 47 | Acute Stroke in the ICU | ⬜ 待做 | 第 1 組（原約 26%） |
-| 48 | Nutritional Requirements | ⬜ 待做 | 第 1 組（原約 30%） |
-| 49 | Enteral Nutrition | ⬜ 待做 | 第 1 組（原約 30%） |
+| 47 | Acute Stroke in the ICU | ⬜ 待做 | **第 1 組・下一批**（原約 26%） |
+| 48 | Nutritional Requirements | ⬜ 待做 | **第 1 組・下一批**（原約 30%） |
+| 49 | Enteral Nutrition | ⬜ 待做 | **第 1 組・下一批**（原約 30%） |
 | 50 | Parenteral Nutrition | ✅ | PR #3 |
 | 51 | Adrenal and Thyroid Dysfunction | ⬜ 待做 | 第 2 組（原約 44%） |
-| 52 | Pharmaceutical Drug Overdoses | ⬜ 待做 | 第 1 組（原約 28%） |
+| 52 | Pharmaceutical Drug Overdoses | ⬜ 待做 | **第 1 組・下一批**（原約 28%） |
 | 53 | Nonpharmaceutical Poisons | ⬜ 待做 | 第 2 組（原約 39%） |
 | 54 | Appendices | — 未收錄 | 視需要再補 |
 
@@ -74,7 +74,7 @@
 
 ## 剩餘工作順序
 
-1. **第 1 組**（筆記太薄，剩 7 章）：~~CH31、35、36、37、38~~（PR #11）→ **CH43、44、45（下一批）** → CH47、48、49、52
+1. **第 1 組**（筆記太薄，剩 4 章）：~~CH31、35、36、37、38~~（PR #11）→ ~~CH43、44、45~~（PR #12）→ **CH47、48、49、52（下一批）**
 2. **第 2 組**（中等份量，12 章）：CH04、05、14、15、21、24、26、28、33、40、51、53
 3. **第 4 組**（份量 50–65%，但仍是舊格式，3 章）：CH01、03、13
 4. 視需要補 Ch54 Appendices

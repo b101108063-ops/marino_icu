@@ -4,256 +4,355 @@ specialty: "Critical Care Medicine"
 weight: 43
 chapter: "CH43"
 title: "Thermoregulatory Disorders"
+format: "精讀筆記"
 ---
 
-## Chapter 43: Thermoregulatory Disorders
+## Chapter 43: Thermoregulatory Disorders（精讀筆記）
 
-> "Heat not a furnace for your foe so hot that you singe yourself."
-> — Shakespeare, *Henry VIII*
+> 本頁是依原書第 43 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 43.x）供對照原書使用。
 
-人體是一座代謝爐，即使在靜止狀態下也能產生足夠的熱量，每小時將體溫升高 **1° C**。幸運的是，人體外表面就像一個散熱器，將多餘的熱量排放到周圍環境中。這種散熱器的運作由一個**恆溫器**（體溫調節系統）控制，將每日體溫變化限制在 **±0.6° C** 以內。本章描述當這個恆溫器故障、導致體溫上升到危及生命的水準或下降到危險的低溫時，會發生什麼情況。
-
----
+**本章主軸**：體溫調節系統失靈時，體溫會升高或降低到危及生命的程度。本章分三部分：**熱傷害**（heat exhaustion、heat stroke）、**藥物引起的高體溫症候群**（malignant hyperthermia、NMS、serotonin syndrome），以及**環境性低體溫**。
 
 ## 導讀摘要
 
-- **體溫調節障礙**分為**體溫過高**（hyperthermia，體溫設定點正常但散熱機制失效）與**發燒**（fever，設定點上移），**acetaminophen** 對體溫過高無效，只能用於發燒
-- **惡性高熱**（malignant hyperthermia）由**鹵素吸入麻醉劑**或**suxamethonium**誘發，首選治療為 **dantrolene**（劑量 **1–2 mg/kg IV**，總量可達 **10 mg/kg**），未治療死亡率 **≥70%**，及時治療降至 **≤10%**
-- **血清素症候群**（serotonin syndrome）由 SSRIs、MAOIs 等增加血清素活性藥物引起，臨床表現包括**意識改變**、**自律神經不穩**、**肌肉陣攣/僵直**
-- **低溫症**（hypothermia）依核心體溫分為：輕度（**32–35°C**）、中度（**28–32°C**）、重度（**<28°C**），每下降 **1°C** 代謝率約減少 **6%**；中重度需主動回溫（暖液、暖氣）
-- **神經抑制性惡性症候群**（neuroleptic malignant syndrome）由 **haloperidol**、**droperidol** 等抗精神病藥物引起，特色為**肌肉僵直**、**發燒**、**自律神經不穩**、**CPK 升高**
+- **Hyperthermia ≠ fever**：hyperthermia 是體溫調節失靈；fever 是調節正常但 set point 上移 → **退燒藥對 hyperthermia 無效**
+- 散熱靠**皮膚血流（convection）**與**汗液蒸發（evaporation）**；汗要蒸發才散熱，擦掉沒用
+- **Heat stroke**：≥ 41 °C + **CNS 功能障礙** + 血行動力學不穩 + 多器官受損；要積極降溫到 38 °C
+- **Malignant hyperthermia**：吸入性麻醉劑或 succinylcholine 誘發；最早徵象常是 **EtCO₂ 突然上升**；治療 **dantrolene**
+- **NMS**：多由 **haloperidol** 等抑制 dopamine 的藥物引起（或停用 dopaminergic 藥物）；漸進發作、**lead-pipe rigidity**、CK 常 > 1,000；治療停藥 + bromocriptine/dantrolene
+- **Serotonin syndrome**：最具特異性的是 **hyperreflexia、myoclonus、clonus**（ocular clonus 最可靠）；嚴重時用 **cyproheptadine**
+- **低體溫**：< 35 °C；要測**中心體溫**；**沒有回溫前不能宣告死亡**
+- Osborn wave 不具特異性，診斷與預後價值有限
 
----
-
-## 體溫過高與發燒的區別（Hyperthermia vs. Fever）
-
-首先，**hyperthermia** 和 **fever** 的區別值得一述。兩種情況都以體溫升高為特徵，但：
-
-- **Hyperthermia（體溫過高）**：體溫調節缺陷的結果，散熱機制失效但體溫設定點正常
-- **Fever（發燒）**：正常體溫調節系統在較高設定點運作的結果
-
-本章中介紹的體溫升高代表的是 **hyperthermia，而非 fever**。由於底層機制不同，用於治療 **fever** 的退燒藥物（如 **acetaminophen**）在 **hyperthermia** 中**無效**。
-
-> **臨床要點：** 鑑別體溫過高與發燒非常重要——acetaminophen 對體溫過高無效，必須採用散熱措施（如降溫毯、冷水浴）。
-
----
-
-## 熱應激反應（Response to Thermal Stress）
-
-在熱應激條件下（如炎熱天氣、劇烈運動）維持體溫主要通過：
-
-- **對流散熱** — 皮膚血流量增加
-- **蒸發散熱** — 出汗
-
-### 對流散熱
-
-當熱量從皮膚散失時，它會溫暖皮膚表面的空氣。當氣流（如來自風扇或陣風）通過皮膚時，它會取代溫暖的空氣層並用較冷的空氣替換，促進持續的傳導散熱。皮膚下血流量增加也會產生相同的效果。
-
-### 蒸發散熱
-
-水從液態轉變為氣態需要熱量（「蒸發潛熱」）。從皮膚蒸發**一升汗液**伴隨著 **580 千卡（kcal）** 體熱的散失——約為休息狀態下普通成人每日熱量產生的四分之一。散熱性出汗可達每小時 **1 到 2 升**的速率，這意味著在大量出汗時，每小時可散失超過 **1,000 kcal** 的熱量。
-
-> **重要：** 汗水必須蒸發才能確保體熱散失。將汗水從皮膚上擦掉不會導致散熱。
-
----
-
-## 熱相關疾病（Heat-Related Syndromes）
-
-熱相關疾病是體溫調節系統在應對熱應激時無法維持恆定體溫的情況。輕微疾病包括：
-
-- **熱水腫（Heat edema）** — 依賴性軟組織腫脹
-- **熱痙攣（Heat cramps）** — 運動引起的肌肉痙攣
-- **熱疹（Heat rash）** — 由阻塞的汗孔引起的丘疹樣皮疹
-
-主要熱相關疾病是**熱衰竭**和**中暑**。
-
-**表 43.1｜熱衰竭與中暑的比較**
-
-| 特徵 | 熱衰竭 | 中暑 |
-|---|---|---|
-| **體溫** | 38–39° C (100.4–102° F) | ≥41° C (≥106° F) |
-| **CNS 功能障礙** | 無 | 有（意識改變、癲癇） |
-| **出汗** | 有 | 無（皮膚乾燥） |
-| **皮膚** | 潮濕、蒼白 | 乾燥、潮紅、發燙 |
-| **心血管** | 心搏過速、血壓正常或偏低 | 心搏過速、血壓不穩或休克 |
-
-> **中暑是內科急症**，核心體溫 >41°C（106°F）伴意識障礙，需立即降溫和積極復甦。
-
----
-
-## 惡性高熱（Malignant Hyperthermia, MH）
-
-**Malignant hyperthermia（MH）** 是一種危及生命的疾病，在易感個體中接觸某些麻醉劑後觸發。
-
-### 誘發條件（Predisposing Conditions）
-
-已接受以下治療的易感患者：
-
-1. **鹵素揮發性麻醉劑**（如 halothane、isoflurane、sevoflurane），**或**
-2. **去極化神經肌肉阻斷劑**（如 succinylcholine）
-
-### 臨床表現（Clinical Manifestations）
-
-MH 的第一個徵兆可能是 **end-tidal PCO₂** 的突然意外升高（反映由鈣誘導的氧化磷酸化解偶聯引起的代謝率增加）。隨後（在幾分鐘到幾小時內）出現：
-
-- **肌肉僵直** — 可能從咀嚼肌開始，然後變為全身性
-- **體溫快速升高** — 通常 >**40° C** (104° F)；通常在病程後期出現
-- **意識改變** — 意識混亂、譫妄、昏迷
-- **自律神經不穩** — 血壓波動、心搏過速
-- **Rhabdomyolysis** — 可能伴隨來自 myoglobinuria 的急性腎損傷
-
-### 治療（Management）
-
-首次懷疑 MH 時應立即**停止引發症狀的麻醉劑**。
-
-**Dantrolene** 是治療肌肉僵直的特定藥物。它阻斷肌漿網中鈣的釋放。早期給予時，dantrolene 可將死亡率從 **≥70%**（未治療）降低到 **≤10%**。
-
-**表 43.2｜Malignant Hyperthermia 的 Dantrolene 劑量方案**
-
-| 步驟 | 劑量 |
+| 關鍵數值 | 內容 |
 |---|---|
-| **急性治療** | **1–2 mg/kg** 靜脈推注；每幾分鐘重複一次，直到症狀緩解或累積劑量達到 **10 mg/kg** |
-| **維持** | 每 6 小時 **1–2 mg/kg**（靜脈或口服），至少持續 **24 小時** 以預防復發 |
-
-**其他考量：**
-
-- 對於自律神經不穩或 rhabdomyolysis 可能需要**積極輸液**
-- 需警惕**高鉀血症**（hyperkalemia）
-
-> **死亡率高：** 未治療的 MH 死亡率 ≥70%，及時治療可降至 ≤10%，關鍵在於早期辨識和立即停用誘發藥物。
-
----
-
-## 神經抑制性惡性症候群（Neuroleptic Malignant Syndrome, NMS）
-
-**Neuroleptic malignant syndrome（NMS）** 是一種由抗精神病藥物引起的危及生命的反應，特徵為：
-
-- **肌肉僵直**（「鉛管樣」僵直）
-- **發燒**（通常 >38°C）
-- **自律神經不穩**（血壓波動、心搏過速、發汗）
-- **CPK 升高**（反映 rhabdomyolysis）
-
-### 相關藥物（Associated Drugs）
-
-**表 43.3｜與 Neuroleptic Malignant Syndrome 相關的藥物**
-
-| 機制 | 藥物類別 | 範例 |
-|---|---|---|
-| **抑制多巴胺傳遞** | 抗精神病藥物 | Butyrophenones（如 haloperidol）、phenothiazines、clozapine、olanzapine、risperidone |
-| **抑制多巴胺傳遞** | 止吐藥物 | Metoclopramide、droperidol、prochlorperazine |
-| **抑制多巴胺傳遞** | CNS 刺激劑 | Amphetamines、cocaine |
-| **抑制多巴胺傳遞** | 其他 | Lithium、tricyclic antidepressants |
-| **促進多巴胺傳遞** | — | 多巴胺製劑（如 levodopa）的突然停用 |
-
-### 治療原則
-
-- **立即停用**致病藥物
-- **支持性治療**：靜脈輸液、降溫、監測心律
-- **藥物治療**：Dantrolene 和/或 **bromocriptine**（多巴胺激動劑）
-- **敗血症樣表現**：NMS 可能類似敗血症，需注意鑑別
-
-> **NMS 與 MH 的區別：** NMS 的肌肉僵直是「鉛管樣」的，且進展較慢（數天），而 MH 的肌肉僵直來得更急且由麻醉劑觸發。
+| 靜止產熱 | 足以讓體溫每小時升 1 °C |
+| 每日體溫變異 | ±0.6 °C |
+| 蒸發 1 L 汗 | 散熱約 580 kcal（約靜止每日產熱的 1/4） |
+| Thermal sweating | 1–2 L/hr（每小時可散熱 > 1,000 kcal） |
+| Heat exhaustion 體溫 | 38–39 °C |
+| Heat stroke 體溫 | ≥ 41 °C；降溫目標 38 °C |
+| 噴水 + 吹風降溫 | 約 0.3 °C/min |
+| MH 盛行率 | 約 1/50,000 成人；dantrolene 使死亡率從 ≥ 70% 降到 ≤ 10% |
+| MH dantrolene | 1–2 mg/kg IV 重複至累積 10 mg/kg；之後 1–2 mg/kg q6h ≥ 24 小時 |
+| NMS bromocriptine | 10 mg PO TID |
+| Cyproheptadine | 12 mg 起始 → 2 mg q2h → 維持 8 mg q6h |
+| 低體溫分級 | 輕 32–35、中 28–31.9、重 < 28、致命 < 24 °C |
+| 吸入加溫氣體 40–45 °C | 中心體溫約升 2.5 °C/hr |
 
 ---
 
-## 血清素症候群（Serotonin Syndrome, SS）
+### 一、熱相關疾病
 
-**Serotonin syndrome** 是一種可能危及生命的疾病，由中樞神經系統中過度的血清素活性引起。
+#### Hyperthermia vs fever
 
-### 致病藥物（Causative Drugs）
-
-**表 43.4｜可引起 Serotonin Syndrome 的藥物**
-
-| 機制 | 藥物類別 | 範例 |
+| | Hyperthermia | Fever |
 |---|---|---|
-| 增加血清素合成 | Tryptophan 補充劑 | — |
-| 增加血清素釋放 | Amphetamines、cocaine、MDMA | — |
-| 血清素受體激動 | Triptans、Lithium | — |
-| 血清素再攝取抑制 | SSRIs、SNRIs、TCAs、meperidine、tramadol、linezolid、methylene blue | — |
-| 抑制血清素代謝 | MAOIs | — |
+| 機轉 | 體溫調節**失靈** | 調節正常，**set point 上移** |
+| Acetaminophen 等退燒藥 | **無效** | 有效 |
 
-### 臨床表現（Clinical Manifestations）
+本章討論的體溫上升都屬 hyperthermia。
 
-**表 43.5｜Serotonin Syndrome 的臨床表現**
+#### 身體如何應付熱壓力
+
+**Convective heat loss**
+
+- 皮膚散熱會加溫皮膚上方的空氣層，限制進一步傳導散熱
+- 氣流（風扇、風）把暖空氣帶走、換上冷空氣 → 持續散熱；皮下血流增加也有同樣效果
+- 這種靠「流動」促進散熱的作用叫 convection
+
+**Evaporative heat loss**
+
+- 水由液態變氣態需要熱（latent heat of vaporization），由體熱提供
+- **蒸發 1 L 汗約散 580 kcal**，約靜止成人每日產熱的 1/4
+- Thermal sweating 可達 1–2 L/hr → 大量出汗時每小時可散 > 1,000 kcal
+- ⚠️ **汗一定要蒸發才能散熱**；運動時把汗擦掉沒有散熱效果，不應鼓勵
+
+#### 熱相關症候群
+
+- 輕微：heat edema（下垂部位水腫）、heat cramps（運動後抽筋）、heat rash（汗孔阻塞的丘疹）
+- 主要：heat exhaustion 與 heat stroke（Table 43.1）
+
+| 特徵 | Heat exhaustion | Heat stroke |
+|---|---|---|
+| 體溫 | 38–39 °C | **≥ 41 °C** |
+| CNS 功能障礙 | 無 | **有** |
+| 出汗 | 有 | 無 |
+| 脫水 | 有 | 有 |
+| 血行動力學不穩 | 無 | 有 |
+| 多器官受損 | 無 | 有 |
+
+#### Heat exhaustion
+
+- 類流感症狀：體溫上升、肌肉抽筋、噁心、倦怠
+- **特徵：脫水但沒有血行動力學受損**；意識通常清楚
+- 可伴隨 hypernatremia（流汗）或 hyponatremia（只補水）
+- 處置：補液、一般支持（如移到冷氣房）；**不需要主動降溫**
+
+#### Heat stroke
+
+- **危及生命**：
+  - 體溫 ≥ 41 °C
+  - 嚴重神經功能障礙（delirium、coma、seizure）
+  - 嚴重脫水合併低血壓
+  - 多器官受損：rhabdomyolysis、AKI、DIC、transaminase 明顯上升（推測為 ischemic hepatitis）
+- **Anhidrosis**（不出汗）典型但不是一定有
+- 兩型：
+
+| 類型 | 誘因 | 嚴重度 |
+|---|---|---|
+| Classic | 環境高溫 | |
+| Exertional | 劇烈運動 | 較嚴重，多器官衰竭較多 |
+
+**處置：補液 + 主動降溫到 38 °C**
+
+**體外降溫**
+
+- 現場：**冷水或冰水浸泡**最好；沒有時用**蒸發降溫**（皮膚噴涼水 + 搧風），約 **0.3 °C/min**，天氣乾熱時效果最好
+- 急診：冰袋放**鼠蹊與腋下**，冰覆蓋上胸與頸部，再蓋全身降溫毯
+- 主要缺點：**shivering**（會讓體溫上升）
+
+**體內降溫**
+
+- **4 °C 冷生理食鹽水** IV
+- 血管內自動降溫裝置（TTM 用的那種）降溫更快，但需中心靜脈，對預後的影響研究不足
+
+#### Rhabdomyolysis
+
+- Heat stroke 與藥物性高體溫症候群的常見併發症
+- 肌細胞破壞 → **CK** 釋出；沒有標準診斷門檻，有人建議 **≥ 5 倍正常值**
+- 後果：肌肉無力、**AKI**（myoglobin 造成腎小管傷害）
+- 處置詳見 Ch34
+
+---
+
+### 二、藥物引起的高體溫症候群
+
+三種：malignant hyperthermia、neuroleptic malignant syndrome、serotonin syndrome。
+
+#### 1. Malignant hyperthermia（MH）
+
+- 罕見、**體染色體顯性**遺傳，約 1/50,000 成人
+- 機轉：暴露於**鹵化吸入性麻醉劑**（halothane、isoflurane）或**去極化肌肉鬆弛劑**（succinylcholine）時，骨骼肌 sarcoplasmic reticulum 釋放過量 calcium
+
+**臨床表現**
+
+1. 最早可能是 **EtCO₂ 突然、無預期地上升**（calcium 造成氧化磷酸化 uncoupling → 代謝率上升）
+2. 數分鐘到數小時內出現**肌肉僵硬**，可從 **masseter** 開始再全身化
+3. 高代謝 + 肌肉僵硬 → **體溫明顯上升**（常 > 40 °C），通常較晚出現
+4. 常見意識改變（混亂、delirium、昏迷）與**自律神經不穩**（血壓波動、心搏過速）
+5. Rhabdomyolysis 常見，可合併 myoglobinuria 造成的 AKI
+
+**處置（Table 43.2 整理）**
+
+| 項目 | 內容 |
+|---|---|
+| 第一步 | 一懷疑就**立即停用誘發的麻醉藥** |
+| Dantrolene | **1–2 mg/kg 快速 IV bolus**，每數分鐘重複直到症狀緩解或累積 **10 mg/kg**；之後口服或 IV **1–2 mg/kg q6h 至少 24 小時**（預防復發） |
+| 其他 | 自律神經不穩或 rhabdomyolysis 可能需積極補液；注意高鉀與 AKI；控制僵硬後體溫通常會降，**一般不需主動降溫** |
+
+- Dantrolene 阻斷 sarcoplasmic reticulum 釋放 calcium；早期使用可讓死亡率從 **≥ 70% 降到 ≤ 10%**
+- 副作用：最常見是**肌肉無力**（尤其握力），停藥後 2–4 天恢復；最麻煩的是**肝細胞損傷**，但要口服數個月才有風險
+
+> 註：原書的 dantrolene 劑量引自 2015 年藥物手冊；美國 MHAUS 目前建議的起始劑量為 2.5 mg/kg，實際使用請依院內 MH 處置流程。原書列的 MH Hotline（1-800-644-9737）是美國專線。
+
+**後續**
+
+- 存活者應配戴標示 MH 易感性的**醫療手環**
+- 體染色體顯性遺傳 → **告知直系親屬**可能也有易感性（檢測資訊見 MHAUS 網站）
+
+#### 2. Neuroleptic malignant syndrome（NMS）
+
+- 和 MH 類似：藥物誘發的**高體溫 + 肌肉僵硬 + 意識改變**
+- 機轉：**basal ganglia 與 hypothalamic-pituitary axis 的 dopamine 傳導下降**
+
+**相關藥物（Table 43.3）**
+
+| 類別 | 藥物 |
+|---|---|
+| 抑制 dopamine（多數病例） | 抗精神病藥：butyrophenones（**haloperidol**）、phenothiazines、clozapine、olanzapine、risperidone |
+| | 止吐藥：metoclopramide、droperidol、prochlorperazine |
+| | CNS 興奮劑：amphetamines、cocaine |
+| | 其他：lithium、TCA |
+| 促進 dopamine（**停藥**會誘發） | Amantadine、bromocriptine、levodopa |
+
+- 最常見的元兇是 **haloperidol**
+- 使用高風險藥物者發生率 < 1%，且**與劑量無關** → 屬於 idiosyncratic reaction，不是劑量相關毒性
+
+**臨床特徵**
+
+- 多在用藥後 **24–72 小時**出現，幾乎都在**前 2 週**
+- **漸進發作**：先有肌肉僵硬與躁動/混亂；體溫上升可比肌肉僵硬晚 **8–10 小時**
+- 常見自律神經過度反應：心搏過速、大量出汗
+- 嚴重時：**lead-pipe rigidity**、rhabdomyolysis、意識下降
+
+**與 dystonic reaction 的鑑別**
+
+- 早期只有肌肉僵硬時很難分
+- **CK**：dystonic reaction 只輕度上升；NMS 通常 **> 1,000 U/L**
+
+**處置**
+
+- **最重要：立即停用致病藥物**；若是停用 dopaminergic 藥物引起，**立刻恢復原藥**，之後再慢慢減量
+- 一般措施：
+  1. Rhabdomyolysis 或低血壓需積極補液
+  2. 可能需要體外降溫，但控制肌肉僵硬通常就能改善體溫
+  3. **一定要做 VTE 預防**（NMS 的 DVT 風險增加）
+  4. 躁動常用 benzodiazepines
+
+**控制肌肉僵硬的藥物**
+
+| 藥物 | 用法與重點 |
+|---|---|
+| **Bromocriptine**（dopamine agonist） | **10 mg PO TID**；數小時內可見部分改善，但完整反應常要數天；副作用：低血壓、幻覺 |
+| **Dantrolene** | 用於嚴重、需要較快反應的病例，但試驗結果不一；建議用法：**1 mg/kg IV q8h** 直到症狀緩解或累積 10 mg/kg，之後口服 **50–200 mg/day 分 3–4 次** |
+
+**療程**：臨床緩解後約再治療 **10 天**（很多抗精神病藥清除慢）；**長效針劑**引起者要持續到緩解後 **2–3 週**
+
+#### 3. Serotonin syndrome（SS）
+
+- CNS serotonin 受體過度刺激；SSRI 普及後越來越受重視
+- **最常發生在兩種 serotonergic 藥物併用時**
+
+**相關藥物（Table 43.4）**
+
+| 機轉 | 藥物 |
+|---|---|
+| 增加 serotonin 合成 | L-tryptophan |
+| 減少分解 | MAO inhibitors（**包括 linezolid**）、ritonavir |
+| 增加釋放 | Amphetamines、MDMA（ecstasy）、cocaine |
+| 減少再回收 | SSRIs、TCAs、dextromethorphan、meperidine、**fentanyl**、tramadol |
+| 受體 agonist | Lithium、sumatriptan、buspirone、LSD |
+
+- ICU 常用的 **fentanyl、linezolid** 都可能引起 SS
+- Ecstasy 曾造成致命性 SS
+
+> 註：原書此段寫「fentanyl 與 linezolid 可能引起 NMS」，依上下文（serotonin syndrome 段落、Table 43.4）應為 **serotonin syndrome** 的筆誤。
+
+**臨床表現（Table 43.5，括號為發生率）**
 
 | 類別 | 表現 |
 |---|---|
-| **意識狀態改變** | 激動、意識混亂、過度警覺、焦慮 |
-| **自律神經不穩** | Hyperthermia、發汗、心搏過速、高血壓、腹瀉 |
-| **神經肌肉異常** | 反射過強、陣攣、肌陣攣、顫抖、肌肉僵直 |
-| **運動過動** | 躁動、無法靜坐 |
+| 運動過度 | **Hyperreflexia（57%）、myoclonus（42%）、clonus（34%）、ocular clonus（7%）**、rigidity（45%） |
+| 腎上腺素過度 | 體溫上升（60%）、心搏過速（85%）、血壓過高或過低（76%）、瞳孔放大（34%） |
+| 意識改變 | 躁動（56%）、混亂（64%）、昏迷（11%） |
 
-### 治療
+重點：
 
-- **立即停用**致病藥物
-- **支持性治療**：靜脈輸液、降溫
-- **血清素抑制劑**：**Cyproheptadine**（首選）或 chlorpromazine
-- **嚴重肌肉僵直**：Benzodiazepine（如 lorazepam）
+1. **最具特異性：hyperreflexia、myoclonus、clonus**（自發或誘發）
+2. **Ocular clonus**（自發水平眼球擺動）雖少見，但被認為是**最可靠**的診斷依據
+3. 輕症：hyperreflexia、心搏過速、躁動；重症才出現肌肉僵硬，且會**掩蓋** hyperreflexia
+4. 高體溫雖被視為特徵，但只有 **60%** 有
+5. Rhabdomyolysis 約 15%，通常伴隨肌肉僵硬
 
-> **臨床三聯徵：** Serotonin syndrome 的經典三聯包括：**意識改變**、**自律神經不穩**、**神經肌肉過度興奮**（陣攣、反射過強）。
+**SS vs NMS**
 
----
-
-## 低溫症（Hypothermia）
-
-**Hypothermia** 定義為核心體溫低於 **35° C** (95° F)。可分為：
-
-- **輕度：** 32–35° C (90–95° F)
-- **中度：** 28–32° C (82–90° F)
-- **重度：** <28° C (<82° F)
-
-### 病理生理學（Pathophysiology）
-
-當核心體溫下降時：
-
-- **代謝率**約每下降 **1° C** 減少 **6%**
-- **氧氣消耗**減少
-- 發生**心血管抑制**（bradycardia、心輸出量減少、hypotension）
-- **CNS 抑制**：從意識混亂進展到昏迷
-- **心律不整**的可能性隨體溫下降而增加（尤其是心房顫動和心室心律不整）
-
-### 臨床表現（Clinical Manifestations）
-
-**表 43.6｜進行性 Hypothermia 的表現**
-
-| 嚴重度 | 核心體溫 | 臨床特徵 |
+| | SS | NMS |
 |---|---|---|
-| **輕度** | 32–35° C | 顫抖、血管收縮、代謝率增加、協調性受損 |
-| **中度** | 28–32° C | 顫抖停止、體溫調節受損、意識狀態改變、bradycardia |
-| **重度** | <28° C | 昏迷、體溫調節反應消失、心律不整、hypotension、心臟停止 |
+| 共同點 | 肌肉僵硬、意識改變、體溫上升、腎上腺素過度 | |
+| 鑑別 | **Hyperreflexia、clonus** | 漸進發作、lead-pipe rigidity |
+| 難處 | 重症 SS 的僵硬會掩蓋 hyperreflexia | |
 
-### 治療（Management）
+- 詳細用藥史有幫助，但兩者有部分共同致病藥物
 
-- **離開寒冷環境**；移除濕衣服
-- **絕緣**以防止進一步散熱
-- **被動外部回溫**（溫暖毯子、加熱環境）用於**輕度** hypothermia
-- **主動回溫**（強制空氣加溫、加溫靜脈輸液、加溫加濕氧氣）用於**中度至重度** hypothermia
-- **輕柔處理患者**——粗暴處理可能觸發心室心律不整
-- 只有在心律不整持續或危及生命時才治療；在充分回溫之前，**電擊去顫可能無效**
-- 如果懷疑**張力性氣胸**，考慮胸管插管（可在回溫期間發生）
+**處置**
 
-> **重要提醒：** 在重度 hypothermia 時，心臟可能對藥物和電擊刺激不敏感，回溫應先於其他干預措施。
+- **最重要：停用誘發藥物**；一般支持措施同 NMS；多數數天內緩解
+- **Cyproheptadine**（serotonin antagonist）用於重症：只有口服，可磨碎由 NG 給；**起始 12 mg，症狀持續時 2 mg q2h，維持 8 mg q6h**；有鎮靜作用，對躁動反而有幫助
+- **嚴重僵硬與 rhabdomyolysis 對一般處置無效** → 可能需要**非去極化肌肉鬆弛劑**（如 rocuronium）
 
 ---
 
-## 體溫過高與發燒的治療總結
+### 三、Hypothermia
 
-| 條件 | 治療策略 |
-|---|---|
-| **Fever（發燒）** | Acetaminophen、NSAID、退燒毯 |
-| **Heat exhaustion（熱衰竭）** | 移至陰涼處、靜脈輸液、冷卻 |
-| **Heat stroke（中暑）** | 立即降溫（冰水浴、冰毯）、靜脈輸液、支持性治療 |
-| **Malignant hyperthermia** | 停用麻醉劑、Dantrolene、支持性治療 |
-| **Neuroleptic malignant syndrome** | 停用抗精神病藥物、Dantrolene/bromocriptine |
-| **Serotonin syndrome** | 停用血清素藥物、Cyproheptadine、支持性治療 |
-| **Hypothermia（輕度）** | 被動外部回溫、保暖 |
-| **Hypothermia（中重度）** | 主動回溫（加溫液體、加溫氧氣）、輕柔處理 |
+- 定義：體溫 **< 35 °C**
+- 分 primary（環境）、secondary（疾病或創傷引起）、therapeutic（TTM）；本節討論 **環境性**
+
+#### 機轉
+
+- 人體較能適應熱而不是冷
+- 生理反應：皮膚血管收縮（減少 convective 散熱）、**shivering**（產熱可加倍），但只在早期有保護作用
+- **行為反應**（穿暖、找遮蔽）才是適應寒冷的主力
+
+#### 高風險情境
+
+1. **冷水浸泡**（< 15 °C）：30 分鐘就可能致命；水中散熱比空氣快很多 → 穿濕衣服也容易低體溫
+2. **有風**：增加 convective 散熱（wind-chill index 的依據）
+3. **行為反應受損**：酒精或藥物中毒
+
+#### 臨床表現（Table 43.6）
+
+| 嚴重度 | 體溫 | 表現 |
+|---|---|---|
+| 輕度 | 32–35 °C | 混亂、皮膚冷而蒼白、**shivering 明顯**、心搏過速（血壓可升高） |
+| 中度 | 28–31.9 °C | Lethargy、shivering 減少或消失（> 30 °C 仍可能有）、**心搏過緩、呼吸變慢** |
+| 重度 | < 28 °C | 意識遲鈍或昏迷、**無 shivering、瞳孔放大固定**、心搏過緩、低血壓、少尿、水腫 |
+| 致命 | < 24 °C | Apnea、asystole |
+
+> ⚠️ **低體溫時不能宣告死亡**，必須先回溫到正常體溫（另見 Ch45 腦死判定）。
+
+#### 診斷
+
+**體溫測量**
+
+- 皮膚溫度低於中心溫度 → **口溫、腋溫、額溫（temporal artery）、耳溫都不適用**
+- 要用**膀胱、食道或直腸探頭**測中心體溫
+
+**檢驗**
+
+1. **ABG** 在 37 °C 下測定，應依病人體溫校正；中重度低體溫常見**呼吸性 + 代謝性 acidosis**
+2. **高鉀**：shivering 或 rhabdomyolysis 使肌肉釋出 K⁺
+3. **Creatinine 上升**：rhabdomyolysis、急性腎衰竭，或 **cold diuresis**（腎小管對 ADH 反應下降）
+4. **凝血病變**（血小板低、PT/aPTT 延長）：< 34 °C 常見；但凝血檢驗在 37 °C 下跑，**結果可能看起來正常**
+
+**ECG**
+
+- **Osborn（J）wave**：QRS 與 ST 交界處的正向波，II、V6 最明顯（Figure 43.1）
+- 不具特異性：高鈣、SAH、腦損傷、心肌缺血也會出現
+- Marino 的評價：**只是個奇觀，對診斷與預後幾乎沒有價值**
+
+**心律不整**
+
+- < 32 °C：心房與心室心律不整門檻下降；漸進性心搏過緩，**atropine 無效**
+- < 28 °C：VF 與 asystole 風險
+
+#### 回溫
+
+**體外回溫**（多數病例足夠）
+
+- **Passive**：脫掉濕衣、蓋毯子 → 防止散熱，讓身體自行回溫
+- **Active**：加熱墊、自動加溫系統 → 防止散熱並加速回溫
+
+**體內回溫**（主動體外回溫無效的重度病例）
+
+1. 插管病人：吸入氣體加熱到 **40–45 °C**，中心體溫約升 **2.5 °C/hr**
+2. **加溫 IV 輸液**只能防止繼續降溫，**不能回溫**
+3. **不建議**：加溫液體洗胃（吸入風險）、加溫膀胱灌洗（無效）
+4. **低體溫心跳停止**：**VA-ECMO** 曾成功使用
+
+**輸液**
+
+- 中重度低體溫常因 **cold diuresis** 而容積不足；回溫時血管擴張又會造成低血壓 → 回溫期間要注意補液
+- 室溫（21 °C）輸液會讓體溫更低 → **輸液要加溫**
+- 補液仍無效 → 有條件時考慮 **VA-ECMO**
 
 ---
 
-## Bibliography
+### 四、A Final Word：適應力強的人類
 
-1. Hopkins PM, et al. Malignant hyperthermia: a review. Anaesthesia. 2015.
-2. Russo H, Bressollette C. Neuroleptic malignant syndrome. Annales de Médecine Interne. 2000.
-3. Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med. 2005.
-4. Brown J, et al. Accidental hypothermia. N Engl J Med. 2012.
+熱傷害與意外低體溫的死亡人數其實相對很少：美國 2004–2018 年每年平均約 700 人死於熱相關疾病，相較之下每年約 69.5 萬人死於心臟病；紐約市 2009–2019 年十年間只有 139 人死於低體溫（每百萬人每年約 1.7 人）。這反映了人類在生理與行為上適應極端環境的能力。
+
+---
+
+### 延伸閱讀（原書引用的綜論與指引，節選）
+
+- Gauer R, Meyers BK. Heat-related illnesses. *Am Fam Physician* 2019; 99:482–489.
+- Hadad E, et al. Heat stroke: a review of cooling methods. *Sports Med* 2004; 34:501–511.
+- Litman RS, Rosenberg H. Malignant hyperthermia. *JAMA* 2005; 293:2918–2924.
+- Tormoehlen LM, Rusyniak DE. Neuroleptic malignant syndrome and serotonin syndrome. *Handb Clin Neurol* 2018; 157:663–675.
+- Boyer EW, Shannon M. The serotonin syndrome. *N Engl J Med* 2005; 352:1112–1120.
+- Werneke U, et al. Diagnosing serotonin syndrome—a meta-analysis of cases. *BMC Neurol* 2016; 16:97.
+- Paal P, et al. Accidental hypothermia: 2021 update. *Int J Environ Res Public Health* 2022; 19:501.
+- Lott C, et al. European Resuscitation Council Guidelines 2021: cardiac arrest in special circumstances. *Resuscitation* 2021; 161:152–219.
+
+完整文獻清單請見原書第 43 章。
