@@ -4,184 +4,281 @@ specialty: "Critical Care Medicine"
 weight: 16
 chapter: "CH16"
 title: "Cardiogenic Shock"
+format: "精讀筆記"
 ---
 
-> When is a piece of matter said to be alive? When it goes on "doing something," moving, exchanging material with its environment.
->
-> — Erwin Schrödinger
+## Chapter 16: Cardiogenic Shock（精讀筆記）
 
-人體透過配備自動搏動泵的循環系統與環境交換物質，該泵每天平均約有 100,000 次搏動週期，泵出約 8,000 升的每日容積。這個循環系統的衰竭開始和結束都與心臟泵衰竭有關，可分為「令人擔憂」（常規心臟衰竭）、「危及生命」（cardiogenic shock）或「災難性」（心臟驟停）。
+> 本頁是依原書第 16 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 16.x）供對照原書使用。
 
-本章聚焦於 cardiogenic shock，其管理旨在為心臟從最近的損傷中康復或進行明確的手術爭取時間。真正的挑戰是，即使使用最好的管理努力，仍有一半的病人無法存活。
+**本章主軸**：心臟幫浦衰竭可分為「令人擔心」（心衰竭）、「危及生命」（cardiogenic shock）、「災難性」（心跳停止）。Cardiogenic shock 的處置是為了**爭取時間**——等心臟從急性傷害中恢復，或等待根治性處置（如繞道手術）；但即使處置得當，仍約**一半病人死亡**。本章談病因、血行動力學、監測與目標、藥物支持，以及機械循環支持（IABP、Impella、VA-ECMO）。
 
-## Pathophysiology
+## 導讀摘要
 
-Cardiogenic shock 可以被描述為心臟泵衰竭，導致組織 O₂ 輸送不足和氧化代謝受損。這種狀況的最終結果是多器官衰竭和致命結局。
+- **急性 MI 約占 2/3**；MI 中 5–10% 發生 cardiogenic shock，**LV 梗塞約 80%**（需失去 ≥ 40% 功能心肌）
+- MI 機械併發症：**乳頭肌斷裂（~7%）、心室中隔破裂（~4%）、游離壁破裂（~1%）**；多在 **24 小時內**出現
+- 非 MI 原因增加：慢性心衰竭急性惡化（最多 30%）、Takotsubo、**動態 LVOT 阻塞**（用**非血管擴張 β-blocker**、**禁用 inotrope**、升壓用 **phenylephrine**）、心臟術後、周產期心肌病變
+- **Obstructive shock**（PE、心包填塞、張力性氣胸）血行動力學同 cardiogenic，治療針對病因
+- 血行動力學：**CO ↓、充填壓 ↑、SVR ↑**；與心衰竭的差別在**組織低灌流與氧合不足**
+- 例外：CI 通常 < 2.2，但最多 **30% 充填壓不高**；合併全身發炎（20–40%）時 SVR 不高、死亡率較高；約 5% 沒有低血壓
+- **微循環障礙**與宏觀血行動力學無關，對死亡率影響更大 → 監測 **PCO₂ gap**
+- **PAC 改善 cardiogenic shock 預後**，AHA 指引強調其價值
+- 目標：**PAWP 18–20、CI ≥ 2.5、MAP ≥ 65、PCO₂ gap < 6、尿量 > 0.5 mL/kg/hr、SvO₂ > 50%、lactate < 2**
+- 升壓：**norepinephrine** 首選（5 µg/min 起）；inotrope：**dobutamine** 最常用（缺點心搏過速）、milrinone（低血壓）、levosimendan（美國未核准）
+- 藥物**增加心臟工作量** → 藥物支持沒有快速改善就**不要延遲機械支持**
+- **IABP**：舒張期充氣增加冠狀與全身血流、收縮期前放氣降 afterload；不改善存活；**AR、主動脈剝離禁用**
+- **Impella**：LV → 主動脈 2.5–5.5 L/min；存活不優於 IABP；出血、肢體缺血、**溶血（5–10%）**較多
+- **VA-ECMO**：雙心室 + 氣體交換支持；**合併呼吸衰竭時首選**；併發症多；**逆行血流增加 LV afterload** → 需要 venting；出院存活約 42%
+- 多重器官衰竭後才上機械支持 = 「**通往無處的橋**」
 
-### Etiologies
-
-急性心肌梗塞約佔 cardiogenic shock 病例的三分之二的病因，其餘病例則來自各種心臟疾病。
-
-#### Acute Myocardial Infarction
-
-Cardiogenic shock 在 5–10% 的急性心肌梗塞病例中發生。左心室梗塞約佔病例的 80%，需要心室功能質量損失至少 40%。
-
-有三種與梗塞相關的併發症可導致 cardiogenic shock：
-
-1. **乳頭肌斷裂**（7% 的病例）：導致急性且危及生命的 mitral insufficiency。
-
-2. **室間隔斷裂**（4% 的病例）：伴隨大量的左向右分流，淹沒肺循環。
-
-3. **心室壁斷裂**（1% 的病例）：導致快速積聚的 hemopericardium 和心臟填塞。
-
-#### Other Conditions
-
-**Table 16.1** 除了急性心肌梗塞外 Cardiogenic Shock 的原因
-
-| 類別 | 狀況 |
+| 關鍵數值 | 內容 |
 |---|---|
-| **慢性疾病** | 慢性心臟衰竭伴急性失代償、急性心肌炎、Takotsubo 心肌病、動態流出道阻塞 |
-| **急性情況** | 心臟手術後休克、圍產期心肌病、心臟驟停後休克 |
-| **瓣膜疾病** | 晚期瓣膜疾病 |
+| MI 併發 cardiogenic shock | 5–10% |
+| 死亡率 | ~50% |
+| 心臟術後 shock | 2–5% |
+| 周產期心肌病變 | 美國 1/3,000–4,000 孕；死亡率 7–20% |
+| Norepinephrine | 5 µg/min（0.05 µg/kg/min）起，一般 5–30 µg/min |
+| Dobutamine | 3–5 µg/kg/min 起，一般 3–20 µg/kg/min |
+| Milrinone | 50 µg/kg / 10 分鐘 → 0.375–0.75 µg/kg/min；每日 ≤ 1.13 mg/kg；CrCl < 50 減量 |
+| Levosimendan | 12 µg/kg / 10 分鐘 → 0.1（可增至 0.2）µg/kg/min；半衰期 80 小時 |
+| IABP 充氣量 | 35–40 mL helium |
+| IABP 發燒 / 菌血症 | 50% / 15% |
+| VA-ECMO 流量 | 最高 5–6 L/min |
+| VA-ECMO 併發症 | 大出血 41%、sepsis 30%、肢體缺血 17%、腔室症候群 10%、中風 6%、截肢 5% |
 
-**Dynamic Outflow Obstruction:** 在肥厚型心肌病的情況下，通過狹窄的左心室流出道流動的血液會產生吸力，將二尖瓣葉片向前拉，產生「動態左心室流出道阻塞」。識別是很重要的，因為它的治療不同：目標是使用非血管舒張的 β-受體阻斷劑來減慢心率。
+---
 
-**心臟手術：** 接受心臟手術的病人中有 2–5% 報告了 cardiogenic shock。機制包括心肌冬眠或「頓抑」和心臟保護不足。
+### 一、病生理
 
-**懷孕：** 圍產期心肌病可出現在懷孕晚期或產後早期。在美國，每 3,000–4,000 例懷孕中就有 1 例。
+- 心臟幫浦衰竭 → 組織 O₂ 供應不足、氧化代謝受損 → 多重器官衰竭、死亡
 
-### Obstructive Shock
+#### 急性心肌梗塞（Figure 16.1）
 
-被稱為「阻塞性休克」的類別本質上是由心臟外部狀況引起的 cardiogenic shock：急性肺栓塞、心臟填塞和張力性氣胸。血流動力學後果與 cardiogenic shock 相同。
+- MI 約 **5–10%** 發生 cardiogenic shock
+- **LV 梗塞約 80%**：需失去 **≥ 40%** 功能心肌
+- **RV 梗塞 < 5%**
+- 三種梗塞相關併發症：
 
-### Hemodynamic Changes
+| 併發症 | 比例 | 後果 |
+|---|---|---|
+| **乳頭肌斷裂** | ~7% | **急性、致命的二尖瓣逆流**（乳頭肌經腱索連接瓣葉，收縮時防止脫垂） |
+| **心室中隔破裂** | ~4% | 大量**左向右分流** → 肺循環充血、體循環血流被分走 |
+| **游離壁破裂** | ~1% | 穿壁性梗塞的災難併發症 → 快速**心包積血、心包填塞** |
 
-心臟泵衰竭的血流動力學變化包括 cardiac output 減少，伴隨心臟充盈壓力增加和 systemic vascular resistance 增加。Cardiogenic shock 與心臟衰竭的區別在於是否存在組織灌注不足和組織氧合不足。
+- ⚠️ 這些併發症**多在 MI 後 24 小時內**出現，與「晚期併發症」的傳統觀念不同
 
-**右心室衰竭：** 由右心室（RV）衰竭引起的 cardiogenic shock 比左心室衰竭的死亡率更低。識別 RV 衰竭的特徵包括 CVP/PAWP 比值增加、RV 擴張和正常的 LV ejection fraction。
+#### 其他原因（Table 16.1）
 
-### Exceptions
+| 一般 | 特殊情境 |
+|---|---|
+| **慢性心衰竭急性失代償**（最多約 30%）、急性心肌炎、**Takotsubo（壓力性）心肌病變**、**動態 LVOT 阻塞** | **心臟術後 shock**、**周產期心肌病變**、心跳停止後休克、嚴重瓣膜疾病 |
 
-Cardiogenic shock 中的 cardiac index 通常 <2.2 L/min/m²，但在多達 30% 的梗塞相關 cardiogenic shock 病人中，心臟充盈壓力不會增加。大約 5% 的病例中不存在 hypotension。
+**動態 LV outflow 阻塞**
+- **肥厚性心肌病變**：狹窄 LVOT 的血流產生吸力把二尖瓣葉往前拉（SAM），收縮中期瓣葉碰到中隔
+- 診斷：apical four-chamber 以 **continuous wave Doppler** 量主動脈瓣下收縮期壓力梯度
+- **治療完全不同**：目標是**減慢心跳、增加舒張期充填** → **非血管擴張型 β-blocker**（metoprolol、nadolol）
 
-### The Microcirculation
+**心臟手術**
+- 2–5% 發生 **postcardiotomy shock**（手術室中或術後早期）
+- 機轉：心肌冬眠或 stunning、心肌保護不足；血管擴張也可能參與低血壓
 
-使用舌下視頻顯微鏡的研究表明，cardiogenic shock 與毛細血管灌注減少相關，這與整體血流動力學測量指標的變化無關，而且對死亡的影響比宏觀循環變化更大。
+**懷孕：周產期心肌病變**
+- 懷孕後期或產後數月出現、原因不明的收縮功能障礙
+- 美國約 1/3,000–4,000 孕
+- 危險因子：**> 30 歲、多胎、非洲裔、心肌病變家族史**
+- 可進展到 cardiogenic shock 甚至心跳停止；美國死亡率 7–20%
 
-### Systemic Inflammation
+#### Obstructive shock
 
-在 20–40% 的急性心肌梗塞併發 cardiogenic shock 的病人中報告了全身炎症的跡象，這些病人的 SVR 更低，死亡率更高。
+- 本質上是**心臟外部原因**造成的 cardiogenic shock：**急性 PE、心包填塞、張力性氣胸**
+- 血行動力學後果相同，治療針對病因
 
-## Management
+#### 血行動力學（Figure 16.2）
 
-由於大多數 cardiogenic shock 病例與急性心肌梗塞相關，管理通常包括旨在冠狀動脈血管重建的措施。這裡的重點是促進組織灌注的措施。
+- **CO ↓**
+- **充填壓 ↑**（CVP 或 PAWP，依哪一側衰竭）
+- **SVR ↑**（交感與 RAA 活化）
+- 心衰竭與 cardiogenic shock 都有這些變化；**cardiogenic shock 的區別在組織低灌流**（低血壓、尿量下降）與**組織氧合不足**（lactate 上升）
 
-### Monitoring
+**右心衰竭**
+- 與 LV 衰竭類似，但**死亡率較低**
+- 線索：**CVP/PAWP 比值上升**、RV 擴大、**LVEF 正常**
+- 嚴重 RV 擴大推擠中隔進 LV → LV 充填減少、SV 更低（診斷與處置見 Ch18）
 
-Cardiogenic shock 的管理需要可靠的 cardiac output 測量。可用的最可靠測量是肺动脉（PA）導管提供的熱稀釋 cardiac output。使用 PA 導管已被證明可以改善 cardiogenic shock 的結局。
+**例外**
+- CI 通常 **< 2.2 L/min/m²**，但梗塞相關 cardiogenic shock 最多 **30% 充填壓沒有上升**
+- 合併**全身發炎**時 SVR 可能不高
+- 約 **5% 沒有低血壓**
 
-### Goals of Management
+#### 微循環
 
-**Table 16.2** Cardiogenic Shock 管理中的目標
+- 舌下視訊顯微鏡：cardiogenic shock 的**微血管灌流下降與 CO、血壓無關**，且對死亡率影響**大於**宏觀變化
+- → 可解釋為何矯正 CO 與血壓不保證存活；**PCO₂ gap** 可能有用
+
+#### 全身發炎
+
+- 心肌壞死引發局部發炎，可進展為全身性
+- MI 合併 cardiogenic shock 約 **20–40%** 有全身發炎徵象（發燒、白血球上升）
+- 這些病人 **SVR 較低**（NO 血管擴張）、**死亡率較高**；發炎也與微循環障礙有關
+
+---
+
+### 二、處置
+
+> 冠狀動脈再灌流（PCI、CABG、抗血栓）見 Ch20；這裡著重**維持組織灌流**。
+
+#### 監測
+
+- **PAC** 提供最可靠的 **thermodilution CO**，以及充填壓、SVR、O₂ 運輸參數（Table 8.1）→ 很適合 cardiogenic shock
+- **PAC 已證實改善 cardiogenic shock 預後**，最新 AHA 指引強調其價值
+
+**組織灌流與氧合**
+- 微循環障礙可在 CO 與血壓正常後持續 → 監測 **PCO₂ gap**（見 Ch14）與器官灌流徵象（尿量）
+- **組織氧合可能是最重要的監測指標**（休克的定義是細胞 O₂ 利用異常，見 Ch14）
+  - 無法直接量組織 O₂ → **SvO₂** 反映 DO₂/VO₂ 平衡、**lactate** 間接評估（見 Ch9）
+
+#### 處置目標（Table 16.2）
 
 | 類別 | 目標 |
 |---|---|
-| **血流動力學** | PAWP = 19–20 mm Hg；CI ≥2.5 L/min/m²；SVRI = 25–30 Wood Units；平均血壓 ≥65 mm Hg |
-| **組織灌注** | PCO₂ Gap <6 mm Hg；尿量 >0.5 mL/kg/h |
-| **組織氧合** | SvO₂ >50%；血漿乳酸 <2 mmol/L |
+| **血行動力學** | PAWP 18–20 mm Hg；**CI ≥ 2.5 L/min/m²**；SVRI 25–30 Wood units；**MAP ≥ 65 mm Hg** |
+| **組織灌流** | **PCO₂ gap < 6 mm Hg**；尿量 > 0.5 mL/kg/hr |
+| **組織氧合** | **SvO₂ > 50%**；**lactate < 2 mmol/L** |
 
-### Vasopressor Therapy
+> 原書表格寫 PAWP 19–20，內文為 18–20 mm Hg。
 
-Hypotension 在 cardiogenic shock 中幾乎普遍存在，使用血管收縮劑來升高血壓。Cardiogenic shock 中首選的 vasopressor 是 norepinephrine。
+#### 最佳化充填壓
 
-**Norepinephrine：** 偏好來自表明 norepinephrine 與其他 vasopressors 相比具有更低的心搏過速和麻煩心律不整風險的研究。劑量：起始 5 μg/min（或 0.05 μg/kg/min）並向上滴定。
+- 充填壓**不高**時，輸液可提升 CO
+- 目標：**能提升 CO 又不造成肺水腫的最高 wedge**，取決於血漿**膠體滲透壓（COP）**
+- 正常 COP 約 28 mm Hg；重症病人白蛋白常偏低，以 20–25 較合理
+- → **最佳 wedge 約 18–20 mm Hg**
 
-### Inotropic Therapy
+#### Vasopressor
 
-Vasopressor 治療不能緩解心臟泵衰竭，通常會添加增加心臟收縮力的藥物（inotropic 製劑）。
+- 低血壓幾乎普遍 → 升壓到 **SBP ≥ 90 或 MAP ≥ 65**（各藥見 Ch14）
+- **首選 norepinephrine**：全身血管收縮 + 輕度心臟刺激
+- 例外：**動態 LVOT 阻塞 → 用純血管收縮劑 phenylephrine**（可引起反射性心搏過緩）
 
-**Table 16.3** Cardiogenic Shock 的 Inotropic 製劑
+**Norepinephrine**
+- 與 epinephrine、dopamine 比較：**心搏過速與心律不整較少、死亡較少**
+- 低劑量時的輕度心臟刺激有助於在血管收縮下維持 CO
+- **劑量**：不需 loading，**5 µg/min（0.05 µg/kg/min）**起，每 5 分鐘上調；研究中一般 **5–30 µg/min（0.05–0.5 µg/kg/min）**
 
-| 製劑 | 劑量方案 |
-|---|---|
-| **Dobutamine** | 起始 3–5 μg/kg/min，必要時以 3–5 μg/kg/min 的增量增加。常用劑量為 3–20 μg/kg/min。主要缺點是心率增加。 |
-| **Milrinone** | 初始劑量 50 μg/kg（超過 10 分鐘），然後輸注速率 0.375–0.75 μg/kg/min。建議對腎功能不全進行劑量調整。主要缺點是 hypotension。 |
-| **Levosimendan** | 初始劑量 12 μg/kg（超過 10 分鐘），然後輸注速率 0.1 μg/kg/min。1 小時後，必要時可將輸注速率增加至 0.2 μg/kg/min。半衰期長（80 小時）。美國未批准。 |
+#### Inotrope
 
-### Mechanical Cardiac Support
+- Vasopressor 不能改善、甚至可能加重幫浦衰竭 → 通常**加上 inotrope**
+- ⚠️ **動態 LVOT 阻塞禁用 inotrope**
 
-機械心臟支持（MCS）通常保留用于心臟功能改善預期或計劃進行另一干預的難治性 cardiogenic shock 病例。
+| 藥物 | 劑量 | 重點 |
+|---|---|---|
+| **Dobutamine** | 3–5 µg/kg/min 起，每次 +3–5；一般 **3–20 µg/kg/min** | **最常用**；β₁ 刺激 → SV 與 HR 上升；輕度血管擴張被 SV 上升抵銷，**血壓能維持**是主要優點；缺點：**心搏過速**（通常 +5–15，可 > 30）、**心肌耗氧增加**（對 MI 與衰竭心肌不利） |
+| **Milrinone** | 50 µg/kg / 10 分鐘 → **0.375–0.75 µg/kg/min**；每日 ≤ 1.13 mg/kg；**CrCl < 50 減量**（CrCl 50 → 0.43；40 → 0.38；30 → 0.33；20 → 0.28 µg/kg/min） | PDE 抑制劑（cAMP ↑ → Ca²⁺ 流入）；也是血管擴張劑；inotropic 效果與 dobutamine 相當、心搏過速較少，但**低血壓**風險明顯；半衰期 2.5 小時，腎功能差延長；**較適合無低血壓的失代償心衰竭** |
+| **Levosimendan** | 12 µg/kg / 10 分鐘 → **0.1 µg/kg/min**，1 小時後可增至 0.2 | **鈣敏感化劑** + 開 K⁺ 通道擴張血管；**擴張冠狀動脈、不增加心肌耗氧** → 與 dobutamine 比較有死亡率優勢；有低血壓風險；**半衰期約 80 小時**，輸注通常限 24 小時；約 60 國核准，**美國未核准** |
 
-#### Intra-Aortic Balloon Pump
+#### 心臟工作量
 
-主動脈內球囊泵（IABP）是最古老的 MCS 形式。主動脈內球囊經皮插入股动脉並向上推進至主動脈，直到尖端位於左鎖骨下动脉起源處下方。
-
-**機制：**
-- 舒張期充氣增加峰值舒張壓，增加冠狀动脉血流量。
-- 在收縮開始時放氣產生吸力，減少左心室後負荷。
-
-**併發症：** 肢體缺血是主要關注點。其他併發症包括敗血症、球囊破裂、周圍神經病變和假性動脈瘤。
-
-#### Impella Catheters
-
-Impella 導管為心室輸出提供流量輔助。導管配備微型離心泵，經皮插入股动脉並推進到左心室。泵以 2.5–5.5 L/min 的流速將血液從左心室移動到近端主動脉。
-
-**併發症：** 與 IABP 相比，Impella 導管更常見大出血和肢體缺血。顯著溶血（5–10%）的發生率也更高。
-
-#### ECMO
-
-體外膜肺氧合（ECMO）旨在支持循環流量和肺氣體交換。靜脈-动脉 ECMO（VA-ECMO）用於 cardiogenic shock。
-
-VA-ECMO 提供的優勢包括提供完全雙心室支持和支持氧合和 CO₂ 清除的能力。當 cardiogenic shock 伴隨呼吸衰竭時，它是首選方法。
-
-**併發症：** 大出血（41%）、敗血症（30%）、肢體缺血（17%）、下肢筋膜室症候群（10%）、中風（6%）和下肢截肢（5%）。
-
-**LV Afterload：** VA-ECMO 增加左心室後負荷，這可能減少 LV 輸出並導致急性肺水腫。解決這個問題的努力包括將 IABP 或 Impella 導管與 VA-ECMO 結合。
-
-### Outcomes
-
-最大的 ECMO 病人登記報告顯示，當 VA-ECMO 用於 cardiogenic shock 時，出院存活率為 42%。
-
-### Device Selection
-
-對於伴有呼吸衰竭的 cardiogenic shock，VA-ECMO 是首選方法。否則，沒有一致的證據表明一種方法優於另一種。在多器官衰竭發生後啟動的機械支持被描述為「通往無處的橋樑」。
-
-## A Final Word
-
-1. Cardiogenic shock 的管理旨在「爭取時間」，直到心臟開始康復或進行另一干預。
-
-2. 藥理學支持是直接需要，但這種方法增加心臟工作負荷，可能適得其反。
-
-3. 機械支持設備可以「卸載」心室（IABP）、提供流量輔助（Impella），或提供氣體交換和循環流量支持（VA-ECMO）。
-
-4. 避免延遲啟動機械支持將優化結局。
+- 藥物支持的副作用是**增加心臟工作量**（vasopressor 增加 afterload、inotrope 增加收縮力與心跳）→ 對衰竭心肌不利，不太可能幫助心臟恢復
+- 機械支持則**降低**心臟工作量 → **藥物支持沒有快速改善時，不要延遲機械支持**
 
 ---
 
-## References
+### 三、機械循環支持（MCS）
 
-1. van Diepen S, Katz JN, Albert NM, et al. Contemporary management of cardiogenic shock. Circulation 2017; 136:e232–e268.
+- 用於**難治性** cardiogenic shock，且**預期心功能會恢復**（通常是 MI 或心臟術後）或**將有其他處置**（如 CABG）
 
-2. Berg DD, Bohula EA, Morrow DA. Epidemiology and causes of cardiogenic shock. Curr Opin Crit Care 2021; 27:401–408.
+#### Intra-aortic balloon pump（IABP）
 
-3. Henry TD, Tomey MI, Tamis-Holland JE, et al. Invasive management of acute myocardial infarction complicated by cardiogenic shock. Circulation 2021; 143:e815–e829.
+- 最古老的 MCS（1960 年代），**不改善存活**，但與其他 MCS 比較也沒有一種改善存活
+  - 仍有個別病人受益，只是事前很難預測是誰
+- 非大型醫學中心最容易取得；只是暫時措施
+- **禁忌：主動脈瓣閉鎖不全、主動脈剝離**
 
-4. Rob D, Bělohlávek J. The mechanical support of cardiogenic shock. Curr Opin Crit Care 2021; 27:440–446.
+**方法（Figure 16.3）**
+- 聚氨酯長形氣球經皮從股動脈置入，尖端在**左鎖骨下動脈開口下方**
+- 用低密度的 **helium** 快速充放氣（35–40 mL）
+- **舒張期開始（主動脈瓣關閉後）充氣**（常以 ECG R 波觸發時序）、**收縮期開始（主動脈瓣打開前，等容收縮期）放氣**
 
-5. Wijntjens GWM, Fengler K, de Waha S, et al. Prognostic implications of microcirculatory perfusion. Eur Heart J: Acute Cardiovasc Care 2020; 9:108–119.
+| 動作 | 效果 |
+|---|---|
+| **舒張期充氣** | 舒張壓峰值上升 → **冠狀動脈血流增加**（主要在舒張期）；MAP 上升 → 全身血流增加 |
+| **收縮前放氣** | 產生吸力，降低主動脈瓣打開時的主動脈壓 → **LV afterload 下降**、SV 增加 |
 
-6. Combes A, Price S, Slutsky AS, et al. Temporary circulatory support for cardiogenic shock. Lancet 2020; 396:199–212.
+→ **卸載 LV** 同時增加冠狀與全身血流。
 
-7. Thiele H, Zeymer U, Neumann FJ, et al. Intraaortic balloon support for myocardial infarction with cardiogenic shock. N Engl J Med 2012; 367:1287–1296.
+**併發症**
+- **肢體缺血**最令人擔心（留置中或移除後不久）：多為置管處**原位血栓**，也可能是主動脈髂動脈損傷
+  - **只有遠端脈搏消失**、感覺運動正常 → 不必移除
+  - **感覺運動功能喪失 → 立即移除**，可能需手術
+- 其他：sepsis、氣球破裂、周邊神經病變、假性動脈瘤
+- 約 **50% 發燒**，但菌血症只有約 **15%**
 
-8. Schrage B, Ibrahim K, Loehn T, et al. Impella support for acute myocardial infarction complicated by cardiogenic shock. Circulation 2019; 139:1249–1258.
+#### Impella catheters
 
-9. Dhruva SS, Ross JS, Mortazavi BJ, et al. Association of use of an intravascular microaxial left ventricular assist device vs intra-aortic balloon pump. JAMA 2020; 323:734–741.
+- 主要作為 **LVAD**，也有 RVAD 款
+- 內建**微型離心幫浦**（旋轉葉片、非脈動流），經皮從股動脈置入、推進到 LV（尖端 pigtail 協助安全前進），葉片跨過主動脈瓣（Figure 16.4）
+- 把血從 **LV 送到近端主動脈**，**2.5–5.5 L/min**（依型號）；部分型號監測原生 CO 並自動調整達到設定總 CO
+- 血行動力學效果類似 IABP（卸載 LV、增加 CO 與冠狀血流），**存活也不優於 IABP**
+- 優勢：**末期 LV 衰竭**可長期植入
+- **禁忌**：主動脈瓣疾病或人工主動脈瓣、**LV 血栓**
 
-10. Desjardin JT, Teerlink JR. Inotropic therapies in heart failure and cardiogenic shock. Eur Heart J: Acute Cardiovasc Care 2021; 10:676–686.
+**併發症**
+- 類型同 IABP，但**大出血與肢體缺血較多**
+- **明顯溶血 5–10%**，比其他 MCS 多
 
-11. Bayram M, De Luca L, Massie B, Gheorghiade M. Reassessment of dobutamine, dopamine, and milrinone. Am J Cardiol 2005; 96:47G–58G.
+#### ECMO（VA-ECMO）
 
-12. Papp Z, Agostoni P, Alvarez J, et al. Levosimendan efficacy and safety: 20 years of SIMDAX in clinical use. Cardiac Failure Rev 2020; 6:e19.
+- 同時支持**循環與肺氣體交換**；**VA-ECMO** 用於 cardiogenic shock，越來越常用於 MI 與心臟術後的難治性休克
+- 優點：
+  - **完整雙心室支持**（只有 RV + LV Impella 合併才能相比）
+  - 支持**氧合與 CO₂ 移除**（呼吸衰竭是 cardiogenic shock 常見併發症）
+- → **cardiogenic shock 合併呼吸衰竭時首選**
 
-13. DeBacker D, Ortiz JA, Levy B. The medical treatment of cardiogenic shock. Curr Opin Crit Care 2021; 27:426–432.
+**迴路（Figure 16.5）**
+- 經皮股動脈與股靜脈插管；股靜脈管沿 IVC 推到接近右心房
+- 血液 → **離心幫浦** → **膜氧合器** → 加溫到 37°C → 經股動脈回輸
+- 主動脈內**逆行血流**期望到達主動脈弓、增加腦血流
+- 流量依原生 CO 調整，完整支持可達 **5–6 L/min**
+- 需要**完全抗凝**
+
+**併發症**
+
+| 併發症 | 頻率 |
+|---|---|
+| 大出血 | 41% |
+| Sepsis | 30% |
+| 肢體缺血 | 17% |
+| 下肢腔室症候群 | 10% |
+| 中風 | 6% |
+| 下肢截肢 | 5% |
+
+**LV afterload**
+- VA-ECMO 特有問題：**主動脈逆行血流增加 LV afterload** → 可能降低 LV 輸出、造成**急性肺水腫**
+- 對策：**合併 IABP 或 Impella** 降低 afterload，或從 LV 引流降低舒張末壓（**venting**）
+
+**預後**
+- 最大型 ECMO registry：VA-ECMO 用於 cardiogenic shock **出院存活約 42%**
+- 與其他 MCS（IABP、LVAD）比較結果不一致
+
+#### 裝置選擇
+
+- 多半取決於**醫院可取得性與習慣**
+- **合併呼吸衰竭 → VA-ECMO**；整體也有偏向 VA-ECMO 的趨勢
+- 很多醫院沒有 ECMO → 先用 IABP 或 LVAD，沒改善再轉院
+- 很多醫院偏好 Impella 勝於 IABP，雖然預後似乎相同
+
+---
+
+### 四、A Final Word
+
+1. Cardiogenic shock 的處置是在**爭取時間**：等心臟從急性傷害恢復，或等待其他處置（如 CABG）
+2. 藥物支持是維持灌流的立即需要，但會**增加心臟工作量**、適得其反 → 沒有改善就**優先進入機械支持**
+3. 機械支持可以**卸載心室**（IABP）、**協助心室輸出**（Impella）、或**支持氣體交換與循環**（VA-ECMO）
+4. **合併呼吸衰竭 → VA-ECMO**；其餘情況沒有一致證據顯示哪一種較好
+5. **避免延遲**啟動機械支持；多重器官衰竭後才開始被形容為「**通往無處的橋**」
+
+---
+
+### 延伸閱讀
+
+完整文獻清單請見原書第 16 章（本章建議依其引用的 AHA cardiogenic shock 科學聲明）。
