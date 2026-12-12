@@ -8,8 +8,8 @@
 
 ## 進度總覽
 
-- ✅ 已完成：**36 / 53 章**
-- ⬜ 待做：**17 章**（另有 Ch54 Appendices 尚未收錄）
+- ✅ 已完成：**40 / 53 章**
+- ⬜ 待做：**13 章**（另有 Ch54 Appendices 尚未收錄）
 
 ## 章節狀態
 
@@ -18,8 +18,8 @@
 | 01 | Vascular Access Primer | ⬜ 待做 | 第 4 組（原約 63%） |
 | 02 | Central Venous Access | ✅ | PR #5 |
 | 03 | The Indwelling Vascular Catheter | ⬜ 待做 | 第 4 組（原約 51%） |
-| 04 | Alimentary Prophylaxis | ⬜ 待做 | 第 2 組（原約 39%） |
-| 05 | Venous Thromboprophylaxis | ⬜ 待做 | 第 2 組（原約 39%） |
+| 04 | Alimentary Prophylaxis | ⬜ 待做 | **第 2 組・下一批**（原約 39%） |
+| 05 | Venous Thromboprophylaxis | ⬜ 待做 | **第 2 組・下一批**（原約 39%） |
 | 06 | Analgesia and Sedation in the ICU | ✅ | PR #8 |
 | 07 | Oximetry and Capnography | ✅ | PR #7 |
 | 08 | The Pulmonary Artery Catheter | ✅ | PR #7 |
@@ -28,8 +28,8 @@
 | 11 | Fluid Management | ✅ | PR #5 |
 | 12 | Anemia and Red Blood Cell Transfusions | ✅ | PR #5 |
 | 13 | Platelets and Plasma | ⬜ 待做 | 第 4 組（原約 51%） |
-| 14 | Approaches to Clinical Shock | ⬜ 待做 | 第 2 組（原約 40%） |
-| 15 | Hemorrhagic Shock | ⬜ 待做 | 第 2 組（原約 35%） |
+| 14 | Approaches to Clinical Shock | ⬜ 待做 | **第 2 組・下一批**（原約 40%） |
+| 15 | Hemorrhagic Shock | ⬜ 待做 | **第 2 組・下一批**（原約 35%） |
 | 16 | Cardiogenic Shock | ✅ | PR #8 |
 | 17 | Inflammatory Shock Syndromes | ✅ | PR #9 |
 | 18 | Acute Heart Failure(s) | ✅ | PR #4 |
@@ -61,12 +61,12 @@
 | 44 | Fever in the ICU | ✅ | PR #12 |
 | 45 | Disorders of Consciousness | ✅ | PR #12 |
 | 46 | Disorders of Movement | ✅ | PR #3 |
-| 47 | Acute Stroke in the ICU | ⬜ 待做 | **第 1 組・下一批**（原約 26%） |
-| 48 | Nutritional Requirements | ⬜ 待做 | **第 1 組・下一批**（原約 30%） |
-| 49 | Enteral Nutrition | ⬜ 待做 | **第 1 組・下一批**（原約 30%） |
+| 47 | Acute Stroke in the ICU | ✅ | PR #13 |
+| 48 | Nutritional Requirements | ✅ | PR #13 |
+| 49 | Enteral Nutrition | ✅ | PR #13 |
 | 50 | Parenteral Nutrition | ✅ | PR #3 |
 | 51 | Adrenal and Thyroid Dysfunction | ⬜ 待做 | 第 2 組（原約 44%） |
-| 52 | Pharmaceutical Drug Overdoses | ⬜ 待做 | **第 1 組・下一批**（原約 28%） |
+| 52 | Pharmaceutical Drug Overdoses | ✅ | PR #13 |
 | 53 | Nonpharmaceutical Poisons | ⬜ 待做 | 第 2 組（原約 39%） |
 | 54 | Appendices | — 未收錄 | 視需要再補 |
 
@@ -74,8 +74,8 @@
 
 ## 剩餘工作順序
 
-1. **第 1 組**（筆記太薄，剩 4 章）：~~CH31、35、36、37、38~~（PR #11）→ ~~CH43、44、45~~（PR #12）→ **CH47、48、49、52（下一批）**
-2. **第 2 組**（中等份量，12 章）：CH04、05、14、15、21、24、26、28、33、40、51、53
+1. ~~**第 1 組**（筆記太薄，12 章）~~：✅ 全部完成（PR #11、#12、#13）
+2. **第 2 組**（中等份量，12 章）：**CH04、05、14、15（下一批）** → CH21、24、26、28 → CH33、40、51、53
 3. **第 4 組**（份量 50–65%，但仍是舊格式，3 章）：CH01、03、13
 4. 視需要補 Ch54 Appendices
 
