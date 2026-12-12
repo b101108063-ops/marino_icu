@@ -8,8 +8,8 @@
 
 ## 進度總覽
 
-- ✅ 已完成：**28 / 53 章**
-- ⬜ 待做：**25 章**（另有 Ch54 Appendices 尚未收錄）
+- ✅ 已完成：**33 / 53 章**
+- ⬜ 待做：**20 章**（另有 Ch54 Appendices 尚未收錄）
 
 ## 章節狀態
 
@@ -45,21 +45,21 @@
 | 28 | The Ventilator-Dependent Patient | ⬜ 待做 | 第 2 組（原約 42%） |
 | 29 | Ventilator-Associated Pneumonia | ✅ | PR #4 |
 | 30 | Discontinuing Mechanical Ventilation | ✅ | PR #4 |
-| 31 | Acid-Base Analysis | ⬜ 待做 | **第 1 組・下一批**（原約 26%） |
+| 31 | Acid-Base Analysis | ✅ | PR #11 |
 | 32 | Lactic Acidosis and Ketoacidosis | ✅ | PR #2 |
 | 33 | Metabolic Alkalosis | ⬜ 待做 | 第 2 組（原約 45%） |
 | 34 | Acute Kidney Injury | ✅ | PR #3 |
-| 35 | Sodium | ⬜ 待做 | **第 1 組・下一批**（原約 32%） |
-| 36 | Potassium | ⬜ 待做 | **第 1 組・下一批**（原約 31%） |
-| 37 | Magnesium | ⬜ 待做 | **第 1 組・下一批**（原約 33%） |
-| 38 | Calcium and Phosphorus | ⬜ 待做 | **第 1 組・下一批**（原約 33%） |
+| 35 | Sodium | ✅ | PR #11 |
+| 36 | Potassium | ✅ | PR #11 |
+| 37 | Magnesium | ✅ | PR #11 |
+| 38 | Calcium and Phosphorus | ✅ | PR #11 |
 | 39 | Liver Failure | ✅ | PR #5 |
 | 40 | Acute Pancreatitis | ⬜ 待做 | 第 2 組（原約 37%） |
 | 41 | Abdominal Infections in the ICU | ✅ | PR #5 |
 | 42 | Urinary Tract Infections in the ICU | ✅ | PR #5 |
-| 43 | Thermoregulatory Disorders | ⬜ 待做 | 第 1 組（原約 32%） |
-| 44 | Fever in the ICU | ⬜ 待做 | 第 1 組（原約 20%） |
-| 45 | Disorders of Consciousness | ⬜ 待做 | 第 1 組（原約 27%） |
+| 43 | Thermoregulatory Disorders | ⬜ 待做 | **第 1 組・下一批**（原約 32%） |
+| 44 | Fever in the ICU | ⬜ 待做 | **第 1 組・下一批**（原約 20%） |
+| 45 | Disorders of Consciousness | ⬜ 待做 | **第 1 組・下一批**（原約 27%） |
 | 46 | Disorders of Movement | ✅ | PR #3 |
 | 47 | Acute Stroke in the ICU | ⬜ 待做 | 第 1 組（原約 26%） |
 | 48 | Nutritional Requirements | ⬜ 待做 | 第 1 組（原約 30%） |
@@ -74,7 +74,7 @@
 
 ## 剩餘工作順序
 
-1. **第 1 組**（筆記太薄，12 章）：CH31、35、36、37、38 → CH43、44、45 → CH47、48、49、52
+1. **第 1 組**（筆記太薄，剩 7 章）：~~CH31、35、36、37、38~~（PR #11）→ **CH43、44、45（下一批）** → CH47、48、49、52
 2. **第 2 組**（中等份量，12 章）：CH04、05、14、15、21、24、26、28、33、40、51、53
 3. **第 4 組**（份量 50–65%，但仍是舊格式，3 章）：CH01、03、13
 4. 視需要補 Ch54 Appendices
