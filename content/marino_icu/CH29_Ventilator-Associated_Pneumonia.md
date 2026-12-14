@@ -261,7 +261,7 @@ aliases: ["/marino_icu/ch29_hemodynamic_monitoring/"]
 | 風險 | 方案 |
 |---|---|
 | **低風險**（early-onset、無上述危險因子） | **單一藥物**涵蓋 MSSA、G(−) 腸道菌、*Pseudomonas*：**cefepime**、**levofloxacin** 或 **piperacillin/tazobactam** 擇一 |
-| **高風險** | A. **MRSA**：vancomycin 或 linezolid<br>B. **β-lactam 抗綠膿**：piperacillin/tazobactam、cefepime 或 meropenem<br>C. **非 β-lactam 抗綠膿**（只在高度懷疑 MDR 時加）：levofloxacin 或 aminoglycoside |
+| **高風險** | A. **MRSA**：vancomycin 或 linezolid；B. **β-lactam 抗綠膿**：piperacillin/tazobactam、cefepime 或 meropenem；C. **非 β-lactam 抗綠膿**（只在高度懷疑 MDR 時加）：levofloxacin 或 aminoglycoside |
 
 > 原書內文把 levofloxacin 列在 β-lactam 抗綠膿藥物中，與表格不一致；levofloxacin 不是 β-lactam，這裡依表格整理。
 

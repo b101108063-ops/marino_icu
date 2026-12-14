@@ -196,7 +196,7 @@ format: "精讀筆記"
 | 情境 | 建議 |
 |---|---|
 | **不懷疑抗藥菌** | **Piperacillin-tazobactam** 單一藥物；不嚴重者可用 ceftriaxone + metronidazole（但涵蓋遠不如 pip/tazo） |
-| **懷疑 ESBL**（曾定植或感染） | ESBL 對 penicillin 與三代頭孢抗藥，選項：<br>• **Meropenem**：涵蓋最廣，**septic shock 首選**；但抗藥性快速上升應節制；**不涵蓋 MRSA、VRE**<br>• **Tigecycline**：不涵蓋 *Pseudomonas*，但涵蓋 MRSA、VRE；**septic shock 不建議**<br>• **Ceftazidime/avibactam**：涵蓋 *Pseudomonas*，但**不涵蓋 enterococci 與厭氧菌**；經驗有限 |
+| **懷疑 ESBL**（曾定植或感染） | ESBL 對 penicillin 與三代頭孢抗藥，選項：① **Meropenem**：涵蓋最廣，**septic shock 首選**；但抗藥性快速上升應節制；**不涵蓋 MRSA、VRE**　② **Tigecycline**：不涵蓋 *Pseudomonas*，但涵蓋 MRSA、VRE；**septic shock 不建議**　③ **Ceftazidime/avibactam**：涵蓋 *Pseudomonas*，但**不涵蓋 enterococci 與厭氧菌**；經驗有限 |
 | **β-lactam 過敏** | **Amikacin + metronidazole** |
 
 *Candida 涵蓋*

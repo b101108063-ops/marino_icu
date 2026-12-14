@@ -9,7 +9,7 @@
 ## 進度總覽
 
 - ✅ 已完成：**53 / 53 章**
-- ⬜ 待做：**0 章**（另有 Ch54 Appendices 尚未收錄）
+- ⬜ 待做：**0 章**（Ch54 Appendices 已收錄，PR #18）
 
 ## 章節狀態
 
@@ -68,7 +68,7 @@
 | 51 | Adrenal and Thyroid Dysfunction | ✅ | PR #16 |
 | 52 | Pharmaceutical Drug Overdoses | ✅ | PR #13 |
 | 53 | Nonpharmaceutical Poisons | ✅ | PR #16 |
-| 54 | Appendices | — 未收錄 | 視需要再補 |
+| 54 | Appendices | ✅ | PR #18 |
 
 「原約 X%」是改寫前，舊內容相對原書的份量，用字數粗估。
 
@@ -77,7 +77,7 @@
 1. ~~**第 1 組**（筆記太薄，12 章）~~：✅ 全部完成（PR #11、#12、#13）
 2. ~~**第 2 組**（中等份量，12 章）~~：✅ 全部完成（PR #14、#15、#16）
 3. ~~**第 4 組**（份量 50–65%，但仍是舊格式，3 章）~~：✅ 全部完成（PR #17）
-4. 視需要補 Ch54 Appendices
+4. ~~視需要補 Ch54 Appendices~~：✅ 已收錄（PR #18）；並修正 CH29、CH41 的 raw HTML（`<br>`）
 
 ## 寫作規範
 
