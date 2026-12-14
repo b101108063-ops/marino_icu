@@ -4,359 +4,375 @@ specialty: "Critical Care Medicine"
 weight: 1
 chapter: "CH01"
 title: "Vascular Access Primer"
+format: "精讀筆記"
 ---
 
-> It is not a bad definition of man to describe him as a tool-making animal.  
-> — Charles Babbage
+## Chapter 1: Vascular Access Primer（精讀筆記）
 
-## Introduction
+> 本頁是依原書第 1 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 1.x）供對照原書使用。
 
-1929 年夏天，在德國一家小醫院裡，發生了一起醫學自我實驗史上最戲劇性的事件：一位名叫 Werner Forssmann 的勇敢外科住院醫師，將一根塑料尿道導管插入右臂的貴要靜脈，並將導管推進到心臟的右心房。這是人類身上首例有記錄的右心導管術，但 Forssmann 醫師並未獲得任何讚譽，因為他的行為違背了醫院資深外科人員的指示。最終，他因被視為不當且魯莽的行為而被迫退訓。退訓時，他被告知：「這種方法適合馬戲團，但不適合受人尊敬的醫院。」Forssmann 醫師後來成為一名鄉村醫生，但他的血管導管置入成就終於在 1956 年獲得認可，獲頒諾貝爾醫學獎。
-
-Werner Forssmann 的成之所以可能，是因為他使用了一根柔性塑料導管，能在推進過程中安全地順著靜脈系統的輪廓前進。這打破了傳統使用硬針和金屬套管進行血管插管的慣例，開創了現代血管導管時代，採用了多種多樣的柔性塑料導管，如本章所述。
+**本章主軸**：血管通路入門：導管材質與尺寸、決定流速的物理（Hagen-Poiseuille）、各種周邊與中心導管的比較（短周邊、長周邊、midline、PICC、CVC）、Seldinger 技術、超音波導引穿刺，以及骨內（IO）通路。
 
 ## 導讀摘要
 
-- **歷史里程碑**：1929 年 Werner Forssmann 以柔性塑料導管完成首例右心導管，開啟現代血管導管時代；柔軟的塑料導管取代傳統金屬針頭和套管，可安全穿越靜脈系統
-- **導管尺寸**：**French** 尺寸（1 Fr = 0.33 mm OD）比 **gauge** 更標準化；流率由 **Hagen-Poiseuille** 方程式決定，與半徑的四次方成正比，與長度成反比
-- **導管選擇原則**：快速輸液選大口徑、短導管；中期（數天）選 **midline catheter**（15–20 cm），長期選 **PICC** 或 **CVC**
-- **超聲導引**：已成為必備工具，**short-axis view** 定位目標血管，**long-axis view** 確認導絲與導管位置
-- **骨髓腔內（**IO**）輸液**：緊急靜脈通路失敗時的首選，適用於心臟驟停、重大創傷、休克；近端脛骨為成人首選部位
+- 短期導管用 **polyurethane**，長期（數月）植入式用較軟的 **silicone**
+- **Gauge 越大管越細**（各廠不一）；**French × 0.33 = 外徑 mm**
+- **Hagen-Poiseuille**：流速與**半徑四次方**成正比、與**長度**成反比 → 輸液速度取決於**導管**，不是血管大小；快速輸液用**短而粗**的導管
+- 短周邊導管：快速建立，但約 1/3 第一次失敗、**3 天內 40–60% 失效**
+- **Midline**（15–20 cm，上臂深靜脈，偏好 basilic）：平均可用約 14 天，**可輸升壓劑 7–8 天**；阻塞與 CRBSI 少於 PICC，正逐漸取代 PICC/CVC 作為較長期通路
+- CVC 三腔管**遠端腔（16 G）**流量是其他腔的兩倍以上 → 快速輸液用遠端腔
+- 超音波：**短軸找血管、長軸確認導線與導管在管腔內**；分辨動靜脈看**可壓性**或彩色 Doppler；短軸穿刺時**後壁穿破**可達 40%
+- **IO**：IV 困難或來不及時的緊急通路；成人偏好**脛骨近端**；清醒者先打 **lidocaine 40 mg** 入骨髓腔；流速約周邊靜脈 25%，建議 **< 24 小時**
+
+| 關鍵數值 | 內容 |
+|---|---|
+| French 換算 | Fr × 0.33 = 外徑 (mm) |
+| French ↔ Gauge | 3 Fr ≈ 20 G（0.9 mm）、4 Fr ≈ 18 G（1.2 mm）、5 Fr ≈ 16 G（1.7 mm）、7 Fr ≈ 13 G（2.4 mm）、9 Fr ≈ 11 G（3.2 mm） |
+| 流速與口徑 | 16 G 是 18 G 的兩倍以上、約 20 G 的 4 倍 |
+| 流速與長度 | 2 吋 → 6 吋約降 40%；6 → 12 吋再降約 40% |
+| 重力輸液壓 | 袋高 68 cm ≈ 50 mm Hg；100 cm ≈ 75 mm Hg |
+| 輸液幫浦 | Volumetric 0.1–1,000 mL/hr；syringe 0.1–100 mL/hr |
+| 快速輸液系統 | 最高 1.5 L/min（搭配 7–8 Fr、2–2.5 吋 RIC） |
+| 周邊導管分類 | 短 < 6 cm；長 6–< 15 cm；midline 15–20 cm |
+| 短周邊導管 | 16–22 G、3–5 cm；3 天內失效 40–60% |
+| 長周邊導管 | 約 8 cm；可用 7–9 天 |
+| Midline | 平均可用 14 天；DVT < 5% |
+| PICC | 40–55 cm |
+| CVC | 15、20、30 cm；最多 4 腔 |
+| 超音波探頭 | 5–15 MHz，穿透約 9 cm |
+| IO 成功率（現場） | 可達 97% |
+| IO 進針點（脛骨） | 髕骨下緣下 3 cm、再往內 2 cm |
+| IO 針 | 15 G；15 mm（兒童）、25 mm（一般成人）、45 mm（大體型） |
+| IO lidocaine | 2% 40 mg（2 mL）2 分鐘打入，留置 1 分鐘，NS 10 mL 沖；不足再 20 mg |
+| 骨髓腔壓 | 平均約 30 mm Hg |
+| IO 併發症 | < 1% |
 
 ---
 
-## Catheter Basics
+### 前言
 
-血管導管由合成塑料聚合物製成，具有化學惰性、生物相容性，並且耐化學和熱降解。用於短期插管（數天至數週）的導管通常由 **polyurethane**（聚氨酯）製成，這是一種多用途的聚合物，柔韌且具有足夠的拉伸強度，能抵抗導管插入時的彎折。用於長期血管通路（數月）的導管通常由 **silicone**（矽膠）製成，比 **polyurethane** 更柔軟，更不易造成血管損傷。由於其柔軟性，**silicone** 導管難以經皮穿刺插入，主要用作植入式導管（例如用於長期化療的導管）。
-
-### Catheter Size
-
-血管導管的尺寸指的是導管的外徑。導管尺寸有兩種表示方式：**gauge size** 和 **French size**。
-
-#### Gauge Size
-
-Gauge 系統起源於英國，最初用於測量實心鐵絲的尺寸，後來被採用於空心針和導管。Gauge 尺寸代表有多少根導絲（或導管）可以並排放置在特定空間中，與外徑（OD）成反比。**gauge size** 越大，可放入的導管越多，因此外徑越小。
-
-不幸的是，每個 **gauge size** 的實際外徑並未標準化，且因製造商而異。Gauge 尺寸通常用於針頭、小口徑單腔導管以及多腔導管的輸液通道。尺寸範圍通常從 16 gauge（最大直徑）到 21 gauge（最小直徑）。
-
-#### French Size
-
-French 系統是為測量空心管（導管）而設計的，比 gauge 系統提供了更可預測的測量方法。French 刻度從零開始，每增加一個 French 單位代表外徑增加 0.33 毫米。關係式表示為：
-
-$$\text{French size (Fr)} \times 0.33 = \text{OD (mm)}$$
-
-**French size** 用於多腔導管和大口徑單腔導管。尺寸範圍通常從 4 Fr（外徑 1.2 mm）到 9 Fr（外徑 3.2 mm）。French 尺寸也用於導尿管、鼻胃管和胸腔引流管。
-
-### Flow Through Catheters
-
-狹窄硬質管（如導管）流量決定因素最早由德國土木工程師 Gotthilf Hagen 和法國醫師 Jean Marie Poiseuille 在 19 世紀中葉獨立發現。他們的觀察結果以下列方程式表示，稱為 Hagen-Poiseuille 方程式：
-
-$$Q = \Delta P \times \frac{\pi r^4}{8\mu L}$$
-
-此方程式指出，剛性管中的穩態或層流流率（Q）與管內的壓力梯度（$\Delta P = P_{\text{in}} - P_{\text{out}}$）及管徑半徑的四次方（$r^4$）成正比，與管長（L）及流體黏度（$\mu$）成反比。括號內的項相當於阻力的倒數（根據關係式：$Q = \Delta P \times 1/R$），因此流體阻力可表示為：
-
-$$R = \frac{8\mu L}{\pi r^4}$$
-
-### Correlation between French and Gauge Sizes
-
-| French Size | Gauge Size | Outside Diameter |
-|:-----------:|:----------:|:---------------:|
-| 1           | 27         | 0.4 mm          |
-| 3           | 20         | 0.9 mm          |
-| 4           | 18         | 1.2 mm          |
-| 5           | 16         | 1.7 mm          |
-| 7           | 13         | 2.4 mm          |
-| 9           | 11         | 3.2 mm          |
-
-*From Access Technologies, 2016 catalogue.*
-
-### Catheter Dimensions
-
-Hagen-Poiseuille 方程式描述了導管尺寸對導管內流量的影響。這是一個重要的考量，因為靜脈輸液的輸注速率取決於留置導管的尺寸，而非被插管靜脈的大小。
-
-導管的內徑對流速有極大影響，因為流速與半徑的四次方成正比。16 gauge 導管的水重力流速是 18 gauge 導管的兩倍以上，且幾乎是 20 gauge 導管的四倍（在所有導管長度相同的情況下）。16 gauge 和 20 gauge 導管之間流速的巨大差異，僅與小於一毫米的外徑差異有關。
-
-Hagen-Poiseuille 方程式也顯示，流量變化方向與導管長度變化相反。從兩吋導管（周邊靜脈導管的常見長度）轉換到六吋導管（**central venous catheters** 的常見長度）會使流量減少 40％，而進一步更換到十二吋導管（**central venous catheters** 的可選長度）會再減少 40％ 的流量。
-
-**摘要：** 當需要快速輸液時，大口徑導管是適當的選擇，而短的大口徑導管是最理想的選擇。
-
-### Infusion Pressure
-
-血管導管所產生的流動阻力可以透過增加流量壓力梯度來克服。在重力驅動的輸液系統中，這是透過提高輸液容器（袋或瓶）相對於插管部位的高度來實現的。高度 68 cm（27 吋）會產生 50 mm Hg（或每平方英吋一磅，psi）的輸液壓力，高度增加到 100 cm（39 吋）會將輸液壓力提高到 75 mm Hg（1.5 psi）。
-
-#### Infusion Pumps
-
-靜脈輸液和藥物通常以特定的輸注（或劑量）速率給予，這種控制透過可編程的輸液泵來實現，輸液泵可調整輸液壓力（高達 15 psi）以提供預選的輸注（或劑量）速率。
-
-輸液泵有兩種類型：
-
-- **Volumetric pumps**（容積式輸液泵）可以從一袋或一瓶液體中以 0.1 至 1,000 mL/hr 的流速輸出一升液體。
-- **Syringe drivers**（注射筒驅動器）操作體積較低（最高 100 mL），以 0.1 至 100 mL/hr 的速率輸出液體。
-
-容積式輸液泵是通用設備，用於輸注靜脈液體和大部份靜脈藥物，而注射筒泵則常用於病人自控止痛。
-
-也有專門用於大量出血復甦的輸液泵。這些裝置配合專用的「快速輸液導管」（通常為 7–8 French 直徑，2–2.5 吋長）時，可以高達 1.5 L/min 的速率輸注溫熱液體或血液製品。
+- 1929 年德國住院醫師 **Werner Forssmann** 把導尿用的導管從自己右手 basilic vein 推進右心房：人類第一次右心導管
+- 因違抗上級被開除（「這種方法適合馬戲團，不適合醫院」），改當鄉下醫師；**1956 年獲諾貝爾獎**
+- 關鍵在於用了**可彎曲的塑膠導管**，取代傳統的硬針與金屬套管，開啟現代血管穿刺
 
 ---
 
-## General-Purpose Catheters
+### 一、導管基本知識
 
-靜脈導管根據以下區別分為 central 或 **peripheral catheters**：central 導管延伸進入腔靜脈之一，而 **peripheral catheters** 則不然。 以下描述的是 ICU 日常病人照護中使用的周邊和 central 導管。
+#### 材質
 
-### Peripheral Catheters
+| 材質 | 用途 | 特性 |
+|---|---|---|
+| **Polyurethane** | 短期（數天到數週） | 柔韌又有足夠張力強度，置入時不易折到（彈性衣物的纖維也是它） |
+| **Silicone** | 長期（數月） | 更軟（奶嘴的材質），較少傷血管；難以經皮置入 → 主要用於**植入式**導管（如長期化療） |
 
-周邊導管通常插入上肢的靜脈中，不會延伸到肩膀以外。 周邊導管有三種不同類型：
+#### 尺寸（Table 1.1）
 
-- **Short **peripheral catheters**：** 長度少於 6 cm
-- **Long **peripheral catheters**：** 6 至少於 15 cm 的長度
-- **Midline catheters：** 15 至 20 cm 的長度
+**Gauge**
 
-#### Short Peripheral Catheters
+- 源自英國的實心鐵線規格，後來用在空心針與導管
+- 代表固定空間能並排幾條 → **gauge 越大，外徑越小**
+- 實際外徑**沒有標準化**，各廠不同
+- 用於針、小口徑單腔導管、多腔導管的輸液腔；常見 **16 G（最大）到 21 G（最小）**
 
-傳統的周邊靜脈插管方法是使用 16–22 gauge、長度 3–5 cm（1–2 吋）的導管，透過導管套針裝置放置於可見或可觸及的靜脈中（通常在上肢）。 導管尖端從引導針尖端向後縮回並呈錐形，以防止導管進入血管時磨損。 當探測針尖端進入靜脈時，針的透明針座中會出現血液的「回血」。 當此情況發生時，導管沿著針滑入血管腔內。
+**French**
 
-Short **peripheral catheters** 插管受到青睞，因為它能提供快速的血管通路（當淺層靜脈可見或可觸及時），儘管初始插管嘗試約有三分之一會失敗。 短導管的主要缺點是其有限的「留置時間」（留置導管保持功能的時間）；這些導管在第一天內的失敗率為 40–60%。 常見的失敗原因包括局部靜脈炎、導管阻塞或脫落，以及血管穿孔導致輸液外滲。 Short **peripheral catheters** 在 ICU 病人中特別容易出問題，因為他們通常會躁動，容易使這些導管脫落。
+- 法國制定（猜得到吧），用於空心管，比 gauge 可預測
+- **Fr × 0.33 = 外徑 (mm)**
+- 用於多腔導管、大口徑單腔導管；常見 **4 Fr（1.2 mm）到 9 Fr（3.2 mm）**；也用於導尿管、鼻胃管、胸管
 
-#### Long Peripheral Catheters
+| French | Gauge | 外徑 |
+|---|---|---|
+| 1 | 27 | 0.4 mm |
+| 3 | 20 | 0.9 mm |
+| 4 | 18 | 1.2 mm |
+| 5 | 16 | 1.7 mm |
+| 7 | 13 | 2.4 mm |
+| 9 | 11 | 3.2 mm |
 
-Long **peripheral catheters**（又稱「延長留置導管」）通常長 8 cm（3.1 吋），引進是為了改善短 **peripheral catheters** 的穩定性和留置時間。 臨床研究一致顯示，較長的導管有較長的留置時間（約 7–9 天）。 儘管有這項優點，long **peripheral catheters** 並未受到青睞（至少在北美洲如此），可能是因為 **midline catheters** 日益普及。
+#### 導管內流速
 
-#### Midline Catheters
+**Hagen-Poiseuille**
 
-Midline catheters 是周邊靜脈導管中最長的（15–20 cm），插入肘窩上方的三條深靜脈之一：貴要靜脈、臂靜脈或頭靜脈。 首選貴要靜脈，因為它在手臂上行走路徑直接，且不接近动脉或神經（如臂靜脈）。
+> Q = ΔP × (π r⁴ / 8 μ L)
 
-因為上臂的主要靜脈位置較深，midline catheter 插入時使用 **ultrasound guidance**。 當放置正確並維護得當時，**midline catheters** 可以保持功能達數週。 在一項臨床研究中，**midline catheters** 的平均留置時間為 14 天。 同一項研究也顯示，血管加壓素可以透過 **midline catheters** 輸注達 7–8 天，而沒有外滲或肢體損害的證據。
+- 層流流速與**壓力差**、**半徑四次方**成正比；與**長度**、**黏稠度**成反比
+- 括號內是阻力的倒數 → **R = 8 μ L / π r⁴**
 
-**midline catheters** 的延長留置時間使其成為預期需要超過數天血管通路時的熱門選擇。 事實上，**midline catheters** 現在被認為是比傳統較受歡迎的長期血管通路選擇——「**peripherally inserted central catheters**」（**PICCs**）——更安全的替代方案。 比較研究顯示，**midline catheters** 的導管阻塞和導管相關血流感染發生率比 **PICCs** 低。 儘管 **midline catheters** 的深層靜脈血栓形成（DVT）風險略高，但 **midline catheters** 的 DVT 發生率很低（<5%），且與 **PICCs** 的差異很小（<2%）。
+**導管尺寸的影響（Figure 1.1）**
 
-### Comparative Features of Selected Peripheral Catheters
+- **輸液速度由導管尺寸決定，不是由血管大小決定**
+- 口徑（左圖）：重力下 **16 G 流量 > 18 G 的兩倍、約 20 G 的 4 倍**；而 16 G 與 20 G 外徑差不到 1 mm
+- 長度（右圖）：**2 吋 → 6 吋**（周邊 → CVC 常見長度）流量降約 **40%**；**6 → 12 吋**再降約 40%
+- → 快速輸液：選**大口徑**，**短而粗**最好
 
-| Feature | Short Peripheral Catheter | Long Peripheral Catheter | Double Lumen Midline Catheter |
-|:--------|:------------------------|:------------------------|:----------------------------|
-| **Size** | 18 ga | 18 ga | 5.5 French |
-| **Lumens** | Single | Single | Double |
-| **Length** | 3 cm (1.2 in) | 8 cm (3.1 in) | 15 cm (6 in) |
-| **Flow (L/hr)** | 6.0 | 3.7 | 1.3 per lumen |
+#### 輸液壓力
 
-*Note: All flow rates are for the gravity-driven flow of water from a height of 40 inches.*
+- 提高壓力差可克服導管阻力
+- 重力輸液：提高輸液袋高度；**68 cm（27 吋）≈ 50 mm Hg（1 psi）**；**100 cm（39 吋）≈ 75 mm Hg（1.5 psi）**
 
-Midline catheters 有 15 cm 和 20 cm 兩種長度，可有一至三個輸液通道。 15 cm 長的雙腔導管是受歡迎的選擇。 Midline catheter 長度增加伴隨著流量能力的下降；midline catheter 每個腔的重力流速僅約為短周邊導管的 20%。 儘管流量有所下降，midline catheter 的重力流速容量仍超過容積式輸液泵提供的最大流量（即 1 L/hr）。
+**輸液幫浦**
 
-### Central Catheters
-
-如前所述，central vein catheters 的尖端在腔靜脈之一。 根據插入部位的位置，central catheters 有兩種類型：
-
-- **Peripherally inserted central catheters (**PICCs**)** 插入上肢的靜脈之一。
-- **Centrally inserted central catheters**（通常稱為 **central venous catheters**）插入胸腔入口附近或腹股溝的主要靜脈之一。
-
-#### **Peripherally Inserted Central Catheters** (**PICCs**)
-
-**PICCs** 本質上是 **midline catheters** 的加長版；它們透過與 **midline catheters** 相同的靜脈插入，但長度足以延伸到上腔靜脈。 這些導管已普及作為 **central venous catheters** 的更安全替代方案，特別是在周邊靜脈插管有問題或預期需要超過一週血管通路時。
-
-**PICCs** 的長度範圍為 40 cm 至 55 cm，可有一至三個輸液通道。 受歡迎的選擇是 50 cm 長的雙腔 PICC。 PICC 的加長導致流量能力顯著下降。 PICC 比 midline catheter 長三倍多，而流量能力僅為 midline catheter 的 20%。 **PICCs** 受損的流量能力可能解釋了這些導管相對較高的阻塞發生率。
-
-#### **Central Venous Catheters** (**CVCs**)
-
-Central venous catheters 在為重症病人提供安全和多功能血管通路方面發揮了重要作用。 這些導管有 15 cm、20 cm 和 30 cm 三種長度，最多可有 4 個輸液通道。
-
-最受歡迎的 CVC 是三腔導管。 遠端腔的口徑（16 gauge）比近端或中段腔（18 gauge）大；因此，遠端腔的流量能力是其他腔的兩倍以上。 因此，CVC 的遠端腔最適合快速輸液。
-
-**CVCs** 插入一直是 ICU 病人照護的核心，但隨著更安全的替代方案（**PICCs** 和 **midline catheters**）出現，**CVCs** 的受歡迎程度正在下降。
-
-### Comparative Features of Selected Central Catheters
-
-*詳細比較請參見原文表 1.3。*
-
-### The Guidewire
-
-除了最淺層、可觸及的靜脈外，所有靜脈的插管都是透過將導管沿著放置在靜脈腔內的導絲推進來完成的。 這種導絲輔助血管插管技術由瑞典血管造影師 Sven-Ivar **Seldinger** 首創（稱為 **Seldinger** 技術），如圖 1.5 所示。 步驟如下：
-
-1. 使用小口徑針頭來探測目標血管。
-2. 當針頭尖端進入血管時，一根帶有柔軟尖端的細導絲穿過針頭進入血管腔。 柔軟的尖端減少了導絲推進時內皮損傷的風險。
-3. 然後將針頭沿著導絲撤回。
-4. 導管沿著導絲推進進入血管腔。 在實際操作中，先將「擴張導管」沿導絲插入以建立一個通道，促進導管插入。
-
-### Summary of General-Purpose Venous Catheters
-
-| Catheter Type | Advantages | Disadvantages |
-|:-------------|:----------|:--------------|
-| **Short Peripheral Catheter** | Rapid IV access; Low risk of septicemia | Limited dwell time; High failure rate |
-| **Long Peripheral Catheter** | Longer dwell time than short catheters | Can require ultrasound-guided insertion |
-| **Midline Catheter** | Longest dwell time of **peripheral catheters**; Multiple lumens; Allows prolonged vasopressor infusions | Requires ultrasound-guided insertion and special training |
-| **PICC** | Less risk, and greater patient acceptance, than **central venous catheters** | High occlusion rate; Increased length can compromise infusion rate |
-| **Central Venous Catheter** | Most versatile general-purpose catheter | Risk of serious complications |
-
-**Clinical Practice Summary:** 在開始時首選 short **peripheral catheters** 以快速建立 IV 通路，但在 ICU 停留超過數天的病人需要更穩定的 IV 通路。 傳統上這由 **CVCs** 提供，但在過去幾十年中，**PICCs** 開始取代 **CVCs** 用於長期 IV 通路。 最近，**midline catheters** 已成為長期 IV 通路可接受的選擇，正在取代 **CVCs** 和 **PICCs** 用於此目的。 然而，**PICCs** 對於需要長期（數週）IV 治療的病人仍然受歡迎。 Central venous catheters 是穩定血管通路的最終（首選）導管，在有危及生命的血流動力學不穩定的病人中尤其受到青睞。
+- 可程式化，調整輸液壓力（最高 15 psi）以達到設定速率
+- **Volumetric pump**：可輸 1 L，0.1–1,000 mL/hr；一般輸液與多數藥物
+- **Syringe driver**：最多 100 mL，0.1–100 mL/hr；常用於 PCA
+- **大量出血**專用：加溫輸液或血品，搭配 7–8 Fr、2–2.5 吋的 **rapid infusion catheter**，最高 **1.5 L/min**
 
 ---
 
-## Vascular Ultrasound
+### 二、一般用途導管
 
-即時超聲引導血管插管的出現，大大提高了 central 和周邊靜脈插管的成功率和安全性。
+- 區分：**中心導管尖端在上或下腔靜脈**；周邊導管則否
+- 特殊導管（透析導管、PA 導管）見其他章（Ch8）
 
-### The Method
+#### 周邊導管
 
-血管超聲使用發射高頻超聲波（5–15 MHz）的線性陣列探頭。 這產生高解析度圖像，但限制了組織穿透深度（約 9 cm）。 反射回探頭的波（稱為回聲）由換能器處理，將超聲波轉換為灰階圖像。 高振幅回聲產生更亮或更白的圖像，而低振幅回聲產生更暗或更黑的圖像。 這種方法稱為 B-mode（亮度模式）超聲，產生二維灰階圖像。 超聲波容易穿過液體，因此血管在超聲圖像上呈現深灰色或黑色內部。
+- 多置於上肢靜脈、**不超過肩膀**
+- 三種：**短周邊（< 6 cm）、長周邊（6–< 15 cm）、midline（15–20 cm）**
 
-### Orientation of the Beam
+**短周邊導管（Figure 1.2）**
 
-超聲束可以沿著血管的長軸排列，產生血管的矢狀圖像（long-axis view），或者可以定向橫切血管，產生血管的橫截面圖像（short-axis view）。
+- 傳統做法：**16–22 G、3–5 cm**，以 catheter-over-needle 置入看得到或摸得到的靜脈
+- 導管尖端退在針尖後方、呈錐形避免磨損；針進入靜脈時針座出現 **flashback**，再把導管推入
+- 優點：快速建立（有表淺靜脈時）
+- 缺點：
+  - 第一次嘗試約 **1/3 失敗**
+  - **dwell time 短**：**3 天內 40–60% 失效**
+  - 常見失效原因：局部 phlebitis、阻塞或脫出、血管穿破造成外滲
+  - ICU 病人常躁動、易拔出，問題更大
 
-在 long-axis view 中，穿刺針沿著超聲束的平面前進，可以在其整個路徑上被看到。 在 short-axis view 中，穿刺針只有在到達目標血管時才與超聲束接觸，在超聲圖像上僅可見為一個高強度光點。
+**長周邊導管（extended dwell catheter）**
 
-### Which View is Better?
+- 通常 **8 cm**，為改善穩定度與 dwell time 而設計
+- 研究一致顯示可用較久（約 **7–9 天**）
+- 但未被廣泛採用（至少在北美），可能因 midline 越來越流行
 
-兩種視圖各有優缺點，沒有明顯優於另一種：
+**Midline 導管（Figure 1.3）**
 
-| Feature | Short-Axis View | Long-Axis View |
-|:--------|:---------------|:---------------|
-| **Advantage** | Greater ease in locating target vein; Ability to visualize both vein and affiliated artery (reduces risk of arterial puncture) | Visualization of probe needle, guidewire, and catheter during cannulation |
-| **Disadvantage** | Limited ability to view the probe needle | Unable to visualize an affiliated artery; Requires a vein that runs a relatively straight course |
+- 周邊導管中最長（**15–20 cm**），置於肘窩上方三條深靜脈之一：**basilic、brachial、cephalic**
+- **偏好 basilic**：沿上臂直行、不靠近動脈或神經（brachial vein 則靠近）
+- 上臂主要靜脈位置深 → **超音波導引**置放
+- 放好、照顧好可用**數週**；一項研究平均 **14 天**，且**升壓劑輸注 7–8 天**無外滲或肢體缺血
+- 預期需要超過幾天的靜脈通路時，已是熱門選擇
+- 被認為**比 PICC 安全**：**阻塞與 CRBSI 較少**；DVT 風險稍高，但絕對值低（**< 5%**），與 PICC 差距小（**< 2%**）
+- 有 15、20 cm，1–3 腔；**15 cm 雙腔**最常用
 
-目前，short-axis view 似乎是用於定位目標血管和確認用穿刺針穿刺血管的首選。 Long-axis view 優先用於確認導絲和導管的管腔內放置。
+**周邊導管比較（Table 1.2；流量為 40 吋高度重力輸水）**
 
-### Protocol
+| 導管 | 尺寸 | 長度 | 流量 (L/hr) |
+|---|---|---|---|
+| 短周邊 | 18 G | 3 cm（1.2 吋） | 6.0 |
+| 長周邊 | 18 G | 8 cm（3.1 吋） | 3.7 |
+| 雙腔 midline | 5.5 Fr，各腔 18 G | 15 cm（6 吋） | 1.3／腔 |
 
-超聲引導血管插管的建議流程包括以下順序步驟：
+- Midline 每腔重力流量只有短周邊的約 **20%**，但仍**超過 volumetric pump 的最大流速（1 L/hr）**
 
-1. 識別目標靜脈。
-2. 確認穿刺針穿刺靜脈。
-3. 確認導絲和導管在管腔內的放置。
+#### 中心導管
 
-### Distinguishing Veins from Arteries
+- 依置入位置分兩種：
+  - **PICC**：經上臂靜脈置入
+  - **CVC**（centrally inserted）：經胸廓入口附近大靜脈或鼠蹊
 
-超聲檢查有兩種區分動靜脈的方法：
+**PICC**
 
-1. **壓迫測試：** 當對覆蓋血管的皮膚施加壓力時，靜脈比动脉更容易塌陷。 一個例外是靜脈血栓形成，因為充滿血栓的靜脈是不可壓縮的。
+- 本質是**加長版 midline**：同樣的靜脈，但長到能推進 **SVC**
+- 曾被推廣為比 CVC 安全的選擇（周邊穿刺困難，或預期需 > 1 週通路時）
+- 但 midline 出現後（更安全），PICC 使用持續下降
+- 長度 **40–55 cm**，1–3 腔；常用 **50 cm 雙腔**
+- 長度是 midline 的 3 倍以上 → 流量只有 midline 的約 **20%** → 可能解釋**阻塞率較高**
 
-2. **彩色都卜勒成像：** 由血流方向產生的頻率偏移（都卜勒效應）被轉換為彩色圖像並疊加在灰階超聲圖像上。 一個例子顯示股動脈為紅色，股靜脈為藍色。 這些顏色代表血流方向相對於超聲探頭的關係，而非特定血管身份。
+**CVC**
 
-### The Probe Needle
+- 安全、多功能的靜脈通路（置放見 Ch2）
+- 長度 **15、20、30 cm**，最多 **4 腔**；最常用**三腔**（Figure 1.4）
+- **遠端腔 16 G**，近端與中間腔 18 G → 遠端腔流量是其他腔的**兩倍以上** → **快速輸液用遠端腔**
+- 隨著 PICC、midline 這些較安全的選擇出現，CVC 的使用正在減少
 
-在 long-axis view 中可以輕鬆看到穿刺針前進穿刺目標靜脈。 在 short-axis view 中，穿刺針使用短促的刺入來推進，產生組織位移，標記針的路徑，並透過觀察血管腔內的高強度光點來確認目標靜脈的穿刺。
+**中心導管比較（Table 1.3；40 吋高度重力輸水）**
 
-### Confirming Catheter Placement
+| 導管 | 尺寸 | 長度 | 腔（口徑） | 流量 (L/hr) |
+|---|---|---|---|---|
+| 三腔 CVC | 7 Fr | 20 cm（8 吋） | 遠端 16 G | 2.28 |
+| | | | 中間 18 G | 0.91 |
+| | | | 近端 18 G | 0.99 |
+| 雙腔 PICC | 5.5 Fr | 50 cm（20 吋） | 遠端 18 G | 0.26 |
+| | | | 近端 18 G | 0.27 |
 
-靜脈在穿刺時容易塌陷，造成穿刺針穿刺靜脈後壁的傾向。 在一項研究中，後壁穿孔在 short-axis view 超聲引導插管中發生率為 40%，在 long-axis view 插管中為 18%。 由於這個風險（以及 short-axis view 的普及），確認導管已放置在血管腔內是很重要的。 這首先要確認導絲已進入血管腔。 然後導管可以沿著導絲推進，然後確認導管的管腔內放置。
+#### 導線（Seldinger technique，Figure 1.5）
 
----
+- 除了最表淺、摸得到的靜脈，其他都靠導線協助置入
+- 瑞典血管攝影醫師 **Sven-Ivar Seldinger** 首創
+1. 細針探找目標血管
+2. 針尖進入血管後，把**軟頭導線**穿過針送進管腔（軟頭減少內皮損傷）
+3. 沿導線退出針
+4. 沿導線推進導管（實際上先用 **dilator** 擴張通道）
 
-## Intraosseous Vascular Access
+#### 小結（Table 1.4）
 
-在 1930 年代中期，發現液體可以注入骨髓腔並到達體循環。 然而，這項觀察結果並未受到關注，直到二戰期間倫敦轟炸時，由於頻繁的全城停電造成的昏暗照明使建立靜脈通路變得困難，一位名叫 Hamilton Bailey 的進取外科醫生開始將液體注入胸骨骨髓腔來復甦轟炸受害者。
+| 導管 | 優點 | 缺點 |
+|---|---|---|
+| 短周邊 | 快速建立；敗血症風險低 | Dwell time 短；失效率高 |
+| 長周邊 | 比短周邊用得久 | 可能需要超音波 |
+| Midline | 周邊導管中最久；多腔；可長時間輸升壓劑 | 需超音波與專門訓練 |
+| PICC | 風險較 CVC 低、病人接受度高 | 阻塞率高；長度影響流速 |
+| CVC | 最多功能的一般用途導管 | 嚴重併發症風險 |
 
-儘管早期充滿熱情，但當 1950 年代引進塑料導管進行靜脈插管後，**intraosseous**(**IO**) 途徑被遺忘了。 **IO** 途徑在 1980 年代復甦，當時被採用於兒科復甦，此後作為緊急血管通路的替代途徑而在成人中獲得青睞。
+**ICU 實務**
 
-### Indications
-
-**IO** 通路的主要適應症是在靜脈（IV）通路有問題或無法立即獲得時需要緊急血管通路。 這種情況最可能發生在心臟驟停、重大創傷或循環休克的病人身上。 在這些情況下，**IO** 通路已證明是 IV 通路的可行替代方案。
-
-**IO** 途徑的一個吸引人特點是骨髓腔及其引流系統的剛性結構，與靜脈不同，它們在低血壓、低血容量或心血管衰竭的情況下不會塌陷。
-
-美國心臟協會最新的高級生命支持指南證明了對 **IO** 途徑的接受，該指南建議在初始 IV 通路嘗試失敗或 IV 通路不可行時進行 **IO** 通路。 由於約三分之二的心臟驟停發生在醫院外，**IO** 通路的需要主要發生在現場。 因此，院前人員一直是 **IO** 通路培訓的重點，現場成功率高達 97%。 現**IO** 通路對於重大創傷（包括戰鬥傷亡）的早期處理也很重要，**IO** 通路已包含在高級創傷生命支持（ATLS）認證的知識庫中。
-
-### Contraindications
-
-**IO** 通路的禁忌症包括：
-
-- 骨折或曾經插入過的骨骼（因為輸液可能洩漏）
-- 目標肢體的血管損傷
-- 插管部位的燒傷、蜂窩組織炎或 **osteomyelitis**
-- 骨質石化癥（異常緻密的骨骼）——一種罕見情況
-
-### Establishing **IO** Access
-
-成人 **IO** 通路有兩個常用部位：
-
-- **近端脛骨**（膝蓋下方）
-- **近端肱骨**（肩膀下方）
-
-近端脛骨有兩個優點：較高的成功率和位置不會干擾插管或胸外按壓。 近端肱骨的優點是流量能力較高，但近端脛骨是成人首選部位。
-
-#### The Proximal Tibia Site
-
-近端脛骨的進入部位在內側髁下方平坦的骨面上。 進針點在髕骨下尖下方 3 cm 處，該點內側 2 cm。
-
-#### Inserting the Needle
-
-插入 **IO** 針可以手動完成，但最好使用電動「針驅動器」。 有三種不同的 **IO** 針可以連接到這個裝置：每種都是 15 gauge 針，長度有：
-
-- 15 mm（用於兒童）
-- 25 mm（用於一般成人）
-- 45 mm（用於大型或肥胖成人）
-
-個別病人的適當長度可以透過先推進探測針直到碰到骨頭來確定。 在清醒的病人中，探測針也應用於局部注射 **lidocaine**，特別是在骨膜層，因為骨膜有豐富的疼痛纖維。 **IO** 針有橫向標記，從皮膚到骨膜的測量距離應使靠近針座的最接近的橫向標記在皮膚表面或略高於皮膚表面。
-
-在適當的皮膚消毒後（插入 **IO** 針不需要無菌手套），手動推進 **IO** 針直到碰到脛骨骨面。 然後連接針驅動器，並將針與皮膚表面成 90° 角，啟動針驅動器。 這將使針順時針旋轉，然後在施加向下壓力的同時推進針，直到突然感到阻力消失表示進入骨髓腔。 這應透過抽血來驗證。 用 5–10 mL 生理鹽水沖洗針頭可以液化足夠的骨髓來解決抽吸問題。
-
-### Pre-Infusion Pain Control
-
-將液體注入骨髓腔是痛苦的，可能是由於拉伸骨膜。 因此，在清醒的病人中，建議在輸液前向骨髓腔注射 **lidocaine**。 建議的流程如下：
-
-1. 使用不含防腐劑的靜脈用 2% **lidocaine** 溶液（20 mg/mL），在 2 分鐘內向骨髓腔注入 40 mg（2 mL）。
-2. 讓 **lidocaine** 停留一分鐘，然後用 10 mL 生理鹽水沖洗。
-3. 開始所需的 **IO** 輸液。 如果疼痛緩解不完全，以初始劑量的一半（20 mg）在一分鐘內重新給予 **lidocaine**。
-
-**lidocaine** 效果可能在一小時後消失，可能需要額外的止痛。 可以用於此目的的 **fentanyl**（以通常的 IV 劑量）進行骨髓腔內給藥。
-
-### **IO** Infusions
-
-骨髓腔內輸液相對緩慢，流量約為周邊靜脈輸液的 25%。 這是由於骨髓的黏稠性質和骨髓腔內相對較高的壓力（平均約 30 mm Hg）。 為了對抗緩慢的流速，**IO** 輸液通常加壓（使用輸液泵或充氣壓力袋）。 然而，300 mm Hg 或更高的壓力可能不足以替代大量失血，在此情況下有些人建議使用雙側 **IO** 輸液。
-
-骨髓腔內通路被認為是臨時措施，不建議 **IO** 輸液超過 24 小時。 當 **IO** 輸液停止時，透過連接 luer-lock 注射器並在以 90° 角向上拉的同時順時針緩慢旋轉針頭來移除 **IO** 針。 不建議來回搖晃針頭以方便移除，這會促進骨頭的洩漏。
-
-### Complications
-
-**IO** 通路的併發癥很少見，多項研究顯示併發癥發生率低於 1%。 潛在併發癥包括：
-
-- 皮膚膿腫
-- 骨髓炎
-- 脛骨骨折
-- 腔室癥候群
-- 脂肪或骨髓栓塞
+- 一開始用**短周邊**快速建立
+- 待超過幾天 → 需要更穩定的通路：傳統用 CVC，後來 PICC 取代，近年 **midline** 逐漸取代 CVC 與 PICC
+- 需要**數週**IV 治療者 PICC 仍常用
+- Midline 與 PICC 的缺點：需要**專門團隊**置放，限制可用性
+- **CVC** 是最後的「go-to」導管，尤其**危及生命的血行動力學不穩**時
 
 ---
 
-## Key Takeaways
+### 三、血管超音波
 
-任何 ICU 中最罕見的情景之一是沒有靜脈通路的病人。 雖然這可能不是什麼新發現，但它表明血管通路的實用知識對 ICU 病人照護具有普遍重要性。 以下要點值得強調：
+- 即時超音波大幅提高中心與周邊靜脈穿刺的成功率與安全性
 
-1. **輸液速率受血管導管尺寸的影響，而非被插管靜脈的大小。**
+#### 方法
 
-2. **導管的半徑（腔徑）比導管的長度對流量的影響大得多。** 對於快速輸液，大口徑導管是理想的，而短的大口徑導管是最優的。
+- **線性探頭**、高頻（**5–15 MHz**）：解析度高但穿透有限（約 **9 cm**）
+- **B-mode**：回音越強越白、越弱越黑；超音波容易穿過液體 → **血管內部呈暗灰或黑色**
 
-3. **Midline catheters**（插入肘窩上方主要靜脈之一的 15–20 cm 導管）已成為長期血管通路的熱門選擇，可用於長期血管加壓素輸液。
+#### 探頭方向（Figure 1.6）
 
-4. **即時超聲檢查**已成為插管不可見或不可觸及的靜脈的必備工具。
+| | 短軸（cross-sectional） | 長軸（sagittal） |
+|---|---|---|
+| 針的可見度 | 只在到達目標血管時看到一個**亮點** | 沿整條路徑都看得到 |
+| 優點 | 容易找到目標靜脈；**同時看到伴行動脈**（減少誤穿動脈） | 可看到針、導線、導管 |
+| 缺點 | 針不易看到 | 看不到伴行動脈；需要較直的靜脈 |
 
-5. **當靜脈通路有問題或無法立即獲得時，建議使用 **intraosseous**(**IO**) 途徑**進行緊急血管通路。 近端脛骨是 **IO** 通路的熱門部位，因為這個操作不會干擾插管或胸外按壓。
+- 目前偏好：**短軸找血管並確認穿刺**；**長軸確認導線與導管在管腔內**
+
+**建議流程**
+
+1. 找出目標靜脈
+2. 確認針已穿入靜脈
+3. 確認**導線與導管在管腔內**
+
+#### 分辨靜脈與動脈
+
+1. **可壓性**（最簡單、最常用，Figure 1.7）：壓皮膚時**靜脈比動脈容易塌**（IJV 被壓扁、carotid 不受影響）
+   - 例外：**靜脈血栓**時靜脈壓不扁
+2. **彩色 Doppler**（Figure 1.8）：把血流方向造成的頻率偏移轉成顏色疊在灰階影像上
+   - **紅、藍代表相對探頭的血流方向，不代表動脈或靜脈**（看色碼標示）
+
+#### 探針
+
+- 長軸：很容易看到針刺入靜脈
+- 短軸：用**短促的戳刺**讓組織位移標示針的路徑，看到**管腔內亮點**確認刺入
+
+#### 確認導管位置（Figure 1.9）
+
+- 靜脈被刺時容易塌陷 → 針容易刺穿**後壁**
+- 一項研究：**短軸 40%**、長軸 18% 發生後壁穿破
+- → 一定要確認導管在管腔內：先確認**導線**在管腔內，推進導管後再確認**導管**在管腔內
 
 ---
 
-## References
+### 四、骨內（IO）通路
 
-1. Mueller RL, Sanborn TA. The history of interventional cardiology: Cardiac catheterization, angioplasty, and related interventions. *Am Heart J* 1995; 129:146–172.
+#### 歷史
 
-2. Iserson KV. J.-F.-B. Charriere: The man behind the "French" gauge. *J Emerg Med* 1987; 5:545–548.
+- 1930 年代中期發現液體打入骨髓腔可進入全身循環，但不受重視
+- 二戰倫敦大轟炸：燈火管制下難以打 IV，外科醫師 **Hamilton Bailey** 用**胸骨**骨髓腔輸液救治傷者
+- 1950 年代塑膠 IV 導管出現後被遺忘；1980 年代在**兒科急救**復興，之後也被成人採用為緊急通路
 
-3. Chien S, Usami S, Skalak R. Blood flow in small tubes. In: Renkin EM, Michel CC (eds). *Handbook of Physiology.* Section 2: The cardiovascular system. Volume IV. The microcirculation. Bethesda: American Physiological Society, 1984; 217–249.
+#### 適應症
 
-4. Emergency Medicine Updates (www.emupdates.com). Accessed 5/17/2022.
+- **IV 困難或無法立即建立**時的緊急通路
+- 最常見：**心跳停止、重大創傷、循環性休克**，IO 都已證實是 IV 的可行替代
+- 優點：骨髓腔與引流系統**結構堅硬**，低血壓、低血容、循環衰竭時**不會塌陷**
+- **AHA ACLS 指引**：第一次 IV 失敗或不可行 → 改 **IO**
+- 約 2/3 心跳停止發生在院外 → IO 主要在**現場**使用；EMT 與 paramedic 為主要訓練對象，現場成功率可達 **97%**；也用於重大創傷、戰傷，並列入 **ATLS**
 
-5. Mateer JR, Thompson BM, Aprahamian C, et al. Rapid fluid infusion with **central venous catheters**. *Ann Emerg Med* 1983; 12:149–152.
+#### 禁忌
 
-6. Electrical and Biomedical Engineering website (ebme.co.uk). Accessed 6/1/2022.
+- 該骨**骨折**或**之前穿刺過**（輸液可能漏出）
+- 該肢體**血管損傷**
+- 穿刺處**燒傷、蜂窩性組織炎、骨髓炎**
+- **Osteopetrosis**（罕見）
 
-7. Gorski LA, Hadaway L, Hagle ME, et al. Infusion Therapy Standards of Practice, 8th ed. *J Infus Nurs* 2021; 44(Suppl 1):S1–S224.
+#### 建立 IO 通路
 
-8. Pittiruti M, Boxtel TV, Scoppettuolo G, et al. European recommendations on the proper indication and use of peripheral venous access devices (the ERPIUP consensus): A WoCoVA project. *J Vasc Access* 2021, June 4 (Epub ahead of print).
+**部位**
 
-9. Marsh N, Webster J, Larsen E, et al. Expert versus generalist inserters for peripheral intravenous catheter insertion: a pilot randomised controlled trial. *Int J Nurs Stud* 2017; 70:1–10.
+| 部位 | 優點 |
+|---|---|
+| **脛骨近端**（膝下） | **成功率較高**；不干擾插管與胸外按壓 → **成人偏好** |
+| 肱骨近端（肩下） | **流量較大** |
 
-10. Rodriguez N, Chodore K, Hare GMT, et al. Long **peripheral catheters** for intravenous access in adults: A systematic review. *J Vasc Access* 2021; 22:671–679.
+**脛骨近端進針點（Figure 1.10）**
 
-11. Adams DZ, Little A, Vinsant C, Khandelwal S. The midline catheter: A clinical review. *J Emerg Med* 2016; 51:252–258.
+- 內髁下方的平坦骨面
+- **髕骨下緣下方 3 cm，再往內 2 cm**
 
-12. Swaminathan L, Lane C, Beaulieu A, et al. Peripherally inserted central catheters and **midline catheters**: A survey of practices. *J Assoc Vasc Access* 2021; 26:213–220.
+> 註：Figure 1.10 圖說與 A Final Word 都寫「proximal femur（股骨近端）」，但內文描述的是**脛骨近端**（proximal tibia），應以脛骨為準。
 
-13. Sharp R, Cummings M, Fielder A, et al. The **midline catheters**: A right choice? *J Assoc Vasc Access* 2020; 25:94–99.
+**置針**
+
+- 可手動，但**偏好電動驅動器**（Figure 1.10）
+- 驅動器的 IO 針都是 **15 G**，長度：**15 mm（兒童）、25 mm（一般成人）、45 mm（大體型或肥胖）**
+- 選長度：先用探針推到碰骨；清醒病人同時用探針局部打 **lidocaine**（尤其骨膜，痛覺纖維多）
+- 量好皮膚到骨膜的距離後，選擇讓**最靠近針座的刻度線**在皮膚表面或略高的針
+- 步驟：
+  1. 皮膚消毒（**不需無菌手套**）
+  2. 手動推針直到碰到脛骨骨面
+  3. 接上驅動器，針與皮膚呈 **90°**，啟動（順時針旋轉）並施加向下壓力
+  4. **突然失去阻力** = 進入骨髓腔
+  5. 抽到血確認；骨髓黏稠（像果凍）可能抽不到 → 以 **5–10 mL NS** 沖洗液化骨髓
+
+#### 輸液前止痛
+
+- 骨髓腔輸液會痛（推測是骨膜被撐開）→ 清醒病人輸液前先打 lidocaine 入骨髓腔：
+  1. **2% lidocaine**（20 mg/mL，不含防腐劑、可 IV 者）**40 mg（2 mL）**，**2 分鐘**打入骨髓腔
+  2. 留置 **1 分鐘**，再以 **10 mL NS** 沖
+  3. 開始輸液；止痛不足時再給**半量（20 mg）**，1 分鐘打完
+- Lidocaine 效果約 **1 小時**後消失；需要時可經 IO 給 **fentanyl**（劑量同 IV）
+
+#### IO 輸液
+
+- 流速較慢：約**周邊靜脈的 25%**
+  - 原因：骨髓黏稠、骨髓腔壓力較高（平均約 **30 mm Hg**）
+- → IO 輸液**常規加壓**（幫浦或加壓袋）；但即使 **300 mm Hg** 以上也可能不足以補充大量失血 → 有人主張**兩處 IO 同時輸液**
+- 屬**暫時性**措施，建議不超過 **24 小時**（但沒有確切證據支持）
+
+**拔針**
+
+- 接 luer-lock 空針，以 **90°** 往上拉的同時**慢慢順時針旋轉**
+- **不要前後搖晃**（會促進骨頭滲漏）
+
+#### 併發症
+
+- 不常見（可能因為使用時間短），多項研究 **< 1%**
+- 可能：皮膚膿瘍、**骨髓炎**、脛骨骨折、**腔室症候群**、脂肪或骨髓栓塞
+
+---
+
+### 五、A Final Word
+
+ICU 裡幾乎看不到沒有 IV 的病人 → 血管通路知識與每位病人都有關。重點：
+
+1. **輸液速度取決於導管尺寸，不是血管大小**
+2. **導管半徑**對流速的影響遠大於長度；快速輸液要大口徑，**短而粗最好**
+3. **Midline**（15–20 cm，置於肘窩上方主要靜脈）已成為較長期通路的熱門選擇，**可長時間輸升壓劑**
+4. **即時超音波**已是穿刺看不到、摸不到之靜脈的必要工具
+5. IV 困難或無法立即建立時，建議走 **IO**；偏好的部位不干擾插管與胸外按壓（內文為**脛骨近端**）
+
+---
+
+### 延伸閱讀（原書引用的指引與綜論，節選）
+
+- Gorski LA, et al. Infusion Therapy Standards of Practice, 8th ed. *J Infus Nurs* 2021; 44(Suppl 1):S1–S224.
+- Pittiruti M, et al. European recommendations on the proper indication and use of peripheral venous access devices (ERPIUP consensus). *J Vasc Access* 2021.
+- Prasanna N, et al. Safety and efficacy of vasopressor administration through midline catheters. *J Crit Care* 2021; 61:1–4.
+- Swaminathan L, et al. Safety and outcomes of midline catheters vs PICCs for patients with short-term indications. *JAMA Intern Med* 2022; 182:50–58.
+- Saugel B, et al. Ultrasound-guided central venous catheter placement: a structured review and recommendations for clinical practice. *Crit Care* 2017; 21:225.
+- Millington SJ, et al. Better with ultrasound: peripheral intravenous catheter insertion. *Chest* 2020; 157:369–375.
+- Kumar N, et al. Incidence of posterior vessel wall puncture during ultrasound-guided vascular access: short axis versus long axis. *J Anaesthesiol Clin Pharmacol* 2021; 37:342–346.
+- Tyler JA, et al. Intraosseous access in the resuscitation of trauma patients: a literature review. *Eur J Trauma Emerg Surg* 2021; 47:47–55.
+- Lairet J, et al. A comparison of proximal tibia, distal femur, and proximal humerus infusion rates using the EZ-IO device. *Prehosp Emerg Care* 2013; 17:280–284.
+
+完整文獻清單請見原書第 1 章。

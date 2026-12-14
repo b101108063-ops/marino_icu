@@ -8,16 +8,16 @@
 
 ## 進度總覽
 
-- ✅ 已完成：**50 / 53 章**
-- ⬜ 待做：**3 章**（另有 Ch54 Appendices 尚未收錄）
+- ✅ 已完成：**53 / 53 章**
+- ⬜ 待做：**0 章**（另有 Ch54 Appendices 尚未收錄）
 
 ## 章節狀態
 
 | 章 | 標題 | 狀態 | 備註 / PR |
 |---|---|---|---|
-| 01 | Vascular Access Primer | ⬜ 待做 | **第 4 組・下一批**（原約 63%） |
+| 01 | Vascular Access Primer | ✅ | PR #17 |
 | 02 | Central Venous Access | ✅ | PR #5 |
-| 03 | The Indwelling Vascular Catheter | ⬜ 待做 | **第 4 組・下一批**（原約 51%） |
+| 03 | The Indwelling Vascular Catheter | ✅ | PR #17 |
 | 04 | Alimentary Prophylaxis | ✅ | PR #14 |
 | 05 | Venous Thromboprophylaxis | ✅ | PR #14 |
 | 06 | Analgesia and Sedation in the ICU | ✅ | PR #8 |
@@ -27,7 +27,7 @@
 | 10 | Intravenous Fluids | ✅ | PR #6 |
 | 11 | Fluid Management | ✅ | PR #5 |
 | 12 | Anemia and Red Blood Cell Transfusions | ✅ | PR #5 |
-| 13 | Platelets and Plasma | ⬜ 待做 | **第 4 組・下一批**（原約 51%） |
+| 13 | Platelets and Plasma | ✅ | PR #17 |
 | 14 | Approaches to Clinical Shock | ✅ | PR #14 |
 | 15 | Hemorrhagic Shock | ✅ | PR #14 |
 | 16 | Cardiogenic Shock | ✅ | PR #8 |
@@ -76,7 +76,7 @@
 
 1. ~~**第 1 組**（筆記太薄，12 章）~~：✅ 全部完成（PR #11、#12、#13）
 2. ~~**第 2 組**（中等份量，12 章）~~：✅ 全部完成（PR #14、#15、#16）
-3. **第 4 組**（份量 50–65%，但仍是舊格式，3 章）：**CH01、03、13（下一批）**
+3. ~~**第 4 組**（份量 50–65%，但仍是舊格式，3 章）~~：✅ 全部完成（PR #17）
 4. 視需要補 Ch54 Appendices
 
 ## 寫作規範
