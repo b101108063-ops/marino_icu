@@ -8,8 +8,8 @@
 
 ## 進度總覽
 
-- ✅ 已完成：**44 / 53 章**
-- ⬜ 待做：**9 章**（另有 Ch54 Appendices 尚未收錄）
+- ✅ 已完成：**48 / 53 章**
+- ⬜ 待做：**5 章**（另有 Ch54 Appendices 尚未收錄）
 
 ## 章節狀態
 
@@ -35,26 +35,26 @@
 | 18 | Acute Heart Failure(s) | ✅ | PR #4 |
 | 19 | Tachyarrhythmias | ✅ | PR #9 |
 | 20 | Acute Coronary Syndromes | ✅ | PR #4 |
-| 21 | Cardiac Arrest | ⬜ 待做 | **第 2 組・下一批**（原約 35%） |
+| 21 | Cardiac Arrest | ✅ | PR #15 |
 | 22 | Acute Pulmonary Embolism | ✅ | PR #4 |
 | 23 | Asthma and COPD in the ICU | ✅ | PR #4 |
-| 24 | Acute Respiratory Distress Syndrome | ⬜ 待做 | **第 2 組・下一批**（原約 41%） |
+| 24 | Acute Respiratory Distress Syndrome | ✅ | PR #15 |
 | 25 | Oxygen Inhalation | ✅ | PR #3 |
-| 26 | Noninvasive Ventilation | ⬜ 待做 | **第 2 組・下一批**（原約 34%） |
+| 26 | Noninvasive Ventilation | ✅ | PR #15 |
 | 27 | Conventional Mechanical Ventilation | ✅ | PR #5 |
-| 28 | The Ventilator-Dependent Patient | ⬜ 待做 | **第 2 組・下一批**（原約 42%） |
+| 28 | The Ventilator-Dependent Patient | ✅ | PR #15 |
 | 29 | Ventilator-Associated Pneumonia | ✅ | PR #4 |
 | 30 | Discontinuing Mechanical Ventilation | ✅ | PR #4 |
 | 31 | Acid-Base Analysis | ✅ | PR #11 |
 | 32 | Lactic Acidosis and Ketoacidosis | ✅ | PR #2 |
-| 33 | Metabolic Alkalosis | ⬜ 待做 | 第 2 組（原約 45%） |
+| 33 | Metabolic Alkalosis | ⬜ 待做 | **第 2 組・下一批**（原約 45%） |
 | 34 | Acute Kidney Injury | ✅ | PR #3 |
 | 35 | Sodium | ✅ | PR #11 |
 | 36 | Potassium | ✅ | PR #11 |
 | 37 | Magnesium | ✅ | PR #11 |
 | 38 | Calcium and Phosphorus | ✅ | PR #11 |
 | 39 | Liver Failure | ✅ | PR #5 |
-| 40 | Acute Pancreatitis | ⬜ 待做 | 第 2 組（原約 37%） |
+| 40 | Acute Pancreatitis | ⬜ 待做 | **第 2 組・下一批**（原約 37%） |
 | 41 | Abdominal Infections in the ICU | ✅ | PR #5 |
 | 42 | Urinary Tract Infections in the ICU | ✅ | PR #5 |
 | 43 | Thermoregulatory Disorders | ✅ | PR #12 |
@@ -65,9 +65,9 @@
 | 48 | Nutritional Requirements | ✅ | PR #13 |
 | 49 | Enteral Nutrition | ✅ | PR #13 |
 | 50 | Parenteral Nutrition | ✅ | PR #3 |
-| 51 | Adrenal and Thyroid Dysfunction | ⬜ 待做 | 第 2 組（原約 44%） |
+| 51 | Adrenal and Thyroid Dysfunction | ⬜ 待做 | **第 2 組・下一批**（原約 44%） |
 | 52 | Pharmaceutical Drug Overdoses | ✅ | PR #13 |
-| 53 | Nonpharmaceutical Poisons | ⬜ 待做 | 第 2 組（原約 39%） |
+| 53 | Nonpharmaceutical Poisons | ⬜ 待做 | **第 2 組・下一批**（原約 39%） |
 | 54 | Appendices | — 未收錄 | 視需要再補 |
 
 「原約 X%」是改寫前，舊內容相對原書的份量，用字數粗估。
@@ -75,7 +75,7 @@
 ## 剩餘工作順序
 
 1. ~~**第 1 組**（筆記太薄，12 章）~~：✅ 全部完成（PR #11、#12、#13）
-2. **第 2 組**（中等份量，剩 8 章）：~~CH04、05、14、15~~（PR #14）→ **CH21、24、26、28（下一批）** → CH33、40、51、53
+2. **第 2 組**（中等份量，剩 4 章）：~~CH04、05、14、15~~（PR #14）→ ~~CH21、24、26、28~~（PR #15）→ **CH33、40、51、53（下一批）**
 3. **第 4 組**（份量 50–65%，但仍是舊格式，3 章）：CH01、03、13
 4. 視需要補 Ch54 Appendices
 
