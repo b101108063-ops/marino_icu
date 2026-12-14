@@ -4,398 +4,502 @@ specialty: "Critical Care Medicine"
 weight: 13
 chapter: "CH13"
 title: "Platelets and Plasma"
+format: "精讀筆記"
 ---
 
-> Hemorrhage upon a strong pulsation in wounds is bad.
->
-> — Hippocrates, Aphorisms, 400 B.C.
+## Chapter 13: Platelets and Plasma（精讀筆記）
 
-形成血塊的能力對於限制受損血管的失血很重要。在凝塊形成的複雜途徑中，兩個重要的組成部分是循環血小板和血漿中的促凝血蛋白。本章節聚焦於危重症病人這些組成部分的功能障礙，包括原因、後果和糾正措施。
+> 本頁是依原書第 13 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 13.x）供對照原書使用。
 
-## Overview of Hemostasis
+**本章主軸**：重症病人的血小板與血漿凝血蛋白異常：止血概論、血小板低下（含 HIT 與三種血栓性微血管病 DIC/TTP/HUS）、血小板輸注的適應症與反應，以及血漿製品（FFP、cryoprecipitate）的用途與限制。核心訊息：**沒有出血時，問題不在血小板數字而在原因**；血小板低下最致命的後果是**血栓**；**INR 不適合用來指引 FFP**。
 
-血管內皮是一層具有抗血栓特性的表面，覆蓋著一層稱為 glycocalyx 的粘多糖保護網絡，有兩個主要功能：
+## 導讀摘要
 
-1. 它限制大蛋白分子從血漿通過，從而維持血漿的膠體滲透壓。
+- 血小板低下是 ICU **最常見的止血異常**（可達 60%）；有臨床意義的門檻 **< 100,000/μL**；沒有結構性病灶時 5,000/μL 也可能不大出血
+- **Pseudothrombocytopenia**：EDTA 抗體造成凝集（約 2%）→ 改用 citrate 或 heparin 管
+- ICU 最常見原因：**sepsis**；較致命：**HIT、DIC、TTP、HUS**
+- **HIT**：暴露後 **5–10 天**（3 個月內暴露過可 24 小時內）；血小板很少 < 20,000；怕的是**血栓**；**4Ts** 評估；ELISA 陰性可排除、**SRA** 是 gold standard；**禁用 warfarin**；**argatroban** 1–2 μg/kg/min
+- 血栓性微血管病：血小板消耗 + 微血管血栓與器官功能障礙 + **schistocytes**；**DIC 才有 INR/aPTT 延長、fibrinogen 低、D-dimer 高**
+- **TTP**：ADAMTS-13 抗體；**plasma exchange**（48 小時內開始存活可達 90%）；肌酸酐通常 < 2
+- **HUS**：腎衰竭較嚴重；atypical HUS 用 **eculizumab**
+- 血小板輸注：出血維持 **> 50,000**（顱內出血 **> 100,000**）；預防性 **≤ 10,000**；CVC **< 20,000**、LP 與非神經軸手術 **< 50,000**（微血管病除外）
+- 單一供者（apheresis）血小板的不良反應**多於**混合血小板
+- FFP：大量出血 1:1–2 RBC；**預防性 FFP 矯正 INR 沒有證據**；warfarin 逆轉改用 **4F-PCC**
+- **Cryoprecipitate**：fibrinogen < 150–200 mg/dL 時；1 U/10 kg ↑約 50 mg/dL；**fibrinogen concentrate** 漸取代
 
-2. 它通過防止白細胞和血小板粘附於內皮表面，並作為剪切應力的機械感受器來維持血液的「流動性」，信號讓內皮細胞分泌促進血管舒張的一氧化氮。
-
-### Response to Injury
-
-當內皮及其保護性 glycocalyx 受損時，血小板粘附於內皮下層暴露的膠原並開始形成血小板塞，這是止血的主要階段。血小板釋放鈣，激活血小板表面的糖蛋白受體 IIb/IIIa 複合體。這個受體複合體不可逆地結合於周圍內皮細胞上的 von Willebrand factor，有助於將血小板塞錨定於血管壁。IIb/IIIa 受體複合體也結合纖維蛋白原，随後在相鄰血小板之間形成纖維蛋白橋，穩定血小板塞。
-
-纖維蛋白對正在生長的血栓的穩定性至關重要，纖維蛋白的形成有兩條途徑：
-
-- **組織因子途徑**（以前稱為外源性途徑）：由內皮下層釋放的凝血活酶激活。
-
-- **接觸激活途徑**（以前稱為內源性途徑）：由稱為 kininogens 的內源性肽激活，這是緩激肽的前體。
-
-這兩條途徑都涉及激活稱為凝血因子的特定促凝血蛋白，它們都導致凝血酶原（因子 II）的激活，隨後將纖維蛋白原（因子 I）轉化為纖維蛋白單體。
-
-## Thrombocytopenia
-
-Thrombocytopenia 是危重症病人最常見的止血障礙，報告發病率高達 60%。Thrombocytopenia 的傳統定義是血小板計數低於 150,000/μL，但在血小板計數低於 100,000/μL 之前，形成止血塞的能力仍然保留。然而，主要出血的風險不僅由血小板計數決定，還需要一個容易出血的結構性病變。在沒有此類病變的情況下，血小板計數低至 5,000/μL 也可以耐受而沒有主要出血的證據。
-
-### Pseudothrombocytopenia
-
-Pseudothrombocytopenia 是一種抗 EDTA 抗體（在血液採集管中的抗凝劑）在體外引起血小板聚集的狀況。聚集的血小板被自動化機器誤讀為白細胞，導致血小板計數虛假偏低。這種現象在住院病人進行的血小板計數中報告了 2%。
-
-如果懷疑，應使用含有檸檬酸鹽或肝素作為抗凝劑的血液採集管進行後續血小板計數。
-
-### Causes in Critically Ill Patients
-
-**Table 13.1** 危重症病人 Thrombocytopenia 的原因
-
-| 類別 | 原因 |
+| 關鍵數值 | 內容 |
 |---|---|
-| **藥理學** | 抗驚厥藥（苯妥英、丙戊酸）、抗菌藥物（β-內酰胺、Linezolid、TMP/SMX、萬古黴素）、抗腫瘤藥物、抗血栓藥物（heparin、IIb/IIIa 抑制劑）、組織胺 H2 阻斷劑、雜項（amiodarone、呋塞米、噻嗪類、嗎啡） |
-| **臨床狀況** | 膿毒症症候群*、心肺分流、彌散性血管內凝血（DIC）、血栓性血小板減少性紫癜（TTP）、溶血性尿毒症症候群（HUS）、HIV 感染、主動脈內球囊泵、肝病/脾功能亢進、惡性腫瘤、大量輸血、腎臟替代治療 |
+| ICU 血小板低下發生率 | 可達 60% |
+| 臨床有意義門檻 | < 100,000/μL |
+| 自發性 ICH 風險 | < 10,000/μL（不常見） |
+| Pseudothrombocytopenia | 住院病人約 2% |
+| HIT 發生率 | < 1%–5%；一般 ICU < 1%；心胸 ICU 用 UFH 1–3% |
+| HIT 血栓 | 25–70%；未發現死亡率可達 30% |
+| UFH vs LMWH | HIT 風險 2–10 倍 |
+| HIT 抗體 | 停 heparin 後約 3 個月內消失 |
+| HIT 血栓類型 | VTE 17–55%；動脈 1–3%；多達 25% 血栓先於血小板下降 |
+| 4Ts | ≤ 3 低（< 1%）；4–5 中（≈ 10%）；6–8 高（≈ 50%） |
+| Argatroban | 1–2 μg/kg/min；肝功能不全 0.5；aPTT 1.5–3 倍；不需腎調整 |
+| HIT 長期 | DOAC（多為 rivaroxaban）1–3 個月；終身避免 heparin |
+| DIC + MOF 死亡率 | ≥ 80% |
+| TTP | 女:男 = 3:1；未治療 24–48 小時可致死 |
+| Plasma exchange | 每次約 1.5 倍血漿量，每天做到血小板正常連續 2 天 |
+| 血小板輸注門檻 | 出血 > 50,000；ICH > 100,000；預防 ≤ 10,000；CVC < 20,000；LP／手術 < 50,000 |
+| 血小板保存 | 室溫，約 5 天 |
+| 每單位血小板 | 1 小時後 ↑35,000–50,000/μL；24 小時後約低 40%；5 次輸注後約低 25% |
+| FFP | 約 230 mL；冷凍 1 年；解凍後 1–6°C 5 天 |
+| Liquid plasma | 1–6°C 可存 26 天 |
+| Warfarin 逆轉 FFP | 10–15 mL/kg；4F-PCC 100 mL、< 30 分鐘 |
+| FFP 過敏 | 1:600–1:2,000 |
+| FFP TRALI | 約 1:250,000 |
+| TACO | 輸注 > 1 mL/kg/hr 有風險；1:70–1:1,500 |
+| Cryoprecipitate | fibrinogen 10–20 g/L、10–15 mL；解凍後 4 小時內用 |
+| Cryo 劑量 | 1 U/10 kg ↑fibrinogen 約 50 mg/dL（未出血時） |
+| Fibrinogen concentrate | 20 g/L，不需解凍 |
 
-\*ICU 環境中最常見的 thrombocytopenia 原因。
+---
 
-膿毒症症候群是 ICU 病人 thrombocytopenia 最常見的原因，這是巨噬細胞增加血小板破壞的結果。其他較不常見但更危及生命的原因包括 heparin 和血栓性微血管病變。
+### 一、止血概論
 
-## Heparin-Induced Thrombocytopenia
+- 血容量只佔全身體液 11–12%，失去 **35%** 就可能致命（Ch15）→ 凝血能力很重要
 
-Heparin-induced thrombocytopenia（HIT）是一種免疫介導的狀況，與 25% 至 70% 的病例中危及生命的血栓（动脉或靜脈）相關，如果未被注意，死亡率可高達 30%。HIT 的發病率從 <1% 到 5% 不等。
+#### 內皮與 glycocalyx
 
-### Pathogenesis
+血管內皮是抗血栓表面，覆蓋一層黏多醣網（**glycocalyx**），兩大功能：
 
-Heparin 本身不是免疫原，但它與血小板上的蛋白質（血小板因子 4）結合形成抗原複合物，可以觸發 IgG 抗體的形成。這些抗體與血小板結合並誘導強烈的血小板激活反應，促進血栓形成。
+1. 限制大分子蛋白通過 → 維持血漿**膠體滲透壓**
+2. 維持血液「流動性」：防止白血球與血小板黏附；並作為**剪應力**的機械受器，促使內皮分泌 **NO** 擴張血管
 
-### Risk Factors
+#### 對損傷的反應
 
-觸發 HIT 的免疫反應不是劑量依賴性反應，可能由基於 heparin 的導管沖洗甚至 heparin 塗層導管相對較小的 heparin 接觸引起。與 HIT 相關的風險因素包括骨科或心臟手術、肥胖和接觸普通肝素；即使用普通肝素（UFH）的 HIT 風險是使用低分子量肝素（LMWH）的 2–10 倍。
+**一期止血（血小板栓）**
 
-HIT 在普通 ICU 人群中不常見：報告的 HIT 發病率在危重症病人中 <1%，無論使用何種類型的 heparin。相比之下，在心胸 ICU 中使用 UFH 的病人中，HIT 報告發病率為 1–3%。
+- 內皮與 glycocalyx 破壞 → 血小板黏附在內皮下**膠原** → 形成血小板栓
+- 血小板釋放鈣 → 活化表面 **GP IIb/IIIa** 受體
+  - 與周圍內皮的 **von Willebrand factor** 不可逆結合 → 把血小板栓錨定在血管壁
+  - 也結合 **fibrinogen** → 相鄰血小板間形成 fibrin 橋 → 穩定血小板栓，最後收縮讓血流恢復
 
-### Clinical Features
+**二期止血（fibrin 形成）**
 
-HIT 通常在首次接觸 heparin 後 5 至 10 天出現，但在過去 3 個月內有過 heparin 接觸的病人可能在 24 小時內出現。雖然不常見，但有報告說延遲發作的 HIT 在接觸 heparin 後最多 3 週才變得明顯。HIT 中血小板計數可下降 50%，但很少低於 20,000/μL。
+| 路徑 | 舊稱 | 啟動 |
+|---|---|---|
+| **Tissue factor pathway**（主要） | Extrinsic | 內皮下釋放 thromboplastin |
+| **Contact activation pathway** | Intrinsic | Kininogens（bradykinin 前驅物） |
 
-HIT 中令人擔憂的後果是血栓形成，而不是出血。報告顯示 17% 至 55% 的未治療 HIT 病人發生靜脈血栓栓塞，1% 至 3% 發生动脉血栓形成。
+- 兩者都活化凝血因子 → 活化 **prothrombin（II）** → **fibrinogen（I）** 轉為 fibrin 單體
+- 最終產物：**血栓** = 血小板團塊嵌在 fibrin 網中、錨定在損傷處血管壁
 
-### Diagnostic Testing
+---
 
-用於診斷 HIT 的有兩種測試：
+### 二、血小板低下
 
-1. **ELISA 測試：** 用於檢測血小板因子 4-heparin 複合物的抗體。此測試具有高敏感性但特異性有限，因此陰性測試可用於排除 HIT 的診斷，但陽性測試不能確診 HIT。
+- 重症最常見的止血異常，發生率**可達 60%**
+- 傳統定義 < 150,000/μL，但**血小板 < 100,000/μL 才喪失形成止血栓的能力** → 用 **< 100,000/μL** 定義有臨床意義的血小板低下較合適
+- **大出血風險不只看數字**，還要有**容易出血的結構性病灶**；沒有病灶時，**低到 5,000/μL** 也可能沒有大出血
+- **< 10,000/μL** 主要風險是**自發性腦出血**，但不常見
 
-2. **血小板血清素釋放測定（SRA）：** 測量病人血漿激活血小板的能力。這被認為是 HIT 診斷的「金標準」測試，建議在 ELISA 測試陽性時確認 HIT 的診斷。
+#### Pseudothrombocytopenia
 
-### Risk Assessment
+- 抗 **EDTA**（採血管抗凝劑）抗體使血小板**體外凝集**，被自動血球計數儀誤判成白血球 → 假性低值
+- 住院病人血小板計數約 **2%**
+- 線索：血小板比預期低、或抹片看到血小板凝集
+- 處置：改用 **citrate 或 heparin** 採血管重驗
 
-**Table 13.2** 估計 HIT 風險的 4Ts 分數
+#### 重症病人的原因（Table 13.1）
 
-| 類別 | 2 分 | 1 分 | 0 分 |
+| 非藥物 | 藥物 |
+|---|---|
+| **Sepsis syndrome（ICU 最常見）** | 抗癲癇藥：phenytoin、valproic acid |
+| DIC | 抗微生物藥：**β-lactams、linezolid**、TMP/SMX、**vancomycin** |
+| HUS、TTP | 抗腫瘤藥 |
+| 心肺繞道 | 抗血栓藥：**heparin**、IIb/IIIa 抑制劑 |
+| HIV 感染 | H2 blockers |
+| IABP | 其他：amiodarone、furosemide、thiazides、morphine |
+| 肝病／脾功能亢進 | |
+| 惡性腫瘤 | |
+| 大量輸血 | |
+| 腎臟替代療法 | |
+
+- **Sepsis**：巨噬細胞破壞血小板增加
+- 較少見但更致命：**heparin** 與**血栓性微血管病**（DIC、TTP、HUS）
+- 藥物：抗腫瘤藥抑制生成；但最常見機轉是產生**與血小板交叉反應的抗體**（免疫性）→ 最常見 heparin，其次 IIb/IIIa 拮抗劑與部分抗生素（linezolid、β-lactams、vancomycin）
+
+---
+
+### 三、Heparin-induced thrombocytopenia（HIT）
+
+- 免疫媒介，**25–70%** 合併致命的動脈或靜脈**血栓**；未發現時死亡率**可達 30%**
+- 發生率 **< 1% 到 5%**，取決於 heparin 種類與族群
+
+#### 致病機轉
+
+- Heparin 本身不具抗原性，但與血小板上的 **platelet factor 4（PF4）**結合成抗原複合體 → 產生 **IgG 抗體**
+- 抗體結合血小板 → **強烈活化血小板** → 促進血栓
+- 網狀內皮系統清除被抗體包覆的血小板，某程度限制血栓
+- 停用 heparin 後抗體通常在 **3 個月內**消失
+
+#### 危險因子
+
+- **非劑量相關**：heparin 沖管、甚至 **heparin 塗層導管**就可能引起
+- 骨科或心臟手術、肥胖、**UFH**（風險是 LMWH 的 **2–10 倍**）
+- **一般 ICU 不常見**：DVT 預防不論用哪種 heparin，發生率 **< 1%**
+- **心胸 ICU** 使用 UFH：**1–3%**
+
+#### 臨床表現
+
+- 通常在**首次暴露後 5–10 天**出現
+- **過去 3 個月內**曾暴露 → 可在 **24 小時內**出現
+- 少見的**延遲型**：暴露後可達 **3 週**
+- 血小板可降 **50%**，但**很少 < 20,000/μL**
+- **怕的是血栓，不是出血**：
+  - 未治療 HIT：**VTE 17–55%**、動脈血栓 **1–3%**（缺血性中風、AMI）
+  - **多達 25%** 血栓**先於**血小板下降
+
+#### 診斷檢驗
+
+| 檢驗 | 特性 |
+|---|---|
+| **ELISA**（抗 PF4-heparin 抗體） | **敏感度高、特異度有限** → **陰性可排除**，陽性不能確診（偽陽性：抗體不活化血小板） |
+| **Serotonin-release assay（SRA）** | 測病人血漿活化血小板的能力；**gold standard**，ELISA 陽性時用來確診；但許多醫院沒有 |
+
+- 實務上多以 **ELISA 陽性**診斷
+
+#### 風險評估：4Ts（Table 13.2）
+
+| 項目 | 2 分 | 1 分 | 0 分 |
 |---|---|---|---|
-| **Thrombocytopenia** | PLT 下降 >50% 且最低值 ≥20 k/μL | PLT 下降 30–50% 或最低值 = 10–19 k/μL | PLT 下降 <30% 或最低值 <10 k/μL |
-| **發作時間** | 在 5–10 天發作，或如果過去 5–30 天有接觸則 ≤1 天 | 可能 5–10 天發作，或 >10 天，或如果過去 31–100 天有接觸則 ≤1 天 | 過去 100 天無接觸情況下 <4 天發作 |
-| **血栓形成** | 新血栓形成或皮膚壞死或類過敏反應 | 疑似、進行性或復發性血栓形成 | 以上均無 |
-| **其他原因** | 無明顯原因 | 可能 | 明確 |
+| **Thrombocytopenia** | 下降 > 50% **且** 最低 ≥ 20k **且** 過去 3 天無手術 | 下降 30–50% **或** 最低 10–19k | 下降 < 30% **或** 最低 < 10k |
+| **Timing** | 第 5–10 天，**或** 過去 5–30 天曾暴露而 ≤ 1 天發生 | 可能 5–10 天 **或** > 10 天，**或** 31–100 天前暴露而 ≤ 1 天發生 | < 4 天且過去 100 天未暴露 |
+| **Thrombosis** | 新血栓 **或** 皮膚壞死 **或** anaphylactoid 反應 | 疑似、進展或復發的血栓 | 無 |
+| **oTher causes** | 沒有明顯其他原因 | 可能 | 確定 |
 
-**評分：**
-- ≤3 分 = HIT 低風險（<1%）
-- 4–5 分 = 中等風險（≈10%）
-- 6–8 分 = 高風險（≈50%）
+- **≤ 3 分**：低（< 1%）；**4–5 分**：中（≈ 10%）；**6–8 分**：高（≈ 50%）
 
-#### Management Based on 4Ts Score
+**4Ts 使用方式**
 
-1. **低概率：** 不需要進一步行動，包括 HIT 的實驗室測試或停用 heparin。
+1. **低風險**：不需檢驗、**不需停 heparin**
+2. **中風險**：停 heparin、開始**非 heparin 抗凝**；送 ELISA，**陰性**則停非 heparin 抗凝、恢復 heparin
+3. **高風險**：停 heparin、**全治療劑量**非 heparin 抗凝；ELISA 陰性可停
+4. ELISA 陽性但**無臨床血栓**：做**下肢 DVT 超音波**；有 CVC 者也做**上肢**超音波
+5. **所有 HIT** 都要給**全治療劑量非 heparin 抗凝**，即使沒有血栓（延遲抗凝者血栓發生率高 **10 倍**）
 
-2. **中等風險：** 停用 heparin 並啟動非 heparin 抗凝。訂購 ELISA 免疫測定；如果陰性，停用非 heparin 抗凝並可重新開始 heparin。
+#### 替代抗凝劑
 
-3. **高風險：** 停用 heparin 並以全治療劑量啟動非 heparin 抗凝。如果 ELISA 陰性則停用。
+> **急性 HIT 絕對禁用 warfarin**：有促血栓作用，可造成**肢體壞疽**與皮膚壞死；診斷前幾天內用過 warfarin 者應給 **vitamin K** 逆轉。
 
-4. **ELISA 陽性但無血栓形成：** 進行超聲評估深靜脈血栓形成。
+- 選項：**argatroban、bivalirudin、fondaparinux、DOACs**
+- 原書：argatroban 是美國唯一核准用於 HIT 的藥；**ASH 指引**建議 HIT 病人 PCI 用 **bivalirudin**；**fondaparinux 與 DOACs（主要是 rivaroxaban）**用於臨床穩定者是合理選擇
 
-5. **所有 HIT 病人：** 即使沒有相關血栓形成的證據，也應接受全治療劑量的非 heparin 抗凝。
+**Argatroban**（直接 thrombin 抑制劑，持續輸注）
 
-### Alternative Anticoagulants
+1. 起始 **1–2 μg/kg/min**，調整至 **aPTT 為正常 1.5–3 倍**
+2. **肝功能不全**：起始 **0.5 μg/kg/min**
+3. **腎功能不全不需調整**
+4. 全劑量抗凝持續到**血小板 > 150,000/μL**
 
-> **Note:** 絕對禁止在急性 HIT 病人中使用 warfarin，因為它具有促血栓形成作用，可能導致肢體壞疽和壞死性皮膚病變。
+#### 長期處置
 
-HIT 病人的替代抗凝劑包括：
+- Argatroban 後可改 **DOAC** 繼續抗凝；經驗多為 **rivaroxaban**（成功預防血栓或其延伸）
+- 療程通常 **1–3 個月**
+- 建議配戴緊急識別 **3 個月**，並**終身避免 heparin**
 
-- **Argatroban：** 直接凝血酶抑制劑，連續輸注給藥。起始劑量 1–2 μg/kg/min，滴定至達到 activated PTT 為正常的 1.5 至 3 倍。對於肝功能不全，起始劑量為 0.5 μg/kg/min。腎功能障礙不需要劑量調整。
+---
 
-- **Bivalirudin：** 建議用於 HIT 病人的經皮冠狀動脈介入治療。
+### 四、血栓性微血管病（TMA）
 
-- **Fondaparinux 和 DOACs：** 在臨床穩定的病人中是合理的選擇。
+共同特徵：
 
-### Long-Term Management
+1. **消耗性血小板低下**
+2. **微血管血栓**，合併一個以上主要器官功能障礙
+3. **微血管病性溶血性貧血**（MAHA）：非免疫性，紅血球在充滿血栓的微血管中被破壞；特徵是周邊抹片的**破碎紅血球（schistocytes）**（Figure 13.1）
 
-在 argatroban 治療完成後，可以使用 DOAC 進行持續抗凝。DOACs 在 HIT 中的大多數臨床經驗涉及 rivaroxaban。在一次 HIT 事件後，應建議病人佩戴緊急識別標識 3 個月，並終身避免使用 heparin。
+三種：**DIC、TTP、HUS**
 
-## Thrombotic Microangiopathies
+**血液學比較（Table 13.3）**
 
-血栓性微血管病變是危及生命的臨床疾病，共有以下特徵：
-
-1. 消耗性血小板減少。
-2. 伴隨一個或多個主要器官功能障礙的微血管血栓形成。
-3. 微血管病性溶血性貧血（標誌：外周血塗片上的 schistocytes）。
-
-**Table 13.3** 血栓性微血管病變中的血液學特徵
-
-| 發現 | DIC | TTP | HUS |
+| 項目 | DIC | TTP | HUS |
 |---|---|---|---|
-| Schistocytes | 存在 | 存在 | 存在 |
+| Schistocytes | 有 | 有 | 有 |
 | 血小板 | 低 | 低 | 低 |
-| INR | 升高 | 正常 | 正常 |
-| aPTT | 延長 | 正常 | 正常 |
-| 纖維蛋白原 | 低 | 正常 | 正常 |
-| 血漿 D-dimer | 升高 | 正常 | 正常 |
+| **INR** | **上升** | 正常 | 正常 |
+| **aPTT** | **延長** | 正常 | 正常 |
+| **Fibrinogen** | **低** | 正常 | 正常 |
+| **D-dimer** | **上升** | 正常 | 正常 |
 
-### Disseminated Intravascular Coagulation (DIC)
+#### DIC
 
-DIC 是一種繼發性障礙，由引起廣泛內皮和組織損傷的狀況觸發，如多系統創傷、膿毒症休克和產科急症。引發事件是組織因子的釋放，激活血流中的一系列凝血因子，最終導致纖維蛋白的形成。
+- **續發性**疾病，由廣泛內皮與組織損傷誘發：**多重創傷、septic shock、產科急症**（羊水栓塞、胎盤早期剝離、子癇、死胎滯留）
+- 起始事件：**tissue factor** 釋放 → 血流中一連串凝血因子活化 → fibrin 形成 → **廣泛微血管血栓** + 血小板與凝血因子**消耗** → 消耗性凝血病變
 
-#### Clinical Features
+**臨床表現**
 
-DIC 中的微血管血栓形成可導致多器官功能障礙，最常涉及肺部、腎臟和中樞神經系統，而血小板和凝血因子的消耗可促進出血。當敗血症是根本原因時血栓形成最突出，而當產科狀況是根本原因時出血最突出。
+- 微血管血栓 → 多重器官功能障礙（最常見**肺、腎、CNS**）；血小板與凝血因子耗竭 → 出血
+- **Sepsis** 為原因時以**血栓**為主；**產科**情況以**出血**為主
+- **Purpura fulminans**：嚴重型，肢體壞死與壞疽；見於猛爆性感染，尤其 **meningococcemia**
 
-#### Management
+**血液學**
 
-DIC 沒有有效的治療方法，管理包括支持治療和治療根本原因。危及生命的出血促使血液製品替代治療。當 DIC 伴隨多器官衰竭時，死亡率 ≥80%。
+- 溶血：**LDH 上升、haptoglobin 下降** → schistocytes 確認
+- 與其他 TMA 的區別：**凝血因子耗竭**（INR、aPTT 延長）；纖溶增強（**D-dimer 上升**）
 
-### Thrombotic Thrombocytopenia Purpura (TTP)
+**處置**
 
-TTP 是一種可能具有破壞性的可治療狀況，但如果不及時治療，可能在 24–48 小時內致命。
+- **沒有有效治療**：支持性照護 + 治療原因
+- 致命出血 → 補充血品，但通常止不住，且補血小板與凝血因子可能「**火上加油**」加重微血管血栓
+- 合併多重器官衰竭死亡率 **≥ 80%**
 
-#### Pathogenesis
+#### TTP
 
-止血過程的一個組成部分是 von Willebrand factor（VWF），這是來自內皮細胞的大蛋白，促進血小板粘附。VWF 的活性通常由名為 ADAMTS-13 的蛋白酶控制，後者切割 VWF。TTP 的主要問題是出現使 ADAMTS-13 蛋白酶失活的抗體。
+- 可治療，但**未治療 24–48 小時內可致死**
 
-#### Clinical Features
+**致病機轉**
 
-TTP 通常出現在中年，且女性發病率是男性的三倍。典型表現是五聯徵：發燒、意識改變、腎功能不全、血小板減少和微血管病性溶血性貧血。
+- **VWF**：內皮來源的大蛋白，促進血小板黏附
+- 正常由蛋白酶 **ADAMTS-13** 切割、降低其促血栓活性
+- TTP：出現**抑制 ADAMTS-13 的抗體** → 血小板黏附失控 → 廣泛微血管血栓；誘因不明
 
-#### Diagnosis
+**臨床表現**
 
-血漿中 ADAMTS-13 活性顯著降低是 TTP 的病理特異性表現。TTP 可以與 DIC 區分，因為 TTP 中 INR、aPTT 和纖維蛋白原水平是正常的。
+- 多發生於**中年**，**女性為男性 3 倍**
+- 經典 **pentad**：**發燒、意識改變、腎功能不全、血小板低下、MAHA**
+- 一開始不一定 5 項都有：可能不發燒，神經症狀可輕微（頭痛）或沒有；但可快速進展為多重器官衰竭與死亡
 
-#### Treatment
+**診斷**
 
-TTP 的首選治療是血漿置換。每次治療交換約 1.5 倍正常血漿容積，並持續每天進行，直到血小板計數連續 2 天恢復正常。如果在症狀發作後 48 小時內開始血漿置換，多達 90% 的病人可以存活。
+- 延遲治療降低存活 → 要快
+- **ADAMTS-13 活性顯著下降**為特徵性診斷（pathognomonic），但多數醫院不易取得
+- **血小板低下 + schistocytes** → 提示 TMA
+  - 與 **DIC** 區別：TTP 的 **INR、aPTT、fibrinogen 正常**
+  - 與 **HUS** 區別：TTP 的腎功能不全通常**較輕**（**肌酸酐通常 < 2 mg/dL**）
 
-### Hemolytic Uremic Syndrome (HUS)
+**治療**
 
-HUS 的特徵是微血管病性溶血性貧血和急性腎衰竭的組合，以及消耗性血小板減少。HUS 可以是多種疾病的後果，但感染可能是最常見的易發條件，特別是產生志賀毒素的大腸桿菌菌株引起的感染。
+- 首選：**plasma exchange**（病人血漿分離丟棄，紅血球加健康供者血漿回輸）
+- 每次交換約 **1.5 倍**正常血漿量，**每天**做，直到**血小板連續 2 天正常**
+- 急性猛爆型未治療幾乎必死；**48 小時內**開始 plasma exchange，存活**可達 90%**
 
-#### Clinical Features
+#### HUS
 
-HUS 表現為血小板減少、急性腎損傷和微血管病性溶血性貧血的三聯徵。HUS 與 DIC 的不同之處在於 HUS 中沒有凝血因子的消耗，因此 INR 和 aPTT 是正常的。
+- **MAHA + 急性腎衰竭** + 消耗性血小板低下
+- 誘因以**感染**最常見：產 **Shiga toxin 的 E. coli**、**S. pneumoniae**、**influenza**
+- 其他：懷孕、自體免疫（lupus）、抗磷脂症候群、惡性腫瘤、藥物（quinine、cyclosporine、tacrolimus）
+- **Atypical HUS**：遺傳性，**補體活化失控**
 
-#### Management
+**臨床表現**
 
-感染相關 HUS 的管理包括支持治療和治療根本感染。在由於不受調節的補體激活引起的非典型 HUS 病例中，eculizumab 已成功逆轉了該狀況。
+- 三聯：**血小板低下、AKI、MAHA**
+- Atypical HUS 約 **20%** 有腎外表現，最常見**神經**（躁動到昏迷）
 
-## Platelet Transfusions
+**診斷**
 
-### Indications
+- 需 MAHA 證據（LDH 上升、haptoglobin 下降 → schistocytes）
+- 與 DIC 區別：無凝血因子消耗（**INR、aPTT 正常**）、纖溶不增強（**D-dimer 不升**）
+- 與 TTP 區別：**腎功能不全較嚴重**
 
-> **Note:** 以下血小板輸血的建議不適用於血栓性微血管病變中的消耗性血小板減少。
+**處置**
 
-#### Active Bleeding
+- 感染相關：支持性照護 + 治療感染
+- **Atypical HUS**：**eculizumab**（抗 C5 單株抗體，阻斷補體活化的促血栓作用）可逆轉；無此藥時用 **plasma exchange**
+- 腎衰竭照常處理，需要時 RRT；atypical HUS 曾行**腎移植**
 
-在存在活動性出血的情況下，建議保持血小板計數高於 50,000/μL。對於顱內出血，血小板計數應保持高於 100,000/μL。
+---
 
-#### Prophylactic Transfusions
+### 五、血小板輸注
 
-美國血液銀行協會的最新指南包括以下建議：
+#### 適應症
 
-1. 在沒有出血的情況下，當血小板計數 ≤10,000/μL 時建議血小板輸血。
+> 以下建議**不適用於 TMA 的消耗性血小板低下**（輸血小板可加重微血管血栓）。
 
-2. 對於操作程序，建議以下血小板計數作為閾值：
-   - 選擇性非神經軸索手術 <50,000/μL
-   - 腰椎穿刺 <50,000/μL
-   - 中心靜脈導管置入 <20,000/μL
+**活動性出血**
 
-### Platelet Preparations
+- 維持血小板 **> 50,000/μL**
+- **顱內出血**：維持 **> 100,000/μL**
 
-血小板可作為從多個捐獻全血單位提取的 pooled platelets 提供，或使用單採技術從單個捐獻者提取血小板。血小板在室溫下儲存，這限制了其保存期限約為 5 天。
+**預防性輸注（AABB）**
 
-#### Pooled Platelet Concentrates
+1. 沒有出血：血小板 **≤ 10,000/μL** 時輸
+2. 處置前門檻：
+   - **非神經軸擇期手術 < 50,000/μL**
+   - **腰椎穿刺 < 50,000/μL**
+   - **置放 CVC < 20,000/μL**
 
-Pooled platelet concentrate 含約 38 × 10¹⁰ 個血小板在 260 mL 血漿中，相當於約 130 × 10⁹/μL 的血小板計數。
+- 這些建議**都沒有被驗證**（5,000/μL 也不一定自發出血）
+- 整體而言，**沒有活動性出血時，血小板低下的主要問題不是數字，而是背後原因**
 
-#### Apheresis Platelets
+#### 血小板製品
 
-單採血小板從單個捐獻者收集，具有與 pooled platelet concentrates 相當的血小板計數。單供體血小板輸血的推定益處是較低的傳播感染風險和較低的血小板同種免疫反應發生率。
+- 兩種：多位全血捐贈者的**混合血小板**，或單一供者的 **apheresis 血小板**
+- **室溫保存**，保存期約 **5 天**
 
-#### Leukoreduction
+**混合血小板濃縮液**
 
-捐獻血液中的白細胞與多種輸血不良反應有關。血小板濃縮物不含白細胞，血小板製備中的白細胞減少可減少發熱反應的發生率，以及巨細胞病毒傳播和血小板同種免疫反應。
+- 全血以差速離心分離，**4–6 位**捐贈者混合後保存
+- 約 **38 × 10¹⁰** 個血小板在 **260 mL** 血漿中
 
-### Response to Transfused Platelets
+> 註：原書換算成「約 130 × 10⁹/μL，比血中高 6 個數量級」有誤。38 × 10¹⁰ ÷ 260 mL ≈ 1.5 × 10⁹/mL ≈ **1.5 × 10⁶/μL**，約為正常血小板數（150–400 × 10³/μL）的 **4–10 倍**，而不是 10⁶ 倍。
 
-在平均體型且無持續失血的成年人中，輸注一單位血小板應在輸血後一小時將循環血小板計數增加 35,000 至 50,000/μL。24 小時後增量約低 40%。血小板計數的增量隨著多次輸血而下降，這是由於受者體內針對捐獻者血小板上 ABO 抗原的抗血小板抗體。
+**Apheresis 血小板**
 
-### Adverse Effects
+- 單一供者，血小板量與混合製品相當
+- 推定好處：較少**傳染感染**、較少**血小板同種免疫**（產生抗供者血小板抗體，降低輸注效果）
+- 但**都沒有被證實**；一項超過 **200 萬**次血小板輸注的全國調查，**單一供者的不良反應明顯較多**（Table 13.4）
+- 製品**去白血球**後，單一與多供者的同種免疫風險**沒有差別**
 
-**Table 13.4** 不同血小板製備的不良反應（每 100,000 單位的發生率）
+**去白血球（leukoreduction）**
 
-| 不良反應 | 多供體製備 | 單供體製備 | p 值 |
+- 供血中的白血球與多種輸血反應有關；紅血球輸注已常規去白血球（Ch12）
+- 血小板製品並非不含白血球；去白血球可減少**發燒反應、CMV 傳染**（經白血球傳播）、**同種免疫**
+- → 正逐漸成為血小板輸注常規
+
+#### 輸注反應（Figure 13.2）
+
+- 一般體型成人、無持續失血：**1 單位**（混合或 apheresis）在 **1 小時後**應讓血小板上升 **35,000–50,000/μL**
+- **24 小時後**上升幅度約**低 40%**
+- 多次輸注後上升幅度下降：**第 5 次**時約**低 25%**
+- **Platelet refractoriness**：受血者產生針對供者血小板 **ABO 抗原**的抗體 → 輸 **ABO 相合**血小板可減輕
+
+> 註：refractoriness 傳統上最主要的免疫原因是 **HLA class I 同種抗體**（其次 HPA），非免疫原因（sepsis、DIC、脾大、發燒、出血）更常見；原書只提 ABO（筆記補充，非原書內容）。
+
+#### 不良反應（Table 13.4；每 10 萬單位）
+
+| 反應 | 多供者 | 單一供者 | p |
 |---|---|---|---|
-| 非溶血性發熱 | 37 | 136 | <0.01 |
-| 過敏反應 | 27 | 325 | <0.01 |
-| 急性肺損傷 | 1 | 22 | <0.05 |
-| 循環負荷過重 | 7 | 8 | NS |
-| 急性溶血 | 0.2 | 1.8 | <0.01 |
+| 非溶血性發燒 | 37 | 136 | < 0.01 |
+| 過敏 | 27 | 325 | < 0.01 |
+| 急性肺損傷 | 1 | 22 | < 0.05 |
+| 循環負荷過量 | 7 | 8 | NS |
+| 急性溶血 | 0.2 | 1.8 | < 0.01 |
 | 細菌傳播 | 0.8 | 1.4 | NS |
 | 病毒傳播 | 0 | 0 | NS |
-| 總反應 | 70 | 478 | <0.01 |
+| **總計** | **70** | **478** | < 0.01 |
 
-## Plasma Products
+- 整體反應率低，單一供者較高
 
-血漿產品用作促凝血血漿蛋白的來源，用於此目的的最常用的兩種血漿產品是新鮮冰凍血漿和冷沉澱物。
+**非溶血性發燒**
 
-### Fresh Frozen Plasma
+- 受血者抗白血球抗體與供者白血球抗原反應 → 吞噬細胞釋放內生性致熱原
+- 常規去白血球已大幅減少（但未消除）
 
-血漿從捐獻血液中分離出來，在血液採集後 8 小時內在 –18°C 下冷凍。這種新鮮冰凍血漿（FFP）容積約為 230 mL，可儲存一年。一旦解凍，FFP 可在 1–6°C 下儲存最多 5 天。
+**過敏反應**（蕁麻疹、anaphylaxis）
 
-#### Massive Blood Loss
+- 對供者**血漿蛋白**致敏
+- 單一供者血小板**血漿量較多** → 解釋其過敏反應較多
 
-大量失血復甦的當前做法是每輸注 1–2 單位 packed red blood cells 就輸注 1 單位 FFP。這些限制促使引入了可以在 1–6°C 下儲存最多 26 天的「液體血漿」製備。
+**急性肺損傷（TRALI，Ch12）**
 
-#### Prophylactic FFP
+- **供者血漿**中的抗白血球抗體與受血者中性球結合 → 類 ARDS 的瀰漫性發炎性肺損傷
+- 最常見於紅血球輸注，血小板也會發生
 
-ICU 病人中的大多數 FFP 輸注用於降低凝血病性非出血病人的升高 INR。然而，沒有證據表明預防性 FFP 可以減少這些病人的出血。
+**感染傳播**
 
-#### Reversing Warfarin Anticoagulation
-
-首先給予維生素 K 來阻斷正在進行的抗凝活性，然後給予 FFP（通常容積為 10–15 mL/kg）使 INR 恢復正常。這些問題已通過引入四因子凝血酶原複合體濃縮物而消除。
-
-#### FFP and the INR
-
-使用 INR 來指導 FFP 輸注存在一個根本問題。此測試是為監測 warfarin 的抗凝治療而引入的，但它不監測止血的其他組成部分，如內源性抗凝蛋白（抗凝血酶、蛋白 C 和蛋白 S）的活性。
-
-#### Adverse Reactions
-
-- **急性溶血反應：** 由捐獻血漿中的抗 A 和抗 B 抗體引起。血漿輸血的 ABO 兼容性交叉配型已成為標準做法。
-
-- **過敏反應：** 報告發病率從 1:600 到 1:2,000 輸血不等。
-
-- **輸血相關急性肺損傷（TRALI）：** 報告發病率約為 1:250,000 單位。
-
-- **輸血相關循環負荷過重（TACO）：** 如果輸注速率超過 1 mL/kg 每小時則有風險。
-
-- **傳播感染：** B 型肝炎風險為 1:280,000；C 型肝炎為 1:1.2 百萬；HIV 為 1:1.6 百萬。
-
-### Cryoprecipitate
-
-當 FFP 在 4°C 下解凍時，會形成富含冷不溶性蛋白質（冷球蛋白）的乳白色沉澱物，如纖維蛋白原、von Willebrand factor 和因子 VIII。其纖維蛋白原濃度為 10–20 g/L，儲存容積為 10–15 mL。
-
-#### Using Cryoprecipitate
-
-冷沉澱物可用作創傷或產後出血大量失血的纖維蛋白原來源。對於創傷中的大量失血，當纖維蛋白原水平降至 150–200 mg/dL 時，建議使用冷沉澱物。每 10 kg 體重一單位冷沉澱物將使血漿纖維蛋白原水平增加約 50 mg/dL。
-
-冷沉澱物有一些缺點，包括纖維蛋白原濃度可變、解凍所需的時間，以及傳播感染的風險增加。這些限制不是纖維蛋白原濃縮物的問題，後者作為優越替代品越來越受歡迎。
-
-## A Final Word
-
-### Changing Perceptions
-
-本章中有兩個一般性信息可能會改變您對危重症病人血小板減少的看法：
-
-1. 在沒有活動性出血的情況下，血小板減少的問題不是血小板計數，而是潛在的疾病。因此，危重症病人很少需要預防性血小板輸血。
-
-2. 血小板減少最危及生命的後果不是出血，而是血栓形成（如 HIT、DIC、TTP 和 HUS 中所見）。
-
-關於 INR 有一個一般性信息：
-
-1. INR 對維生素 K 依賴性凝血因子的活性敏感，但它不監測止血過程的其他組成部分，如內源性抗凝蛋白的活性。這一限制影響了 INR 作為 FFP 輸注指南的可靠性。
+- **核酸檢測**後 HIV、肝炎病毒傳播幾乎消除
+- 血小板**室溫保存** → **細菌傳播風險高於紅血球**，但絕對值仍很低
 
 ---
 
-## References
+### 六、血漿製品
 
-1. Jedlicka J, Becker BF, Chappell D. Endothelial glycocalyx. Crit Care Clin 2020; 36:217–232.
+- 作為凝血蛋白來源；最常用 **FFP** 與 **cryoprecipitate**
 
-2. Pillinger NL, Kam PCA. Endothelial glycocalyx: basic science and clinical implications. Anaesth Intensive Care 2017; 45:295–307.
+#### Fresh frozen plasma（FFP）
 
-3. Periayah MH, Halim AS, Mat Saad AZ. Mechanism of action of platelets and crucial blood coagulation pathways in hemostasis. Int J Hematol Oncol Stem Cell Res 2017; 11:319–327.
+- 採血後 **8 小時內**分離、**–18°C** 冷凍
+- 容量約 **230 mL**，可保存 **1 年**
+- 解凍後 **1–6°C** 保存最多 **5 天**
+- 主要用途：**大量出血復甦**、**warfarin 逆轉**
 
-4. Wheeler AP, Rice TW. Coagulopathy in critically ill patients. Part 2 – Soluble clotting factors and hemostatic testing. Chest 2010; 137:185–194.
+**大量出血**（24 小時內失血 ≈ 全身血量）
 
-5. Parker RI. Etiology and significance of thrombocytopenia in critically ill patients. Crit Care Clin 2012; 28:399–411.
+- 目前做法：每 **1–2 單位 PRBC** 給 **1 單位 FFP**
+- FFP 缺點：**解凍耗時**（立即需要時）、解凍後保存期短造成浪費
+- → **Liquid plasma**：從不冷凍，**1–6°C 可存 26 天**；早期研究顯示效果等同 FFP 且減少浪費
 
-6. Rice TR, Wheeler RP. Coagulopathy in critically ill patients. Part 1: Platelet disorders. Chest 2009; 136:1622–1630.
+**預防性 FFP**
 
-7. Slicher SJ, Harker LA. Thrombocytopenia: mechanisms and management of defects in platelet production. Clin Haematol 1978; 7:523–527.
+- ICU 多數 FFP 用於**沒出血但 INR 高**、被認為有出血風險的病人（如有食道靜脈瘤出血史的肝硬化）
+- **沒有證據**顯示預防性 FFP 減少出血或有任何臨床益處
 
-8. Payne BA, Pierre RV. Pseudothrombocytopenia: a laboratory artifact with potentially serious consequences. Mayo Clin Proc 1984; 59:123–125.
+**Warfarin 逆轉**
 
-9. François B, Trimoreau F, Vignon P, et al. Thrombocytopenia in the sepsis syndrome: role of hemophagocytosis and macrophage colony-stimulating factor. Am J Med 1997; 103:114–120.
+- 傳統：先給 **vitamin K** 阻斷持續的抗凝作用，再給 FFP（通常 **10–15 mL/kg**）讓 INR 恢復正常
+- 缺點：**解凍延遲**（延長出血）、**所需容量大**（可能加重出血）
+- → **4-factor PCC**：凍晶粉，含 vitamin K 依賴因子（**II、VII、IX、X**），泡製後 **100 mL**，**< 30 分鐘**逆轉（Ch47）
 
-10. Priziola JL, Smythe MA, Dager WE. Drug-induced thrombocytopenia in critically ill patients. Crit Care Med 2010; 38(Suppl):S145–S154.
+#### FFP 與 INR
 
-11. East JM, Csert-Gazdewich CM, Granton JT. Heparin-induced thrombocytopenia in the critically ill patient. Chest 2018; 154:678–690.
+- **INR** = 病人 PT ÷ 標準化正常 PT；原為監測 coumadin 而設計，主要反映 **vitamin K 依賴因子**（II、VII、IX、X）
+- **不能反映**內生性抗凝蛋白（**antithrombin、protein C、protein S**），而整體止血狀態必須考慮這些
 
-12. Shantsila E, Lip GYH, Chong BH. Heparin-induced thrombocytopenia: a contemporary clinical approach to diagnosis and management. Chest 2009; 135:1651–1664.
+**Figure 13.3**
 
-13. Laster J, Silver D. Heparin-coated catheters and heparin-induced thrombocytopenia. J Vasc Surg 1988; 7:667–672.
+- 沒出血、預定做處置的 ICU 病人，因 INR 高接受預防性 FFP（**12 mL/kg**）
+- FFP **顯著降低 INR**，但同時也**顯著提高 antithrombin 活性**（其他抗凝蛋白也上升）
+- → INR 看起來改善，**整體凝血能力可能沒有或幾乎沒有改善**
 
-14. Cook D, Meade M, Guyatt G, et al. Dalteparin versus unfractionated heparin in critically ill patients. N Engl J Med 2011; 364:1305–1314.
+#### FFP 不良反應
 
-15. Linkins L-A, Dans AL, Moores LK, et al. Treatment and prevention of heparin-induced thrombocytopenia. Chest 2012; 141(Suppl):495S–530S.
+類型與紅血球、血小板輸注相似（頻率不同）。
 
-16. Warkentin TE, Arnold DM, Nazi I, Kelton JG. The platelet serotonin-release assay. Am J Hematol 2015; 90:564–572.
+| 反應 | 重點 |
+|---|---|
+| **急性溶血** | 供者血漿 **anti-A、anti-B** 與受血者紅血球反應；血漿輸注做 **ABO 相容**已成標準 → 消除風險 |
+| **非溶血性發燒** | FFP 並非不含白血球 → 極低風險（< 1/10 萬） |
+| **過敏反應**（蕁麻疹、anaphylaxis、休克） | 對供者血漿蛋白致敏；**血漿輸注比紅血球或血小板多見**：**1:600–1:2,000** |
+| **TRALI** | 供者抗白血球抗體；血漿約 **1:250,000** 單位 |
+| **TACO** | 易循環負荷過量者（心衰竭、原本體液過多）輸注 **> 1 mL/kg/hr** 有風險；**1:70–1:1,500** |
+| **感染傳播** | HBV 1:280,000；HCV 1:120 萬；HIV 1:160 萬；細菌「罕見」；**CMV 未見報告**（經白血球傳播） |
 
-17. Lo GK, Juhl D, Warkentin TE, et al. Evaluation of pretest clinical score (4Ts) for the diagnosis of heparin-associated thrombocytopenia in two clinical settings. J Thromb Haemost 2006; 4:759–769.
+#### Cryoprecipitate
 
-18. Cuker A, Arepally GM, Chong BH, et al. American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia. Blood Adv 2018; 2:3360–3392.
+- FFP 在 **4°C** 解凍時形成乳白色沉澱，富含冷不溶蛋白：**fibrinogen、VWF、factor VIII**
+- 分離後 **–18°C** 可存 **1 年**
+- Fibrinogen 濃度 **10–20 g/L**，每單位 **10–15 mL**
+- **解凍後 4 小時內**使用
 
-19. Greinacher A, Eichler P, Lubenow N, et al. Heparin-induced thrombocytopenia with thrombo-embolic complications: a meta-analysis of 2 prospective trials. Blood 2000; 96:846–851.
+**使用**
 
-20. Swan SK, Hursting MJ. The pharmacokinetics and pharmacodynamics of argatroban. Pharmacother 2000; 20:318–326.
+- 創傷或產後大出血時作為 **fibrinogen** 來源
+- Fibrinogen 是**最早耗竭**的凝血因子，也容易被輸液**稀釋** → 大量失血時一定要考慮
+- 創傷大出血：fibrinogen 降到 **150–200 mg/dL** 時建議給
+- **每 10 kg 給 1 單位**，fibrinogen 約上升 **50 mg/dL**（未出血時；活動性出血時需要更多）
+- 也可依 **viscoelastic assay**（如 TEG，Ch15）指引
 
-21. Senno SL, Pechet L, Bick RL. Disseminated intravascular coagulation (DIC). J Intensive Care Med 2000; 15:144–158.
+**缺點與替代**
 
-22. Kalpathi R, Kiss JE. Thrombotic thrombocytopenia purpura, heparin-induced thrombocytopenia, and disseminated intravascular coagulation. Crit Care Clin 2020; 36:357–377.
+- Fibrinogen 含量**不穩定**、**需解凍**（延遲輸注、延長出血）、**感染傳播風險較高**（未做病原減除）
+- **Fibrinogen concentrate**：含量穩定（**20 g/L**）、不需解凍 → 逐漸被視為 cryoprecipitate 的**較佳替代**
 
-23. Rock GA, Shumack KH, Buskard NA, et al. Comparison of plasma exchange with plasma infusion in the treatment of thrombotic thrombocytopenia purpura. N Engl J Med 1991; 325:393–397.
+---
 
-24. Hayward CPM, Sutton DMC, Carter WH Jr, et al. Treatment outcomes in patients with adult thrombotic thrombocytopenic purpura hemolytic uremic syndrome. Arch Intern Med 1994; 154:982–987.
+### 七、A Final Word：改變觀念
 
-25. Michael M, Bagga A, Sartain SE, Smith RJH. Hemolytic uremic syndrome. Lancet 2022; 400:1722–1740.
+**關於血小板低下**
 
-26. Kavanagh D, Goodship TH, Richards A. Atypical hemolytic–uremic syndrome. Semin Nephrol 2013; 33:508–530.
+1. **沒有活動性出血時，問題不是血小板數字，而是背後的疾病** → 重症病人很少需要預防性輸血小板
+2. 血小板低下最致命的後果**不是出血，而是血栓**（HIT、DIC、TTP、HUS 都是）
 
-27. Legendre CM, Licht C, Muus P, et al. Terminal complement inhibitor eculizumab in atypical hemolytic-uremic syndrome. N Engl J Med 2013; 368:2169–2181.
+**關於 INR**
 
-28. Slichter SJ. Evidence-based platelet transfusion guidelines. Hematol 2007; 2007:172–178.
+- INR 對 vitamin K 依賴因子敏感，但**不監測內生性抗凝蛋白**（antithrombin、protein C、protein S）
+- FFP 降低 INR 被視為凝血能力改善，但 FFP **同時提高抗凝蛋白活性**，淨效果可能**沒有改變**
+- → **INR 用來指引 FFP 會產生誤導**
 
-29. Kaufman RM, Djulbegovic B, Gernsheimer T, et al. Platelet transfusion: A clinical practice guideline from the AABB. Ann Intern Med 2015; 162:205–213.
+---
 
-30. Slichter SJ. Platelet transfusion therapy. Hematol Oncol Clin N Am 2007; 21:697–729.
+### 延伸閱讀（原書引用的指引與綜論，節選）
 
-31. Mowla SJ, Kracilik IT, Sapiano MRP, et al. A comparison of transfusion-related adverse reactions among apheresis platelets, whole-blood derived platelets, and platelets subjected to pathogen reduction technology. Transfus Med Rev 2021; 35:78–84.
+- Rice TW, Wheeler AP. Coagulopathy in critically ill patients. Part 1: Platelet disorders. *Chest* 2009; 136:1622–1630.
+- Wheeler AP, Rice TW. Coagulopathy in critically ill patients. Part 2: Soluble clotting factors and hemostatic testing. *Chest* 2010; 137:185–194.
+- East JM, et al. Heparin-induced thrombocytopenia in the critically ill patient. *Chest* 2018; 154:678–690.
+- Cuker A, et al. American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia. *Blood Adv* 2018; 2:3360–3392.
+- Lo GK, et al. Evaluation of pretest clinical score (4Ts) for the diagnosis of heparin-induced thrombocytopenia in two clinical settings. *J Thromb Haemost* 2006; 4:759–769.
+- Kalpathi R, Kiss JE. Thrombotic thrombocytopenia purpura, heparin-induced thrombocytopenia, and disseminated intravascular coagulation. *Crit Care Clin* 2020; 36:357–377.
+- Rock GA, et al. Comparison of plasma exchange with plasma infusion in the treatment of TTP. *N Engl J Med* 1991; 325:393–397.
+- Kaufman RM, et al. Platelet transfusion: a clinical practice guideline from the AABB. *Ann Intern Med* 2015; 162:205–213.
+- Slichter SJ, et al. Factors affecting post-transfusion platelet increments, platelet refractoriness, and platelet transfusion intervals in thrombocytopenic patients. *Blood* 2005; 105:4106–4114.
+- Holcomb JB, et al. Transfusion of plasma, platelets, and red blood cells in a 1:1:1 vs a 1:1:2 ratio (PROPPR). *JAMA* 2015; 313:471–482.
+- Müller MCA, et al. Fresh frozen plasma transfusion fails to influence the hemostatic balance in critically ill patients with a coagulopathy. *J Thromb Haemost* 2015; 13:989–997.
+- Rossaint R, et al. The European guideline on management of major bleeding and coagulopathy following trauma: fourth edition. *Crit Care* 2016; 20:100.
+- Grottke O, et al. Fibrinogen supplementation and its indications. *Semin Thromb Hemost* 2020; 46:38–49.
 
-32. The Trial to Reduce Alloimmunization to Patients Study Group. Leukocyte reduction and ultraviolet B irradiation of platelets to prevent alloimmunization and refractoriness to platelet transfusions. N Engl J Med 1997; 337:1861–1869.
-
-33. Slichter SJ, Davis K, Enright H, et al. Factors affecting post-transfusion platelet increments, platelet refractoriness, and platelet transfusion intervals in thrombocytopenic patients. Blood 2005; 105:4106–4114.
-
-34. Holcomb JB, Tilley BC, Baraniuk S, et al. Transfusion of plasma, platelets, and red blood cells in a 1:1:1 vs a 1:1:2 ratio and mortality in patients with severe trauma: the PROPPR randomized clinical trial. JAMA 2015; 313:471–482.
-
-35. Smith S, Dewey E, VanSandt M, Schreiber M. Liquid plasma reduces waste and health care expenses compared with thawed plasma at a level 1 trauma center. J Trauma Acute Care Surg 2020; 89:867–870.
-
-36. Stanworth SJ, Walsh TS, Prescott RJ, et al. A national study of plasma use in critical care: clinical indications, dose, and effect on prothrombin time. Crit Care 2011; 15:R108.
-
-37. Peutz J. Fresh frozen plasma: the most commonly prescribed hemostatic agent. J Thromb Haemost 2013; 11:1794–1799.
-
-38. Müller MCA, Straat M, Meijers JCM, et al. Fresh frozen plasma transfusion fails to influence the hemostatic balance in critically ill patients with a coagulopathy. J Throm Haemost 2015; 13:989–997.
-
-39. Dzik W. Reversal of drug-induced anticoagulation: old solutions and new problems. Transfusion 2012; 52:45S–55S.
-
-40. Zareh M, Davis A, Henderson S. Reversal of warfarin-induced hemorrhage in the emergency department. West J Emerg Med 2011; 12:386–392.
-
-41. Prandy S, Vyas GN. Adverse effects of plasma transfusion. Transfusion 2012; 52:65S–79S.
-
-42. Narick C, Triulzi DJ, Yazer MH. Transfusion-associated circulatory overload after plasma transfusion. Transfusion 2012; 52:160–165.
-
-43. Nair PM, Rendo MJ, Reddoch-Cardenas KM, et al. Recent advances in use of fresh frozen plasma, cryoprecipitate, immunoglobulins, and clotting factors for transfusion support in patients with hematologic disease. Semin Hematol 2020; 57:73–82.
-
-44. Rossaint R, Bouillon B, Cerny V, et al. The European guideline on management of major bleeding and coagulopathy following trauma: fourth edition. Crit Care 2016; 20:100.
-
-45. Grottke O, Mallaiah S, Karkouti K, et al. Fibrinogen supplementation and its indications. Semin Thromb Hemost 2020; 46:38–49.
+完整文獻清單請見原書第 13 章。
