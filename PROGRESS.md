@@ -8,16 +8,16 @@
 
 ## 進度總覽
 
-- ✅ 已完成：**48 / 53 章**
-- ⬜ 待做：**5 章**（另有 Ch54 Appendices 尚未收錄）
+- ✅ 已完成：**50 / 53 章**
+- ⬜ 待做：**3 章**（另有 Ch54 Appendices 尚未收錄）
 
 ## 章節狀態
 
 | 章 | 標題 | 狀態 | 備註 / PR |
 |---|---|---|---|
-| 01 | Vascular Access Primer | ⬜ 待做 | 第 4 組（原約 63%） |
+| 01 | Vascular Access Primer | ⬜ 待做 | **第 4 組・下一批**（原約 63%） |
 | 02 | Central Venous Access | ✅ | PR #5 |
-| 03 | The Indwelling Vascular Catheter | ⬜ 待做 | 第 4 組（原約 51%） |
+| 03 | The Indwelling Vascular Catheter | ⬜ 待做 | **第 4 組・下一批**（原約 51%） |
 | 04 | Alimentary Prophylaxis | ✅ | PR #14 |
 | 05 | Venous Thromboprophylaxis | ✅ | PR #14 |
 | 06 | Analgesia and Sedation in the ICU | ✅ | PR #8 |
@@ -27,7 +27,7 @@
 | 10 | Intravenous Fluids | ✅ | PR #6 |
 | 11 | Fluid Management | ✅ | PR #5 |
 | 12 | Anemia and Red Blood Cell Transfusions | ✅ | PR #5 |
-| 13 | Platelets and Plasma | ⬜ 待做 | 第 4 組（原約 51%） |
+| 13 | Platelets and Plasma | ⬜ 待做 | **第 4 組・下一批**（原約 51%） |
 | 14 | Approaches to Clinical Shock | ✅ | PR #14 |
 | 15 | Hemorrhagic Shock | ✅ | PR #14 |
 | 16 | Cardiogenic Shock | ✅ | PR #8 |
@@ -47,14 +47,14 @@
 | 30 | Discontinuing Mechanical Ventilation | ✅ | PR #4 |
 | 31 | Acid-Base Analysis | ✅ | PR #11 |
 | 32 | Lactic Acidosis and Ketoacidosis | ✅ | PR #2 |
-| 33 | Metabolic Alkalosis | ⬜ 待做 | **第 2 組・下一批**（原約 45%） |
+| 33 | Metabolic Alkalosis | ✅ | PR #16 |
 | 34 | Acute Kidney Injury | ✅ | PR #3 |
 | 35 | Sodium | ✅ | PR #11 |
 | 36 | Potassium | ✅ | PR #11 |
 | 37 | Magnesium | ✅ | PR #11 |
 | 38 | Calcium and Phosphorus | ✅ | PR #11 |
 | 39 | Liver Failure | ✅ | PR #5 |
-| 40 | Acute Pancreatitis | ⬜ 待做 | **第 2 組・下一批**（原約 37%） |
+| 40 | Acute Pancreatitis | ✅ | PR #16 |
 | 41 | Abdominal Infections in the ICU | ✅ | PR #5 |
 | 42 | Urinary Tract Infections in the ICU | ✅ | PR #5 |
 | 43 | Thermoregulatory Disorders | ✅ | PR #12 |
@@ -65,9 +65,9 @@
 | 48 | Nutritional Requirements | ✅ | PR #13 |
 | 49 | Enteral Nutrition | ✅ | PR #13 |
 | 50 | Parenteral Nutrition | ✅ | PR #3 |
-| 51 | Adrenal and Thyroid Dysfunction | ⬜ 待做 | **第 2 組・下一批**（原約 44%） |
+| 51 | Adrenal and Thyroid Dysfunction | ✅ | PR #16 |
 | 52 | Pharmaceutical Drug Overdoses | ✅ | PR #13 |
-| 53 | Nonpharmaceutical Poisons | ⬜ 待做 | **第 2 組・下一批**（原約 39%） |
+| 53 | Nonpharmaceutical Poisons | ✅ | PR #16 |
 | 54 | Appendices | — 未收錄 | 視需要再補 |
 
 「原約 X%」是改寫前，舊內容相對原書的份量，用字數粗估。
@@ -75,8 +75,8 @@
 ## 剩餘工作順序
 
 1. ~~**第 1 組**（筆記太薄，12 章）~~：✅ 全部完成（PR #11、#12、#13）
-2. **第 2 組**（中等份量，剩 4 章）：~~CH04、05、14、15~~（PR #14）→ ~~CH21、24、26、28~~（PR #15）→ **CH33、40、51、53（下一批）**
-3. **第 4 組**（份量 50–65%，但仍是舊格式，3 章）：CH01、03、13
+2. ~~**第 2 組**（中等份量，12 章）~~：✅ 全部完成（PR #14、#15、#16）
+3. **第 4 組**（份量 50–65%，但仍是舊格式，3 章）：**CH01、03、13（下一批）**
 4. 視需要補 Ch54 Appendices
 
 ## 寫作規範

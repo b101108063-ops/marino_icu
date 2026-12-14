@@ -4,225 +4,314 @@ specialty: "Critical Care Medicine"
 weight: 53
 chapter: "CH53"
 title: "Nonpharmaceutical Poisons"
+format: "精讀筆記"
 ---
 
-## Chapter 53: Nonpharmaceutical Poisons
+## Chapter 53: Nonpharmaceutical Poisons（精讀筆記）
 
-> "It is astonishing with how little reading a doctor can practice medicine, but it is not astonishing how badly he may do it."
-> — Sir William Osler
+> 本頁是依原書第 53 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 53.x）供對照原書使用。
 
-This chapter describes the toxic syndromes produced by exposure to nonpharmaceutical poisons, including carbon monoxide, cyanide, and the toxic alcohols (methanol and ethylene glycol). They are less common than drug overdoses but can be lethal if not recognized.
-
----
-
-## Introduction
+**本章主軸**：非藥物毒物：**一氧化碳（CO）**、**氰化物**、**毒性醇類（ethylene glycol、methanol）**。比藥物過量少見，但沒認出來就可能致命。
 
 ## 導讀摘要
 
-- **一氧化碳（CO）中毒**：CO對血紅素的親和力為氧氣的 **200倍以上**；臨床表現多樣，**COHb數值與臨床嚴重度相關性差**；**脈搏血氧儀無法區分COHb與oxyhemoglobin**（顯示正常值），需使用 **CO-oximetry** 確診。
-- **CO治療**：100%氧氣吸入（COHb半衰期： room air 320 min → 100% O₂ 74 min）；高流量、加热、加濕鼻導管（最高40 L/min）；高壓氧療效證據不足。
-- **氰化物中毒**：源於煙霧吸入（含CO及HCN）、口服氰化物鹽、**sodium nitroprusside**輸注；抑制**cytochrome oxidase**，阻斷細胞氧化磷酸化，導致**乳酸性酸中毒**；血漿乳酸常 **>10 mmol/L**；首選解毒劑：**Hydroxocobalamin**（5 g IV，cardia arrest時10 g）。
-- **甲醇/乙二醇中毒**：皆由**alcohol dehydrogenase**代謝；乙二醇最終產物為**草酸**（與鈣形成不溶性草酸鈣結晶，沉積於腎小管→急性腎損傷）；甲醇最終產物為**蟻酸**（破壞視網膜/視神經→視力障礙為特徵）。
-- **解毒療程**：首選 **Fomepizole**（15 mg/kg loading，10 mg/kg q12h維持）；血漿濃度 **>20 mg/dL** 或嚴重酸血症（pH <7.1）、顯著器官損傷時需**血液透析**；乙二醇中毒另加 **thiamine** 及 **pyridoxine**；甲醇中毒改用 **Folinic acid**（而非thiamine/pyridoxine）。
+- **CO**：與 Hb 的親和力 > O₂ 的 200 倍，另抑制 myoglobin、cytochrome oxidase、活化嗜中性球；**COHb 與嚴重度相關性差**
+- CO 中毒最常見早期症狀：**頭痛（額部）、頭暈**；cherry-red 皮膚很少見；1–4 週後可能出現**遲發性神經精神後遺症**
+- **Pulse oximetry 會把 COHb 當成 HbO₂（讀值假性偏高）** → 要用 **CO-oximeter**
+- CO 治療：**100% O₂**（COHb 半衰期 320 → 74 分鐘）；高壓氧**沒有令人信服的優勢**；中重度要做 **ECG 與心肌酵素**
+- 火災吸入合併**血行動力學不穩或 lactate ≥ 10** → **經驗性治療氰化物中毒**
+- 氰化物：抑制 cytochrome oxidase → 嚴重 **lactic acidosis**、靜脈血「動脈化」；首選 **hydroxocobalamin 5 g IV**（心跳停止 10 g），可加 **sodium thiosulfate 12.5 g**；**nitrites 禁用於火災吸入**
+- 毒性醇類：**高 AG 代謝性酸中毒 + 高 osmolal gap**，沒有酒味
+- Ethylene glycol：**草酸鈣結晶尿**（約 50%，單水合針狀結晶較特異）、腎衰竭；methanol：**視覺障礙**、基底核病變
+- 治療：**fomepizole**（15 mg/kg → 10 mg/kg q12h），**pH < 7.1 或終端器官損傷 → 透析**；EG 加 thiamine + pyridoxine，methanol 加 **folinic acid**
 
-一氧化碳（CO）是由有機物不完全燃燒產生的。主要來源是房屋火災的煙霧吸入、功能不良的供暖系統和汽車尾氣。觸媒轉化器已將汽車 CO 排放減少了 95% 以上。
-
-### Pathophysiology
-
-CO 與血紅素中的血基質結合（在與氧氣結合的相同位置）產生碳氧血紅素（COHb）。CO 對血紅素的親和力是氧氣的 200 倍以上，而且僅 0.4 mm Hg 的 CO 壓力就可以完全飽和血紅素。
-
-**對氧合的作用：**
-
-- CO 按 COHb 水平比例降低动脉 O₂ 含量
-- CO 將氧合血紅素解離曲線向左移動，損害組織中的氧氣卸載
-- CO 抑制細胞色素氧化酶（損害粒線體 ATP 產生）
-- CO 活化嗜中性球，促進氧化損傷
-
-重要的是，**COHb 水平與臨床嚴重度之間的相關性很差**。
-
-### Clinical Features
-
-- **早期：** 頭痛（通常為額部）、頭暈、嗜睡、噁心、嘔吐、共濟失調、激動、意識混亂、譫妄
-- **嚴重：** 遲鈍或昏迷、全身性癲癇、呼吸衰竭、血液動力學不穩、乳酸性酸中毒
-- **櫻桃紅皮膚顏色：** 經典描述但很少見
-
-### 延遲性神經後遺症
-
-急性 CO 中毒後一至四週，可能出現神經精神症候群，包括精神衰退（判斷力受損、記憶力喪失、認知缺陷）和帕金森症候群。與 COHb 水平的相關性很難建立。
-
-### Diagnosis
-
-**脈搏血氧儀不可靠** — 它無法區分 COHb 和氧合血紅素，給出假性正常讀數。
-
-**CO-oximetry**（8 波長血氧儀）是測量 COHb 水平所必需的：
-
-- 健康非吸煙者：<1% COHb
-- 吸煙者：3–5% 或更高
-- COHb 升高的閾值：非吸煙者 3–4%，吸煙者 10%
-
-### Management
-
-**100% 氧氣吸入：**
-
-- COHb 的消除半衰期在室溫空氣中為 320 分鐘，在 100% O₂ 中為 74 分鐘
-- 在 100% O₂ 中不到 1½ 小時應將 COHb 降至正常
-- 使用高流量、加溫、加濕鼻 O₂（高達 40 L/min）以確保 100% O₂ 輸送
-
-**高壓氧：** 證據不定；沒有說服力優於常壓 O₂ 治療的優勢。
-
-**心臟問題：** 心肌損傷發生於約 40% 的中度至重度 CO 中毒。在所有此類患者中獲取 ECG 和心臟生物標誌物。
-
----
-
-## Cyanide Poisoning
-
-Cyanide 是一種致命毒素。來源包括：
-
-- 房屋火災期間**吸入**氫氰酸氣體（房屋火災同時產生 CO 和 HCN）
-- **口服攝入**氰化鉀或氰化鈉（被胃酸轉換為 HCN）
-- **醫源性**來自 sodium nitroprusside 輸注（含有氰基）
-
-### Pathogenesis
-
-Cyanide 離子對金屬蛋白具有高親和力。主要目標是粒線體電子傳遞鏈中的**細胞色素氧化酶**。Cyanide 抑制細胞色素氧化酶停止氧化能量產生，導致：
-
-- 丙酮酸攝入粒線體受阻
-- 乳酸產生增加和代謝（乳酸）性酸中毒
-- 如果未治療，快速進展到死亡
-
-### Clinical Features
-
-- **早期：** 激動、心搏過速、高血壓、呼吸過快（對代謝性酸中毒的代償反應）
-- **進展：** 意識喪失、心搏過緩、低血壓、心臟停止
-- **實驗室檢查：** 血漿乳酸常 >10 mmol/L；靜脈血液可能呈現「动脉化」（高 PO₂。由於組織 O₂ 利用不足）
-- **煙霧吸入後：** 從症狀發作到心臟停止的時間可能 <5 分鐘
-- **口服攝入後：** 進展可能較慢（分鐘到小時）
-
-### Diagnosis
-
-Cyanide 中毒是臨床診斷。全血 cyanide 水平不能立即獲得。在血液動力學不穩定或血漿乳酸 ≥10 mmol/L 的煙霧吸入受害者中懷疑 cyanide 中毒。
-
-### Treatment
-
-**TABLE 53.1 — Cyanide 解毒劑**
-
-| 解毒劑 | 劑量 | 備註 |
-|---|---|---|
-| **Hydroxocobalamin** | 5 g 靜脈注射超過 15 分鐘；心臟停止時 10 g | **首選解毒劑**；形成 cyanocobalamin（經尿液排泄）；安全；可能引起短暫血壓升高和紅色尿液 |
-| **Sodium thiosulfate** | 12.5 g 靜脈注射，溶於 50 mL 無菌水中 | 將 cyanide 轉換為 thiocyanate（經腎排泄）；與 hydroxocobalamin 一起使用；**腎衰竭時避免**（thiocyanate 是神經毒的） |
-| **Amyl nitrite（吸入劑）** | 吸入 15 秒，休息 15 秒；用新鮮小瓶每 3 分鐘重複 | 靜脈注射不可用時的臨時措施；**煙霧吸入時禁忌**（促進 methemoglobin 形成） |
-
-> **對於血液動力學不穩定或乳酸 ≥10 mmol/L 的煙霧吸入受害者，建議經驗性治療**。
-
----
-
-## Toxic Alcohols
-
-Ethylene glycol 和甲醇是常見的家庭、汽車和工業產品。它們產生以代謝性酸中毒為特徵的有毒症候群。
-
----
-
-### Ethylene Glycol
-
-Ethylene glycol 是汽車防凍液和除冰產品的主要成分。它有甜味，使其成為企圖自殺的方法。
-
-#### Pathogenesis
-
-Ethylene glycol 很容易從 GI tract 吸收；攝入劑量的 80% 在肝臟通過 alcohol dehydrogenase 和乳酸脫氫酶代謝，最終形成**草酸**。關鍵特點：
-
-- 每個反應將 NAD 轉換為 NADH，促進丙酮酸→乳酸轉換（乳酸升高）
-- 中間酸導致代謝性酸中毒，陰離子隙升高
-- 草酸與鈣結合形成**不溶性草酸鈣結晶**，沉積於組織中（尤其是腎小管），導致腎小管損傷
-
-#### Clinical Features
-
-- **早期：** 噁心、嘔吐、明顯醉酒（呼吸中沒有酒精氣味）
-- **嚴重：** 意識減退、昏迷、全身性癲癇、腎衰竭（可能是晚期發現，攝入後 24 小時）、肺水腫、心血管衰竭
-
-#### Laboratory Findings
-
-- 代謝性酸中毒，陰離子隙升高（乙醇酸和草酸）
-- 滲透壓隙升高
-- 血清乳酸升高（可能有誤導性——高陰離子隙可能被錯誤地歸因於乳酸）
-- **草酸鈣結晶尿**（約 50% 的病例）：薄單水合物結晶比盒形二水合物結晶更具特徵性
-
-#### Plasma Levels
-
-- Ethylene glycol 水平 >20 mg/dL 有毒
-- 乙醇酸水平 >8 mmol/L 被提議為血液透析的適應症
-
-#### Treatment
-
-**TABLE 53.2 — 有毒酒精中毒的 Fomepizole 劑量**
-
-| 步驟 | 劑量 |
+| 關鍵數值 | 內容 |
 |---|---|
-| 負載劑量 | 15 mg/kg 靜脈注射 |
-| 維持 | 每 12 小時 10 mg/kg 靜脈注射，持續 4 次劑量 |
-| 如果 4 次劑量後水平 >20 mg/dL | 增加至每 12 小時 15 mg/kg |
-| 合併血液透析 | 每 4 小時 15 mg/kg |
-| 繼續直到 | 有毒酒精水平 <20 mg/dL；pH 正常；患者無症狀 |
-
-**血液透析：** 適應於嚴重酸血症（pH <7.1）、顯著終端器官損傷的證據（昏迷、癲癇、腎功能不全）。可能需要多次。
-
-**輔助：** Thiamine 100 mg 靜脈注射，每日一次，和 pyridoxine 100 mg 靜脈注射，每日一次（將乙醇酸轉向無毒代謝物）。
-
----
-
-### Methanol
-
-Methanol（木醇）存在於蟲膠、清漆、 paint remover、風擋清洗液和固體烹飪燃料（如 Sterno®）中。
-
-#### Pathogenesis
-
-Methanol 被 alcohol dehydrogenase 代謝為**蟻酸**，它：
-
-- 容易解離，產生高陰離子隙的代謝性酸中毒
-- 抑制細胞色素氧化酶，阻斷氧化能量產生
-- 特別損害視網膜、視神經和基底神經節
-
-#### Clinical Features
-
-- **早期（6 小時內）：** 明顯醉酒，無乙醇氣味
-- **後期（6–24 小時）：** 視覺障礙（暗點、視力模糊、完全失明）、意識減退、昏迷、全身性癲癇
-- **視網膜檢查：** 乳頭水腫和瀰漫性視網膜水腫
-- 視覺障礙是**甲醇中毒的特徵**（不見於 ethylene glycol）
-
-#### Laboratory Findings
-
-- 代謝性酸中毒，高陰離子隙，高滲透壓隙
-- **無結晶尿**（不同於 ethylene glycol）
-- 血漿甲醇檢測：水平 >20 mg/dL 有毒
-
-#### Treatment
-
-與 ethylene glycol 中毒相同，但有以下不同：
-
-1. **視力損害**是甲醇中毒中透析的適應症
-2. **Folinic acid**（leucovorin）用於代替 thiamine/pyridoxine：1 mg/kg 靜脈注射（最大 50 mg），每 4 小時一次。如果 folinic acid 不可用，使用 folic acid。
+| CO 與 Hb 親和力 | > O₂ 的 200 倍；PCO 0.4 mm Hg 就能讓 Hb 飽和 |
+| COHb 正常 | 不吸菸 < 1%；吸菸者 3–5% 或更高 |
+| COHb 升高門檻 | 不吸菸 3–4%；吸菸 10% |
+| COHb 半衰期 | 室內空氣 320 分鐘；100% O₂ 74 分鐘 |
+| HFNO | 最高約 40 L/min，確保接近 100% O₂ |
+| CO 中重度心肌損傷 | 近 40% |
+| 氰化物經驗治療門檻 | 火災吸入 + 血行動力學不穩，或 lactate ≥ 10 mmol/L |
+| 火災吸入氰化物進展 | 從症狀到心跳停止可 < 5 分鐘 |
+| Hydroxocobalamin | 5 g IV 15 分鐘；危及生命再 5 g；心跳停止 10 g |
+| Sodium thiosulfate | 12.5 g/50 mL 滅菌水 IV |
+| Amyl nitrite | 吸 15 秒、休 15 秒；每 3 分鐘換新安瓿（0.3 mL） |
+| EG 經肝代謝 | 80% |
+| 毒性醇類中毒濃度 | > 20 mg/dL |
+| Glycolic acid 透析門檻 | > 8 mmol/L（提議） |
+| EG 草酸鈣結晶尿 | 約 50% |
+| Methanol 基底核低密度病灶 | CT 約 64% |
+| Fomepizole | 15 mg/kg loading → 10 mg/kg q12h × 4 劑 |
+| 立即透析 | pH < 7.1，或明顯終端器官損傷（methanol 另加視覺障礙） |
+| EG 輔助 | Thiamine 100 mg IV qd + pyridoxine 100 mg IV qd |
+| Methanol 輔助 | Folinic acid 1 mg/kg IV（最多 50 mg）q4h |
 
 ---
 
-## A Final Word
+### 一、一氧化碳（CO）
 
-Key points from this chapter:
+- 有機物**不完全燃燒**的產物（再氧化一次就是 CO₂：2CO + O₂ → 2CO₂）
+- 主要來源：**火災煙霧**、運作不良的暖氣系統、汽車廢氣
+- 汽車強制裝設觸媒轉換器（CO → CO₂）後，CO 排放減少 > 95%
 
-1. **Carbon monoxide poisoning can be missed** if you rely on pulse oximetry. CO-oximetry is required to detect elevated COHb.
+#### 病理生理
 
-2. **Smoke inhalation victims** with severe lactic acidosis or hemodynamic instability should be treated empirically for cyanide poisoning.
+- CO 結合 Hb 的 heme（與 O₂ 相同位置）形成 **COHb**
+- 親和力**超過 O₂ 的 200 倍**；CO 分壓只要 **0.4 mm Hg** 就能讓 Hb 完全飽和
 
-3. **Methanol and ethylene glycol poisoning** should be considered in any patient with a high-anion-gap metabolic acidosis of unclear etiology.
+**對氧合的影響（Figure 53.1）**
 
-4. **Calcium oxalate monohydrate crystals** in urine support the diagnosis of ethylene glycol poisoning.
+- 比較正常 Hb 與 **50% COHb** 的氧解離曲線（縱軸用 O₂ 含量）：
+  - 動脈 O₂ 含量（A 點）隨 COHb 增加而成比例下降
+  - 假設動靜脈 O₂ 含量差同為 5 mL/dL，COHb 存在時**靜脈 PO₂（≈ 組織 PO₂）低很多**
+- → 間接證據：CO 中毒**損害組織氧合**
+
+**其他作用**
+
+- 抑制其他含 heme 蛋白：**myoglobin**（肌肉 O₂ 儲存）、**cytochrome oxidase**（mitochondria 氧化性 ATP 生成）→ 都促使轉向無氧代謝
+- **活化嗜中性球** → ROS 造成氧化性組織傷害（Ch17、Figure 17.1）
+- 這些作用可能很重要，因為 **COHb 與臨床嚴重度相關性差**
+
+#### 臨床表現（多變、不具特異性）
+
+1. **頭痛（通常額部）與頭暈**最常見，可伴隨嗜睡、噁心、嘔吐；暴露增加後出現 ataxia、躁動、意識改變（混亂、譫妄）
+2. 嚴重：意識遲鈍或昏迷、全身性 seizure、呼吸衰竭（常為 **ARDS**）、血行動力學不穩、**lactic acidosis**
+3. 典型的 **cherry-red 皮膚**（COHb 比 HbO₂ 更鮮紅）其實**很少見**
+
+**遲發性神經後遺症**
+
+- 急性中毒後 **1–4 週**，可能出現神經精神症候群：心智退化（判斷力受損、記憶喪失、認知缺損）、**parkinsonism**
+- 元兇不明，與 COHb 濃度的相關性難以確立
+
+#### 診斷
+
+- **無法單靠症狀**診斷，需要**血中 COHb 升高**的證據
+
+**COHb 量測**（oximetry，詳見 Ch7）
+
+1. **Pulse oximetry 不可靠**：只用 2 個波長；在 **660 nm** COHb 與 HbO₂ 的吸光很相似（Figure 7.1）→ COHb 被當成 HbO₂ → **讀值假性偏高**
+2. 需要 **8 波長的 CO-oximeter**（多數臨床檢驗室都有）：量測各種 Hb 型態，各以佔總 Hb 的百分比表示
+
+- 正常：**不吸菸 < 1%**；**吸菸者 3–5%** 或更高
+- 升高門檻：**不吸菸 3–4%**、**吸菸 10%**
+
+#### 處置
+
+- **吸 100% O₂**
+- COHb 半衰期：室內空氣 **320 分鐘**、100% O₂ **74 分鐘** → 吸 100% O₂ 不到 1.5 小時應可降到正常
+- 為確保接近 100% O₂，**HFNO**（加溫加濕、最高約 40 L/min）似乎是最好的選擇（Ch25、Figure 25.5）
+
+**高壓氧**
+
+- 1970 年代起就有研究，部分證據顯示可能降低遲發性神經精神後遺症
+- 但整體經驗**沒有令人信服的證據**顯示優於常壓 O₂
+
+**心臟**
+
+- 中重度 CO 中毒**近 40%** 有心肌損傷，是**預後不良**指標
+- → 中重度 CO 中毒都建議做 **ECG 與心肌酵素**
+
+**合併氰化物中毒**
+
+- 火災同時產生**氰化氫**與 CO
+- 火災吸入者**血行動力學不穩或血清 lactate ≥ 10 mmol/L** → 建議**經驗性治療氰化物中毒**（見下）
 
 ---
 
-## References
+### 二、氰化物中毒
 
-1. U.S. Department of Health and Human Services. Toxicological profile for carbon monoxide. 2024.
-2. Hampson NB, et al. Practice recommendations in the diagnosis, management, and prevention of carbon monoxide poisoning. *Am J Resp Crit Care Med* 2012; 186:1095–1101.
-3. Anseeuw K, et al. Cyanide poisoning by fire smoke inhalation. *Eur J Emerg Med* 2013; 20:2–9.
-4. Ross JA, et al. Toxic alcohols. *Crit Care Clin* 2021; 37:643–656.
-5. Kruse PA. Methanol and ethylene glycol intoxication. *Crit Care Clin* 2012; 28:661–711.
+- 惡名昭彰的毒物：納粹以氰化氫（Zyklon-B）大屠殺；1978 年蓋亞那 Jonestown 以含氰化物的果汁造成 900 多人死亡
+- 主要來源：
+  - **家庭火災**吸入氰化氫
+  - **口服**氰化鉀或氰化鈉（胃酸轉成氰化氫）
+  - **醫源性**：**sodium nitroprusside** 輸注（絕不能忽略）
 
-**Additional references as cited in source text.**
+#### 致病機轉（Figure 53.2）
+
+- 氰離子對金屬蛋白親和力高，包括 **cytochrome oxidase** 與 methemoglobin 中的 **Fe³⁺**
+- Cytochrome oxidase 是電子傳遞鏈最後一個酵素（把 O₂ 還原成水）→ 被抑制後 **mitochondria 氧化性能量生成停止**
+- Pyruvate 無法進入 mitochondria → **lactate 大量產生** → 漸進性 **lactic acidosis**（氰化物中毒的特徵）
+- 不矯正常致命
+
+#### 臨床表現
+
+- 早期：躁動、心搏過速、高血壓、呼吸急促（代謝性酸中毒的代償期）
+- 常進展為：意識喪失、心搏過緩、低血壓、心跳停止
+- **Lactate 常很高（> 10 mmol/L）**
+- 組織 O₂ 利用大幅下降 → **靜脈血看起來「動脈化」**（PO₂ 高）
+- **火災吸入後進展很快**：從症狀出現到心跳停止可 **< 5 分鐘**；口服則可能慢很多（數分鐘到數小時）
+
+#### 診斷
+
+- **臨床診斷**
+- 全血氰化物濃度可作為記錄，但結果不會立刻出來，而解毒劑必須快速給予
+- 火災吸入者特別困難：許多表現與 CO 中毒無法區分
+- **火災吸入 + 血行動力學不穩或 lactate > 10** → 懷疑氰化物；但火災吸入後可能**沒時間等 lactate**
+
+#### 治療
+
+**解毒劑（Table 53.1）**
+
+| 解毒劑 | 劑量 | 重點 |
+|---|---|---|
+| **Hydroxocobalamin** | **5 g IV 15 分鐘**；**心跳停止 10 g** | **首選**；尿液可呈紅色數天 |
+| **Sodium thiosulfate** | **12.5 g 溶於 50 mL 滅菌水 IV** | 與 hydroxocobalamin 併用；**腎衰竭不要用** |
+| **Amyl nitrite（吸入）** | 吸 15 秒、休 15 秒，需要時重複；每 3 分鐘換新安瓿（0.3 mL） | 只在**沒有 IV 時暫時**使用；**火災吸入禁用** |
+
+- 最有效的解毒劑都要 IV，可能造成危險的延遲（尤其火災吸入者）
+
+**Hydroxocobalamin**
+
+- 含鈷的 vitamin B12 前驅物，與氰化物結合成 **cyanocobalamin** 從尿排出
+- **5 g IV 15 分鐘**；危及生命者**再給 5 g**
+- 一般安全；可短暫升高血壓；尿液與其他體液**變紅數天**
+
+**Sodium thiosulfate**
+
+- 把氰化物轉成 **thiocyanate**（SCN），經腎臟清除
+- 可與 hydroxocobalamin 併用；**12.5 g IV**（溶於 50 mL 滅菌水）
+- **腎衰竭不建議**：thiocyanate 是神經毒素，腎衰竭時堆積可造成**急性精神病**
+
+**Nitrites**
+
+- 促進 **methemoglobin**（Hb-Fe³⁺）形成，與氰化物結合成 cyanmethemoglobin，之後再與 thiosulfate 反應清除 → 應與 thiosulfate 併用
+- 副作用多；**火災吸入禁用**（methemoglobin 加重組織缺氧）
+- 唯一角色：沒有 IV 時**暫時**吸入 amyl nitrite
+
+**解毒劑組**
+
+1. **Cyanokit®**：5 g hydroxocobalamin 粉劑；**沒有稀釋液、沒有第二劑**，也沒有 thiosulfate 或 amyl nitrite
+2. **Cyanide Antidote Kit**：2 瓶 sodium thiosulfate（每瓶 12.5 g/50 mL）+ 12 支 amyl nitrite 吸入安瓿（0.3 mL）
+
+- Marino：如果所有解毒劑都在同一組裡就好了
+
+---
+
+### 三、毒性醇類
+
+- **Ethylene glycol** 與 **methanol** 常見於家用、汽車與工業產品，都造成**代謝性酸中毒**
+- 叫「toxic alcohols」是誤稱：好像 ethanol 沒有毒
+
+#### Ethylene glycol（EG）
+
+- 許多汽車**防凍劑**、除冰劑的主成分；**味道甜**，常被用於自殺
+
+**致病機轉（Figure 53.3）**
+
+- 腸胃道快速吸收，**80%** 在肝臟代謝
+- 經 **alcohol dehydrogenase**、lactate dehydrogenase 產生一連串酸，最後是 **oxalic acid**
+- 每一步都把 NAD 轉成 NADH → 促進 pyruvate → lactate → **lactate 也會升高**
+- 中間代謝物都是**強酸**（容易解離）→ 代謝性酸中毒
+- **Oxalic acid + calcium → 不溶的草酸鈣結晶**，沉積於多處組織，**腎小管尤其明顯** → 腎小管損傷；尿液鏡檢可見
+
+**臨床表現**
+
+- 早期：噁心、嘔吐、**看起來像喝醉**（意識改變、口齒不清、ataxia）；EG 無味 → **呼氣沒有酒味**
+- 嚴重：意識下降、昏迷、全身性 seizure、**腎衰竭**、肺水腫、循環衰竭
+- 腎衰竭可能較晚出現（服用後 **24 小時**）
+
+**檢驗**
+
+- **高 AG 代謝性酸中毒**（glycolic acid、oxalic acid）+ **高 osmolal gap**（Ch31）
+- Lactate 可能升高 → ⚠️ 可能誤把高 AG 酸中毒歸因於 lactate
+- 血中 EG 與 glycolic acid 可檢驗，但不易立即取得 → **急性處置依臨床判斷**，但仍應送驗確認
+- **EG > 20 mg/dL** 視為中毒；**glycolic acid** 更能預測嚴重度，**> 8 mmol/L** 被提議為透析適應症
+
+**結晶尿（Figure 53.4）**
+
+- 約 **50%** 可見草酸鈣結晶
+- 有結晶**不特異**，但**形狀**較特異：**細長針狀的單水合（monohydrate）結晶**比方盒狀的雙水合（dihydrate）結晶更具代表性
+- 多數醫院**不常規**看結晶 → 送尿時要**特別要求找結晶**
+
+**治療**
+
+**Fomepizole**
+
+- 抑制 **alcohol dehydrogenase**（EG 代謝第一步）
+- **服用 4 小時內**開始效果最好
+- 持續到血中毒性醇類 **< 20 mg/dL** 且代謝性酸中毒緩解
+
+**Fomepizole 劑量（Table 53.2，EG 與 methanol 相同）**
+
+1. **IV loading 15 mg/kg**
+2. 接著 **10 mg/kg IV q12h × 4 劑**
+3. 4 劑後濃度仍 **> 20 mg/dL** → 改 **15 mg/kg IV q12h**，直到：
+   - 毒性醇類 < 20 mg/dL
+   - 血漿 pH 正常
+   - 病人無症狀
+4. 需要**一次以上透析** → 改 **15 mg/kg IV q4h**，直到不再需要透析
+
+**透析**
+
+- 加速清除 EG 及其所有代謝物
+- **立即透析**：**嚴重酸血症（pH < 7.1）**、明顯**終端器官損傷**（昏迷、seizure、腎功能不全）
+- 可能需要多次，fomepizole 劑量依上表調整
+
+**輔助**
+
+- **Thiamine 100 mg IV qd** + **pyridoxine 100 mg IV qd**：把 glyoxylic acid 導向**無毒**代謝物（Figure 53.3）
+
+#### Methanol
+
+- 又稱 **wood alcohol**（最早從木材蒸餾而來）
+- 見於蟲膠、亮光漆、去漆劑或稀釋劑、**擋風玻璃清潔液**、固體燃料（如 Sterno）
+
+**致病機轉**
+
+- 上消化道快速吸收，肝臟 **alcohol dehydrogenase** 代謝
+- 主要代謝物 **formic acid**：強酸 → 高 AG 代謝性酸中毒
+- Formic acid 也是**粒線體毒素**：抑制 cytochrome oxidase、阻斷氧化性能量生成
+- 特別容易受損：**視網膜、視神經、基底核**；一項研究中 **64%** 的病人 CT 有**基底核低密度病灶**
+- 也像 EG 一樣促進 pyruvate → lactate，formic acid 的毒性使 lactate 再增加
+
+**臨床表現**
+
+- 早期（服用 **6 小時內**）：像喝醉但**沒有酒味**（同 EG）
+- 晚期（**6–24 小時**）：**視覺障礙**（暗點、視力模糊、完全失明）、意識下降、昏迷、全身性 seizure
+- 眼底：**視神經乳頭水腫**、瀰漫性視網膜水腫
+- **視覺障礙是 methanol 的特徵**，EG 沒有
+
+**檢驗**
+
+- 代謝性酸中毒、**高 AG**、**高 osmolal gap**（同 EG）
+- **沒有結晶尿**
+- 血中 methanol **> 20 mg/dL** 視為中毒；但結果不會即時出來，**不用來決定是否開始治療**
+
+**治療**
+
+與 EG 相同，但：
+1. **視覺障礙**也是**透析適應症**
+2. 輔助治療用 **folinic acid**，不用 thiamine 與 pyridoxine
+
+**Folinic acid（leucovorin）**
+
+- 把 formic acid 轉成無毒代謝物
+- **1 mg/kg IV（最多 50 mg）q4h**
+- 沒有 folinic acid 時用 **folic acid**
+
+---
+
+### 四、A Final Word：重點回顧
+
+1. 依賴 **pulse oximetry** 偵測氧飽和下降，會**漏掉 CO 中毒**；要用多數檢驗室都有的 **8 波長 CO-oximeter** 驗 COHb
+2. 火災吸入者有**嚴重 lactic acidosis 或血行動力學不穩** → **經驗性治療氰化物中毒**
+3. 任何**原因不明的高 AG 代謝性酸中毒**，都要想到 **methanol 與 ethylene glycol**
+4. 懷疑 EG 時，檢查尿中**草酸鈣單水合結晶**可提供佐證
+
+---
+
+### 延伸閱讀（原書引用的綜論與指引，節選）
+
+- Chenoweth JA, et al. Carbon monoxide poisoning. *Crit Care Clin* 2021; 37:657–672.
+- Guzman JA. Carbon monoxide poisoning. *Crit Care Clin* 2012; 28:537–548.
+- Buckley NA, et al. Hyperbaric oxygen for carbon monoxide poisoning. *Cochrane Database Syst Rev* 2011; CD002041.
+- Henry CR, et al. Myocardial injury and long-term mortality following moderate to severe carbon monoxide poisoning. *JAMA* 2006; 295:398–402.
+- Anseeuw K, et al. Cyanide poisoning by fire smoke inhalation: a European expert consensus. *Eur J Emerg Med* 2013; 20:2–9.
+- Hendry-Hofer TB, et al. A review on ingested cyanide: risks, clinical presentation, diagnostics, and treatment challenges. *J Med Toxicol* 2019; 15:128–133.
+- Ross JA, et al. Toxic alcohols. *Crit Care Clin* 2021; 37:643–656.
+- Porter WH, et al. Ethylene glycol toxicity: the role of serum glycolic acid in hemodialysis. *J Toxicol Clin Toxicol* 2001; 39:607–615.
+- Kruse JA. Methanol and ethylene glycol intoxication. *Crit Care Clin* 2012; 28:661–711.
+
+完整文獻清單請見原書第 53 章。

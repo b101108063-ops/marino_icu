@@ -4,221 +4,321 @@ specialty: "Critical Care Medicine"
 weight: 51
 chapter: "CH51"
 title: "Adrenal and Thyroid Dysfunction"
+format: "精讀筆記"
 ---
 
-## Chapter 51: Adrenal and Thyroid Dysfunction
+## Chapter 51: Adrenal and Thyroid Dysfunction（精讀筆記）
 
-> "Judge a tree from its fruit, not from its leaves."
-> — Euripides
+> 本頁是依原書第 51 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 51.x）供對照原書使用。
 
-Adrenal and thyroid disorders are rarely the primary reason for admission to an ICU. However, critical illness can influence adrenal and thyroid function, and this influence may have a negative impact on patient outcomes. This chapter describes the spectrum of adrenal and thyroid disorders occurring in critically ill patients and how critical illness affects adrenal and thyroid function.
-
----
-
-## Introduction
+**本章主軸**：腎上腺與甲狀腺疾病很少是進 ICU 的主因，但重症會影響兩者的功能。本章整理 **CIRCI**（重症相關腎上腺皮質功能不足）的診斷與治療、甲狀腺功能檢查的判讀、甲狀腺毒症與 thyroid storm、甲狀腺低下與 myxedema coma，以及 euthyroid sick。Marino 的結論：這些交互作用**臨床意義不大**。
 
 ## 導讀摘要
 
-- **Critical Illness-Related Corticosteroid Insufficiency（CIRCI）**：ICU發生率 **10–20%**，敗血性休克可達 **60%**；主要表現為**頑固性低血壓**（對 volume resuscitation 無效）；診斷：random cortisol <10 mcg/dL 或 ACTH刺激後 cortisol 增加 <9 mcg/dL；治療：**hydrocortisone 200–300 mg/day IV**。
-- **甲狀腺功能異常**：ICU患者中高達 **90%** 甲狀腺功能實驗室數值異常，但多數為**非甲狀腺疾病症候群**（Euthyroid Sick Syndrome），無需治療。
-- **甲狀腺風暴**（Thyroid Storm）：死亡率達 **25%**，特徵為超高燒（>104°F）、意識障礙、嚴重心動過速；治療：**propranolol**（首選，阻止T4→T3）、**PTU**（抑制甲狀腺素合成）、**potassium iodide**（阻斷甲狀腺素釋放）、**dexamethasone**（同樣阻止T4→T3）。
-- **甲狀腺機能低下/黏液水腫昏迷**（Myxedema Coma）：首選 **levothyroxine**（200–400 mcg IV loading，之後 50–100 mcg/day IV）；需先給予 **hydrocortisone**（100 mg IV q8h）以防腎上腺危機。
-- **正常甲狀腺病態症候群**（Euthyroid Sick）：低游離T3（重症可達30–50%患者同時低T3/T4），TSH正常，**不建議治療**。
+- CIRCI 在重症 10–20%，**severe sepsis / septic shock 可達 60%**；多為**下視丘—腦下垂體層級**抑制（可達 75%）
+- 主要表現：**補液無效的低血壓**；低鈉、高鉀在 CIRCI 不常見
+- 診斷：**隨機 cortisol < 10 μg/dL** 或 ACTH 250 μg 後**上升 < 9 μg/dL**；≥ 35 視為足夠；**septic shock 不需驗 cortisol**，補液與中等劑量升壓劑無效就試 hydrocortisone
+- 治療：**hydrocortisone 200–300 mg/day（100 mg q8h）**，fludrocortisone 可選；停藥要緩慢減量
+- 甲狀腺：重症病人**高達 90%** 甲狀腺功能檢查異常，多為**非甲狀腺疾病**；**TSH** 是最可靠的檢查，**TSH 正常可排除甲亢**
+- **Thyroid storm**：高燒、譫妄、心搏過速合併高輸出心衰竭，死亡率可達 25% → **propranolol、PTU、碘（PTU 之後）、hydrocortisone**、補液、處理誘因
+- **Myxedema coma**：**先給 hydrocortisone**，再 **levothyroxine 200–400 μg IV**，可加 **T3**；死亡率可達 60%
+- **Euthyroid sick** 不需治療
 
-## Adrenal Suppression in the ICU
-
-腎上腺在對 stress 的適應反應中起主要作用：
-
-- **腎上腺皮質：** 釋放 glucocorticoids（促進葡萄糖可用性）和 mineralocorticoids（維持細胞外液體積）
-- **腎上腺髓質：** 釋放 catecholamines（支持循環）
-
-這種腎上腺反應的減弱或喪失導致血液動力學不穩、容量耗竭和能量代謝缺陷。Adrenal insufficiency 可以保持沉默，直到腎上腺被呼籲響應生理性 stress——此時它成為加速急性、危及生命的疾病進展的隱蔽催化劑。
-
-### Adrenal Physiology
-
-腎上腺的活動由以下調節：
-
-- 來自下視丘的 **CRH**（促皮質素釋放激素）
-- 來自腦下垂體前葉的 **ACTH**（促皮質素）
-
-### Cortisol
-
-Cortisol（hydrocortisone）是腎上腺皮質釋放的主要 glucocorticoid：
-
-- 正常每日產生：15–25 mg/day
-- 最大生理性 stress 期間：高達 350 mg/day
-
-**血漿 cortisol：** 約 90% 與皮質類固醇結合球蛋白（CBG）和白蛋白結合；10% 是游離的（生物活性）。商業檢測測量總 cortisol。急性疾病期間血漿 CBG 水平可下降多達 50%，這可能影響解讀。
-
-### Critical Illness-Related Corticosteroid Insufficiency (CIRCI)
-
-Adrenal insufficiency 在重症患者中很常見（整體發生率：10–20%；嚴重 sepsis 和敗血性休克中高達 60%）。CIRCI 中涉及的機制是複雜的。全身性發炎反應起主要作用，而在嚴重 sepsis 和敗血性休克患者中，下視丘-腦下垂體水平的抑制佔病例的至高 75%。
-
-**易感條件：**
-
-- **感染性：** 嚴重 sepsis、敗血性休克、HIV infection、全身性黴菌 infection、腦膜炎球菌血症（腎上腺出血）
-- **非感染性：** 突然停用慢性 steroid 治療、DIC 或抗凝治療引起的腎上腺出血、抑制 cortisol 合成的藥物（etomidate、ketoconazole）或加速 cortisol 代謝的藥物（phenytoin、rifampin）
-
-**臨床表現：**
-
-- 對容量復甦**頑固的 hypotension** — 主要表現
-- 注意：慢性 adrenal insufficiency 的典型電解質異常（低鈉血症、高鉀血症）在 CIRCI 中**不常見**
-
-**診斷：**
-
-在重症患者中診斷 adrenal suppression 是具有挑戰性的。快速 ACTH 刺激試驗可以在一天中的任何時間進行：
-
-1. 獲取基準（隨機）血漿 cortisol。
-2. 給予合成 ACTH（cosyntropin）250 mcg 靜脈注射。
-3. 60 分鐘後再次獲取血漿 cortisol。
-
-**診斷標準：**
-
-1. 隨機血漿 cortisol 水平 <10 mcg/dL，或 ACTH 注射後血漿 cortisol 增加 <9 mcg/dL，提示 adrenal suppression。
-2. 在敗血性休克患者中，血漿 cortisol 水平**對於識別可能受益於皮質類固醇治療的患者不是必需的**。當 hypotension 對容量復甦和中度 vasopressor 劑量頑固時，建議嘗試靜脈注射 hydrocortisone。
-
-**附加說明：**
-
-- 隨機血漿 cortisol ≥35 mcg/dL 表示腎上腺功能正常或足夠。
-- 對 ACTH 的正常反應（增加 ≥9 mcg/dL）不能排除下視丘-腦下垂體功能障礙引起的繼發性 adrenal suppression。需要血漿 ACTH 水平來診斷繼發性 adrenal insufficiency。
-
-**治療：**
-
-**TABLE 51.1 — Critical Illness-Related Corticosteroid Insufficiency 的治療**
-
-| 適應症 | 治療 |
+| 關鍵數值 | 內容 |
 |---|---|
-| 相對 adrenal insufficiency | Hydrocortisone 200–300 mg/day 靜脈注射（持續或分次劑量） |
-| 需要 vasopressors 的敗血性休克 | Hydrocortisone 200 mg/day 靜脈注射 + fludrocortisone 0.05 mg/day 口服（可選） |
-| Thyroid storm | PTU + potassium iodide + dexamethasone |
-| Myxedema coma | Levothyroxine 300–500 mcg 靜脈注射負載，然後 50–100 mcg/day 靜脈注射 |
+| Cortisol 分泌 | 平常 15–25 mg/day；最大壓力可達 350 mg/day |
+| 血漿 cortisol | 約 90% 與 CBG、albumin 結合；急性病時 CBG 可降 50% |
+| CIRCI | 重症 10–20%；severe sepsis/septic shock 可達 60% |
+| Rapid ACTH test | Cosyntropin 250 μg IV，60 分鐘後再驗 |
+| CIRCI 診斷 | 隨機 cortisol < 10 μg/dL；或 ACTH 後上升 < 9 μg/dL |
+| 腎上腺功能足夠 | 隨機 cortisol ≥ 35 μg/dL |
+| Hydrocortisone | 200–300 mg/day（100 mg q8h）；fludrocortisone 50 μg PO qd 可選 |
+| 甲功異常 | 重症高達 90% |
+| Free T4 / TSH 正常值 | 0.8–1.8 ng/dL / 0.3–4.5 mU/L |
+| Thyroid storm 死亡率 | 可達 25% |
+| Thyroid storm hydrocortisone | 300 mg IV loading，之後 100 mg q8h |
+| Euthyroid sick | ICU 30–50%（free T3 與 free T4 都低） |
+| Levothyroxine（一般） | 1.5–1.8 μg/kg/day 起始；常用 75–150 μg/day |
+| Myxedema coma 死亡率 | 可達 60% |
 
 ---
 
-## Evaluation of Thyroid Function
+### 一、ICU 中的腎上腺抑制
 
-甲狀腺功能的實驗室檢查在多達 90% 的重症患者中可能異常。在大多數情況下，這種異常是非甲狀腺（全身性）疾病的後果，而非病理性甲狀腺疾病。
+- 腎上腺在**壓力適應**中扮演重要角色：
+  - **皮質**：glucocorticoid（增加葡萄糖可用性）、mineralocorticoid（維持細胞外液）
+  - **髓質**：catecholamine（支持循環）
+- 反應減弱或喪失 → 血行動力學不穩、容積不足、能量代謝缺陷
+- 腎上腺功能不足平時可能**沒有表現**，直到需要因應生理壓力時才顯現，成為加速急性致命疾病惡化的**隱性催化劑**
 
-### Key Hormones
+#### 腎上腺活性（Figure 51.1）
 
-- **Thyroxine (T4)：** 甲狀腺分泌的主要激素
-- **Triiodothyronine (T3)：** 活性形式；在甲狀腺外組織由 T4 脫碘形成
-- **甲狀腺刺激激素（TSH）：** 評估甲狀腺疾病最可靠的檢查；區分原發性和繼發性甲狀腺疾病，並識別甲狀腺外的影響
+- 下視丘 **CRH** → 腦下垂體前葉 **ACTH** → 腎上腺
+- 功能不足可來自**下視丘—腦下垂體層級**抑制，或**腎上腺本身**
 
-T3 和 T4 都廣泛地（>99%）與血漿蛋白質（尤其是甲狀腺素結合球蛋白）結合。不到 1% 是游離的和具有生物活性的。在急性疾病患者中，游離 T4 水平比總 T4 更可靠。
+**Cortisol**
 
-### 甲狀腺功能檢查異常的模式
+- 腎上腺皮質主要的 glucocorticoid
+- 平常（無壓力）每天 **15–25 mg**，最大生理壓力時可達 **350 mg/day**
 
-**TABLE 51.2 — 甲狀腺功能檢查異常的模式**
+**血漿 cortisol**
 
-| 情況 | T3 / T4 | TSH | 參考範圍 |
+- 約 **90%** 與 **CBG** 及 albumin 結合，**10%** 為游離（有活性）
+- 一般檢驗量的是**總 cortisol**（結合 + 游離）
+- 急性病時 **CBG 可下降 50%** → 總 cortisol 可能誤導
+- 游離與總 cortisol 的相關性研究結果不一；但游離 cortisol 不易取得 → 仍建議用**總 cortisol**
+
+#### 重症病人
+
+- 腎上腺功能不足整體 **10–20%**，**severe sepsis 與 septic shock 可達 60%**
+- 通常**可逆**，稱為 **critical illness–related corticosteroid insufficiency（CIRCI）**
+- 機轉複雜、未完全明瞭；**全身性發炎反應**扮演重要角色
+- **下視丘—腦下垂體層級**抑制特別明顯：在 severe sepsis 與 septic shock 中可佔 **75%**
+
+**誘發狀況**
+
+- **感染**：severe sepsis / septic shock（最主要）；HIV、全身性黴菌感染、**meningococcemia**（可造成腎上腺出血）
+- **非感染**：
+  1. 長期類固醇**突然停用**
+  2. DIC 或抗凝治療造成**腎上腺出血**
+  3. 藥物：抑制 cortisol 合成（**etomidate、ketoconazole**）、加速 cortisol 代謝（**phenytoin、rifampin**）
+
+**臨床表現**
+
+- 主要：**補液無效的低血壓**
+- 慢性腎上腺功能不足典型的**低鈉、高鉀**，在 CIRCI **不常見**
+
+#### 診斷
+
+- ICU 病人**血壓不穩**，或**不明原因、補液無效的低血壓**時應懷疑
+
+**Rapid ACTH stimulation test**
+
+- 很普遍但常不必要；任何時間都可做
+- 先抽**基準（隨機）cortisol** → 給 **cosyntropin 250 μg IV** → **60 分鐘**後再抽 cortisol
+
+**診斷標準（目前共識）**
+
+1. 最佳預測指標：**隨機 cortisol < 10 μg/dL**，或 ACTH 250 μg 後 **cortisol 上升 < 9 μg/dL**
+2. **Septic shock 病人不需驗 cortisol** 來決定誰可能受益於類固醇：**補液與中等劑量升壓劑仍無效的低血壓**，就建議試用 IV hydrocortisone
+
+**常見做法**
+
+- 不做 ACTH test，只看**隨機 cortisol**（septic shock 除外）：
+  - **≥ 35 μg/dL** → 腎上腺功能正常或足夠
+  - **< 10 μg/dL** → 腎上腺抑制
+  - 介於中間 → 再做 ACTH test
+- ⚠️ ACTH test 正常（上升 ≥ 9）**不能排除下視丘—腦下垂體造成的次發性抑制**（在 ICU 可能比想像中常見）
+- 診斷次發性腎上腺功能不足需要**血漿 ACTH**，但 ICU 很少驗（原因不明）
+
+#### 治療
+
+- **Hydrocortisone IV 200–300 mg/day（100 mg q8h）**
+- 加 **fludrocortisone 50 μg PO qd** 為**可選**：hydrocortisone 本身就有很好的 mineralocorticoid 作用
+
+**類固醇比較（Table 51.1；1 = 最強，4 = 最弱）**
+
+| 類固醇 | 等效劑量 | Mineralocorticoid 作用 | 抗發炎作用 |
 |---|---|---|---|
-| Euthyroid Sick Syndrome | 低 T3，正常 T4 | 正常或低 | T4: 0.8–1.8 ng/dL; TSH: 0.3–4.5 mU/mL |
-| 低 T3 症候群 | 低 T3，正常 T4 | 正常 | — |
-| 高 T4 症候群 | 高 T4 | 正常 | — |
-| 原發性甲狀腺機能低下 | 低 T4 | 高 | — |
-| 原發性甲狀腺機能亢進 | 高 T4 | 低 | — |
+| Hydrocortisone | 20 mg | 1 | 4 |
+| Prednisone | 5 mg | 2 | 3 |
+| Methylprednisolone | 4 mg | 3 | 2 |
+| Dexamethasone | 0.75 mg | 4 | 1 |
+
+**停藥**
+
+- 原發病況緩解後可停
+- **Septic shock**：**不再需要升壓劑**且 **lactate 恢復正常**時可停
+- 建議**緩慢減量（至少數天）**，避免發炎介質反彈
+
+#### 類固醇作為抗發炎藥
+
+- 不論有無 CIRCI，類固醇都被廣泛用來抗發炎：septic shock、ARDS、自體免疫疾病、嚴重感染（肺炎、腦膜炎）
+- 常用的是 **methylprednisolone**，但抗發炎最強的是 **dexamethasone**（Table 51.1），原因不明
 
 ---
 
-## Thyrotoxicosis
+### 二、甲狀腺功能評估
 
-Thyrotoxicosis 幾乎總是原發性甲狀腺機能亢進的結果，最常由自體免疫甲狀腺炎（Graves disease）引起。
+- 重症病人甲狀腺功能檢查**高達 90%** 異常
+- 多數是**非甲狀腺（全身性）疾病**的結果，不代表甲狀腺本身有病
 
-### Clinical Manifestations
+#### T4 與 T3
 
-- 激動、對熱不耐、心搏過速（包括心房顫動）、細微顫抖
-- **淡漠性甲狀腺毒症：** 老年患者可能表現為嗜睡而非激動；嗜睡和心房顫動的組合是典型表現
+- **T4** 是甲狀腺主要分泌的激素；活性形式是 **T3**（T4 在甲狀腺外組織去碘化而成）
+- 兩者都 **> 99%** 與血漿蛋白（尤其 TBG）結合，**< 1%** 游離
+- 急性病時血漿蛋白與結合會改變 → **free T4、free T3** 較可靠
+- Free T3 不常規提供 → 急性病人用 **free T4** 評估
 
-### Thyroid Storm
+#### TSH
 
-一種罕見但嚴重的甲狀腺機能亢進形式，由急性疾病或手術誘發，特徵為：
+- **最可靠**的甲狀腺疾病檢查：可區分**原發/次發**，也能辨識**非甲狀腺**影響
+- 判讀原則：
+  1. **原發性**甲狀腺疾病：TSH 與甲狀腺素**反方向**變化；**次發性**（下視丘—腦下垂體）：**同方向**
+  2. **非甲狀腺**影響：TSH 通常**正常**
 
-- 高熱（體溫可超過 104° F）
-- 嚴重激動或譫妄
-- 嚴重心搏過速伴隨高輸出量心臟衰竭
-- 晚期表現為遲鈍、昏迷、全身性癲癇和血液動力學不穩
-- **死亡率：** 即使治療也高達 25%
+**甲狀腺功能異常的型態（Table 51.2）**
 
-### Diagnosis
-
-- 血漿 TSH 檢測是甲狀腺機能亢進最敏感和特異的初步篩檢檢查
-- 在大多數原發性甲狀腺機能亢進病例中，TSH 水平幾乎檢測不到（<0.01 mU/dL）
-- 在明顯的甲狀腺機能亢進中，游離 T4 水平通常升高
-
-### Management
-
-**TABLE 51.3 — 甲狀腺毒症和 Thyroid Storm 的藥物治療**
-
-| 藥物 | 劑量 | 備註 |
+| 狀況 | Free T4 | TSH |
 |---|---|---|
-| **Propranolol** | 60–80 mg 口服，每 4–6 小時一次 | 首選；阻斷 T4→T3 轉換；非選擇性 β-受體阻斷劑；在氣喘/SHF 中謹慎使用 |
-| **Metoprolol** | 25–50 mg 口服，每日兩到三次 | 選擇性 β1-受體阻斷劑；在氣喘/SHF 中更安全 |
-| **Esmolol** | 持續輸注 | 超快速作用；用於快速心率控制 |
-| **PTU** | 300–600 mg/day 分次劑量 | 抑制甲狀腺激素合成；也阻斷 T4→T3 轉換 |
-| **Potassium iodide** | 5–10 滴 SSKI 口服，每日一次 | 抑制甲狀腺激素釋放 |
-| **Dexamethasone** | 2 mg 靜脈注射，每 6 小時一次 | 抑制 T4→T3 轉換 |
+| 正常範圍 | 0.8–1.8 ng/dL | 0.3–4.5 mU/L |
+| 原發性甲亢 | ↑ | ↓ |
+| T3-toxicosis | 正常 | ↓ |
+| Euthyroid hyperthyroxinemia | ↑ | 正常 |
+| 原發性甲低 | ↓ | ↑ |
+| 次發性甲低 | ↓ | ↓ |
+| Euthyroid sick | ↓ | 正常 |
+
+> 註：原書 TSH 單位寫成 mU/mL（表格）與 mU/dL（內文），TSH 一般以 **mU/L**（= μIU/mL）計，數值本身（0.3–4.5、< 0.01、> 10）以 mU/L 理解即可。
 
 ---
 
-## Hypothyroidism
+### 三、甲狀腺毒症（thyrotoxicosis）
 
-一般人口中報告有 3–7% 的有症狀甲狀腺機能低下。大多數病例由慢性自體免疫甲狀腺炎（Hashimoto thyroiditis）引起。較不常見的原因包括甲狀腺機能亢進的治療（放射性碘或手術）、下視丘-腦下垂體功能障礙、藥物（鋰、amiodarone、tetracyclines、抗腫瘤藥物）和 Sheehan syndrome。
+- 幾乎都是**原發性甲亢**；最常見病因是自體免疫的 **Graves disease**
 
-### Clinical Manifestations
+#### 臨床表現
 
-- 乾燥皮膚、疲勞、肌肉痙攣、便祕（通常輕微）
-- **不是**肥胖的原因
-- 晚期病例：低鈉血症、骨骼肌病變伴隨 CPK 升高、血清肌酸酐增加（來自肌酸釋放）
+- 躁動、怕熱、心搏過速（含 **AF**）、細微顫抖
+- **老年人**可能嗜睡而非躁動 = **apathetic thyrotoxicosis**；**嗜睡 + AF** 是常被提到的老年表現
 
-**心血管：** 舒張性心臟衰竭（來自舒張受損）、滲出性心包膜積液（來自毛細血管通透性增加）。QT 間期延長，增加 torsade de pointes 的風險。
+#### Thyroid storm
 
-### Myxedema Coma
+- 少見但嚴重，可由急性病或手術誘發
+- **高燒**（可 > 104 °F / 40 °C）、嚴重躁動或**譫妄**、嚴重心搏過速合併**高輸出心衰竭**
+- 進展：意識遲鈍或昏迷、全身性 seizure、血行動力學不穩
+- **即使治療，死亡率仍可達 25%**
 
-甲狀腺機能低下最危及生命的表現特徵為：
+#### 診斷
 
-- 意識減退
-- 體溫過低
-- 低鈉血症
-- 心血管不穩
+- **TSH** 是最敏感、特異的檢查，建議作為**初篩**
+- 原發性甲亢 TSH 幾乎測不到（< 0.01）；**TSH 正常可排除甲亢**
+- 明顯甲亢 free T4 通常升高
 
-> *注意：昏迷和 myxedema 通常都不是特徵——這是用詞不當。Myxedema 是由真皮內糖胺聚糖積累引起的非凹陷性水腫。*
+**T3-toxicosis**
 
-### Diagnosis
+- 輕度或亞臨床甲亢：TSH 低，free T4 可正常（名稱如此，但 T3 也可能正常）
 
-- 游離 T4：在甲狀腺機能低下中總是降低
-- TSH：在原發性甲狀腺機能低下中升高（通常 >10 mU/dL）；在下視丘-腦下垂體功能障礙中降低
-- Euthyroid Sick：血漿游離 T3 低（來自 T4→T3 轉換受損）；隨著嚴重度增加，游離 T3 和游離 T4 都降低（約 30–50% 的 ICU 患者）。與正常 TSH 水平相關。**不建議治療。**
+**Euthyroid hyperthyroxinemia**
 
-### Treatment
+- 阻斷 T4 → T3 轉換的藥物（**amiodarone、amphetamines**）：free T4 升高、TSH 正常
+- **Heparin** 也會：活化 lipoprotein lipase → 游離脂肪酸增加，把 T4 從結合蛋白上置換下來
 
-**輕度至中度甲狀腺機能低下：** Levothyroxine (T4)，口服起始劑量 1.5–1.8 mcg/kg/day；監測 TSH 調整劑量。最佳劑量使 TSH 返回正常範圍。典型劑量：75–150 mcg/day。
+#### 處置
 
-**Myxedema coma：**
+**β-blocker（Table 51.3）**
 
-1. 首先給予 hydrocortisone 100 mg 靜脈注射，每 8 小時一次（腎上腺機能低下常同時存在）。
-2. Levothyroxine：200–400 mcg 靜脈注射負載劑量，然後 50–100 mcg/day 靜脈注射（或 1.6 mcg/kg/day；靜脈使用口服劑量的 75%）。
-3. Liothyronine (T3)：考慮為重症患者添加；靜脈負載劑量 5–20 mcg，然後 2.5–10 mcg 靜脈注射，每 8 小時一次，直到患者甦醒並穩定。
+| 藥物 | 劑量 | 重點 |
+|---|---|---|
+| **Propranolol** | 甲毒症 **10–40 mg PO tid–qid**；thyroid storm **60–80 mg IV 或 PO q4h** | **偏好**：高劑量可**阻斷 T4 → T3**；但為非選擇性 |
+| Metoprolol | 25–50 mg PO bid–tid | 相對 β₁ 選擇性，適合心衰竭或氣喘病史 |
+| Esmolol | 50–100 μg/kg/min IV 持續輸注 | 超短效，可快速調整 |
+
+- 可緩解心搏過速、躁動、顫抖
+- **所有 β-blocker 在氣喘急性發作時都禁用**
+
+> 註：propranolol 60–80 mg q4h 是**口服**劑量；IV propranolol 劑量小得多（一般每次約 0.5–1 mg 緩慢推注），不可用 60–80 mg IV。
+
+**抗甲狀腺藥（Table 51.4）**
+
+| 藥物 | 劑量 | 重點 |
+|---|---|---|
+| **Methimazole** | 甲毒症 **10–20 mg PO qd**；thyroid storm **60–80 mg PO qd** | 阻斷 T4 合成；**甲毒症偏好**；少見副作用：**膽汁滯留性黃疸** |
+| **PTU** | 甲毒症 **50–150 mg PO tid**；thyroid storm **500–1,000 mg PO loading，之後 250 mg q4h** | 同時阻斷 T4 合成與 **T4 → T3**；**thyroid storm 偏好**；少見但嚴重：**猛爆性肝壞死、agranulocytosis** |
+| **碘** | 飽和碘化鉀溶液 **5 滴（約 250 mg 碘）PO q6h** | 阻斷 T4 合成與釋放；**與抗甲狀腺藥併用**；用於嚴重甲毒症或 thyroid storm |
+| **Hydrocortisone** | **300 mg IV loading，之後 100 mg q8h** | 只用於 thyroid storm；預防相對腎上腺功能不足，高劑量也阻斷 T4 → T3 |
+
+- **碘過敏**者可用 **lithium 300 mg PO q8h** 替代
+
+> 註：原書把「飽和碘化鉀溶液（SSKI）」與「Lugol's solution」混為一談；兩者是不同製劑（SSKI 約 50 mg 碘/滴；Lugol's 約 6–8 mg 碘/滴），劑量不能互換。原書「5 滴 = 250 mg 碘」對應的是 **SSKI**。另外一般建議碘劑要在抗甲狀腺藥（尤其 PTU）給予**至少 1 小時後**才給。
+
+**Thyroid storm 的其他措施**
+
+1. **積極補液**：補充嘔吐、腹瀉、不感性流失
+2. Thyroid storm 加速 glucocorticoid 代謝、造成**相對腎上腺功能不足** → **預防性 hydrocortisone**（300 mg IV loading，100 mg q8h）
+3. 處理**誘發事件**
 
 ---
 
-## A Final Word: Much Ado About Not Much
+### 四、甲狀腺低下
 
-Critical illness can influence adrenal and thyroid function, but:
+- 美國一般人口有症狀者 **3–7%**
+- 多為慢性自體免疫甲狀腺炎（**Hashimoto**）
+- 其他：甲亢接受放射碘或手術後、腫瘤或出血性壞死（**Sheehan syndrome**）造成的下視丘—腦下垂體功能障礙、藥物（**lithium、amiodarone**、tetracyclines、抗腫瘤藥）
 
-1. CIRCI is common in illnesses like septic shock, yet there is no evidence that steroid therapy in these illnesses improves outcomes.
-2. Euthyroid sick syndrome is not considered clinically relevant and does not warrant treatment.
+#### 臨床表現
 
-The interaction between critical illness and adrenal or thyroid function may have less clinical relevance than commonly believed.
+- 常很細微：皮膚乾、疲倦、肌肉抽筋、便秘
+- 與一般認知相反：**肥胖不是**甲低的結果
+- 較嚴重：**低鈉**、骨骼肌**肌病變**（CPK 上升）、**creatinine 上升**但腎功能正常（肌肉釋出 creatine）
+
+**心血管**
+
+- **舒張性心衰竭**（舒張期放鬆受損）
+- **滲出性心包積液**（微血管通透性增加）
+- **QT 延長**，增加 **torsade de pointes** 風險（Figure 19.9）
+
+#### Myxedema coma
+
+- 最危及生命的表現：**意識下降、低體溫、低鈉、心血管不穩**
+- 名稱是誤稱：**既不一定昏迷、也不一定有 myxedema**（myxedema 是甲低的非凹陷性水腫，因真皮內 glycosaminoglycans 堆積）
+
+#### 診斷
+
+- **Free T4 一定降低**（T3 可正常）
+- **原發性**：TSH 上升（常 > 10）；**下視丘—腦下垂體性**：TSH 降低
+
+#### Euthyroid sick
+
+- 急性非甲狀腺疾病 → 非甲狀腺組織 **T4 → T3 轉換受損** → **free T3 低**
+- 病情越重，**free T3 與 free T4 都下降**；ICU 病人 **30–50%** 是這種型態
+- 稱 **euthyroid sick syndrome**，**TSH 通常正常**（Table 51.2）
+
+#### 治療
+
+**輕到中度甲低**
+
+- **Levothyroxine（T4）** 口服 **1.5–1.8 μg/kg/day** 起始
+- 依 TSH 調整；最佳劑量是**讓 TSH 回到正常的最低劑量**
+- 常用 **75–150 μg/day**
+
+**Myxedema coma**
+
+- **必須立即治療**，即使治療死亡率仍可達 **60%**
+
+1. 常合併腎上腺功能不足 → 一開始就給 **hydrocortisone 100 mg IV q8h**，**第一劑在甲狀腺素補充之前**
+2. **Levothyroxine** 緩慢 IV bolus **200–400 μg**，之後維持 **50–100 μg PO/day**（或 1.6 μg/kg/day）；**IV 劑量用口服的 75%**
+3. 重症時 T4 → T3 轉換可能受抑制 → 可加 **liothyronine（T3）**：**IV loading 5–20 μg**，之後 **2.5–10 μg IV q8h**，持續到病人清醒、穩定
+
+**Euthyroid sick**
+
+- **不建議治療**：這些病人不被認為是臨床上的甲低
 
 ---
 
-## References
+### 五、A Final Word：雷聲大雨點小
 
-1. Annane D, et al. Guidelines for the diagnosis and management of CIRCI. *Crit Care Med* 2017; 45:2078–2088.
-2. Bridwell RE, April MD. Adrenal emergencies. *Emerg Med Clin N Am* 2023; 41:795–808.
-3. Marik PE. Critical illness-related corticosteroid insufficiency. *Chest* 2009; 135:181–193.
-4. Ross DS, et al. 2016 ATA guidelines for hyperthyroidism. *Thyroid* 2016; 26:1343–1421.
-5. Jonklaas J, et al. Guidelines for the treatment of hypothyroidism. *Thyroid* 2014; 24:1670–1751.
+本章開頭提到的擔心：重症對腎上腺與甲狀腺功能有害，進而影響預後。以下觀察並不支持：
 
-**Additional references as cited in source text.**
+1. **CIRCI** 在 septic shock 等疾病很常見，但原書認為**沒有證據**顯示類固醇改善這些疾病的預後
+2. 重症會影響甲狀腺激素（如 euthyroid sick），但這被認為**沒有臨床意義**、不需治療
+
+→ 重症與腎上腺、甲狀腺功能的交互作用似乎**沒什麼臨床重要性**（借 Euripides 的話：一棵沒什麼果實的樹）
+
+> 註：關於 septic shock 的類固醇，ADRENAL 試驗（2018）顯示 hydrocortisone 可加快休克緩解但不降低 90 天死亡率；APROCCHSS 試驗（2018）則顯示 hydrocortisone + fludrocortisone **降低 90 天死亡率**。SSC 2021 建議需要持續升壓劑的 septic shock 使用 hydrocortisone。原書「沒有證據改善預後」的說法較為絕對。
+
+---
+
+### 延伸閱讀（原書引用的指引與綜論，節選）
+
+- Annane D, et al. Guidelines for the diagnosis and management of CIRCI in critically ill patients (Part 1): SCCM and ESICM 2017.
+- Marik PE. Critical illness-related corticosteroid insufficiency. *Chest* 2009; 135:181–193.
+- Bornstein SR. Predisposing factors for adrenal insufficiency. *N Engl J Med* 2009; 360:2328–2339.
+- Hamrahian AH, et al. Measurements of serum free cortisol in critically ill patients. *N Engl J Med* 2004; 350:1629–1638.
+- Peeters RP, et al. Changes within the thyroid axis during critical illness. *Crit Care Clin* 2006; 22:41–55.
+- Ross DS, et al. 2016 American Thyroid Association guidelines for diagnosis and management of hyperthyroidism and other causes of thyrotoxicosis. *Thyroid* 2016; 26:1343–1421.
+- Lee SY, Pearce EN. Hyperthyroidism: a review. *JAMA* 2023; 330:1472–1483.
+- Wall CR. Myxedema coma: diagnosis and treatment. *Am Fam Physician* 2000; 62:2485–2490.
+- Jonklaas J, et al. Guidelines for the treatment of hypothyroidism (ATA Task Force on Thyroid Hormone Replacement). *Thyroid* 2014; 24:1670–1751.
+
+完整文獻清單請見原書第 51 章。
