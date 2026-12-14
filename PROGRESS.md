@@ -1,6 +1,19 @@
 # Marino's The ICU Book 5e — 精讀筆記改寫進度
 
-最後更新：2026-12-11
+最後更新：2026-12-14
+
+## 🎉 專案完成（2026-12-14）
+
+53 章 + Ch54 Appendices 已全部改寫為精讀筆記並部署，Hugo build 0 WARN。
+
+- 改寫批次：PR #11–#17（53 章）、PR #18（Ch54 Appendices + CH29/CH41 raw HTML 修正）
+- 原書錯誤：各章以 `> 註：` 標出並更正（例：CH01 IO 部位 femur/tibia、CH03 Table 3.3/3.6、CH13 血小板濃度換算、CH54 多個換算表）
+- **待人工核對**：標「筆記補充，非原書內容」的段落是依記憶補充，未逐一查證原始文獻，例如：
+  - CH03：鈣磷沉澱用 0.1 N HCl
+  - CH13：platelet refractoriness 主要為 HLA 抗體
+  - CH54：MetLife 理想體重表更正值、PEF 依公式重算、CAM-ICU 新版判讀、50 mSv 為職業上限
+  - 先前各批：REVISE、POINTER、APROCCHSS、MHAUS dantrolene、2024 ARDS global definition、EXTRIP 等
+- 之後若有新版（6e）或指引更新，依下方寫作規範逐章更新
 
 ## 目標
 
