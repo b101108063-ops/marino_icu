@@ -222,7 +222,7 @@ format: "精讀筆記"
 
 ### 五、Peripheral parenteral nutrition（PPN）
 
-- 截短版的 TPN，提供**節省蛋白質（protein-sparing）**的非蛋白熱量
+- 截短版的 TPN，提供**節省蛋白質（protein-sparing）** 的非蛋白熱量
 - 用途：補充腸道營養不足、短期營養不足時提供熱量
 - **不適合高代謝或營養不良**、需要全量營養的病人
 - 周邊輸液：**滲透壓 < 900 mosm/L、pH 7.2–7.4**，以減少血管傷害 → 胺基酸與 dextrose 都要稀釋，熱量有限

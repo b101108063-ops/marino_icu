@@ -27,7 +27,7 @@ format: "精讀筆記"
 - 升壓：**norepinephrine** 首選（5 µg/min 起）；inotrope：**dobutamine** 最常用（缺點心搏過速）、milrinone（低血壓）、levosimendan（美國未核准）
 - 藥物**增加心臟工作量** → 藥物支持沒有快速改善就**不要延遲機械支持**
 - **IABP**：舒張期充氣增加冠狀與全身血流、收縮期前放氣降 afterload；不改善存活；**AR、主動脈剝離禁用**
-- **Impella**：LV → 主動脈 2.5–5.5 L/min；存活不優於 IABP；出血、肢體缺血、**溶血（5–10%）**較多
+- **Impella**：LV → 主動脈 2.5–5.5 L/min；存活不優於 IABP；出血、肢體缺血、**溶血（5–10%）** 較多
 - **VA-ECMO**：雙心室 + 氣體交換支持；**合併呼吸衰竭時首選**；併發症多；**逆行血流增加 LV afterload** → 需要 venting；出院存活約 42%
 - 多重器官衰竭後才上機械支持 = 「**通往無處的橋**」
 
@@ -163,7 +163,7 @@ format: "精讀筆記"
 **Norepinephrine**
 - 與 epinephrine、dopamine 比較：**心搏過速與心律不整較少、死亡較少**
 - 低劑量時的輕度心臟刺激有助於在血管收縮下維持 CO
-- **劑量**：不需 loading，**5 µg/min（0.05 µg/kg/min）**起，每 5 分鐘上調；研究中一般 **5–30 µg/min（0.05–0.5 µg/kg/min）**
+- **劑量**：不需 loading，**5 µg/min（0.05 µg/kg/min）** 起，每 5 分鐘上調；研究中一般 **5–30 µg/min（0.05–0.5 µg/kg/min）**
 
 #### Inotrope
 

@@ -160,7 +160,7 @@ NSTEMI + UA = **NSTE-ACS**。
 #### 大出血
 
 - 需輸血約 **10%**；致命出血（休克或 ICH）約 **1%**
-- 與**低纖維蛋白原（常 < 100 mg/dL）**有關 → 補 **cryoprecipitate 或 fibrinogen concentrate**（見 Ch13）
+- 與**低纖維蛋白原（常 < 100 mg/dL）** 有關 → 補 **cryoprecipitate 或 fibrinogen concentrate**（見 Ch13）
 - **不建議 tranexamic acid**（血栓風險）
 
 ---

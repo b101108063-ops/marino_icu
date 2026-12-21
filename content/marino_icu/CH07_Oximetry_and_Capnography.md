@@ -15,7 +15,7 @@ format: "精讀筆記"
 
 ## 導讀摘要
 
-- Oximetry 原理：不同型態的 Hb 吸收光譜不同；**660 nm（紅光）**HbO₂ 吸收少於 Hb，**940 nm（紅外光）**相反
+- Oximetry 原理：不同型態的 Hb 吸收光譜不同；**660 nm（紅光）** HbO₂ 吸收少於 Hb，**940 nm（紅外光）** 相反
 - **Pulse oximetry**：只分析脈動（收縮期）部分 → 聚焦在動脈血
 - **前額探頭**（反射式）：較不受周邊血管收縮影響；要用**彈性頭帶**減少靜脈脈動干擾
 - 一般 pulse oximeter **偵測不到 COHb、metHb** → CO 中毒與 methemoglobinemia 時 **SpO₂ 高估 SaO₂** → 送動脈血做 **CO-oximetry**
@@ -124,7 +124,7 @@ format: "精讀筆記"
 
 #### Venous oximetry
 
-- 可量 **肺動脈（mixed venous）**或 **SVC（central venous）**血氧
+- 可量 **肺動脈（mixed venous）** 或 **SVC（central venous）** 血氧
 - 方法：抽血送 CO-oximetry；或用 **oximetry 導管**連續監測（Figure 7.5）
   - 導管內光纖從尖端發出兩種波長（同 pulse oximeter），另一通道接收紅血球反射回來的光（**反射式**，類似前額探頭）
   - **每 5 秒**更新一次

@@ -211,7 +211,7 @@ format: "精讀筆記"
 
 - 酒精使用疾患者住院**數天後**意識突然惡化，可能是急性 Wernicke 而不是戒斷 delirium
 - 機轉：入院時 thiamine 已接近耗盡，IV 輸液與營養中的 glucose 把剩下的 thiamine 用掉
-- **Nystagmus、眼肌麻痺（如外展麻痺）**有助辨識，但不常見
+- **Nystagmus、眼肌麻痺（如外展麻痺）** 有助辨識，但不常見
 - 住院酒癮病人常規給 **thiamine 100 mg/day**，但**不足以治療 Wernicke**（見 Ch48）
 
 **Gabapentin 戒斷**

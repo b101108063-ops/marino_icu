@@ -137,8 +137,8 @@ format: "精讀筆記"
 
 | 原因 | 例子 | 處置 |
 |---|---|---|
-| **鹼性藥物沉澱** | Acyclovir、ampicillin、diazepam、ganciclovir、heparin、imipenem、phenytoin | **NaHCO₃（8.4%）**或 NaOH（0.1 N） |
-| **酸性藥物沉澱** | Calcium gluconate、ceftriaxone、PN 混合液、vancomycin | **HCl（0.1 N）**或 L-cysteine（50 mg/mL） |
+| **鹼性藥物沉澱** | Acyclovir、ampicillin、diazepam、ganciclovir、heparin、imipenem、phenytoin | **NaHCO₃（8.4%）** 或 NaOH（0.1 N） |
+| **酸性藥物沉澱** | Calcium gluconate、ceftriaxone、PN 混合液、vancomycin | **HCl（0.1 N）** 或 L-cysteine（50 mg/mL） |
 | **礦物質沉澱** | 富含 Ca²⁺ 與 PO₄ 的 PN | 原書：NaOH（0.1 N）先試，再 L-cysteine |
 | **脂質或蛋白殘留** | PN、propofol | **70% ethanol**（脂質）；NaOH（0.1 N）（脂質與蛋白） |
 
@@ -322,7 +322,7 @@ format: "精讀筆記"
 
 #### 導管處置
 
-- 多數疑似 CRBSI **最後沒有被培養證實**：一項研究 1,527 條因疑似感染拔除的導管，只有 **169 條（11%）**證實
+- 多數疑似 CRBSI **最後沒有被培養證實**：一項研究 1,527 條因疑似感染拔除的導管，只有 **169 條（11%）** 證實
 - → **等培養結果前先不要拔管**
 
 **證實 CRBSI 後須拔管的情況**

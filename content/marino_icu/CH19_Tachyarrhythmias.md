@@ -295,7 +295,7 @@ format: "精讀筆記"
 - 寬 QRS、突然發作、規則、通常 **140–200 bpm**
 - **Monomorphic**（QRS 一致）或 **polymorphic**（多種形態）
 - 很少發生在**沒有結構性心臟病**者
-- **持續 > 30 秒（sustained）**可立即危及生命
+- **持續 > 30 秒（sustained）** 可立即危及生命
 
 #### VT vs SVT with aberrancy
 
@@ -311,7 +311,7 @@ format: "精讀筆記"
 
 | 情境 | 處置 |
 |---|---|
-| **血行動力學不穩**（不論 VT 或 SVT） | **同步電擊**，**100 J**（biphasic 或 monophasic）可終止多數 monomorphic VT；失敗再用 biphasic 100 J，可升到 200 J，**避免更高能量（如 360 J）**以免傷心肌 |
+| **血行動力學不穩**（不論 VT 或 SVT） | **同步電擊**，**100 J**（biphasic 或 monophasic）可終止多數 monomorphic VT；失敗再用 biphasic 100 J，可升到 200 J，**避免更高能量（如 360 J）** 以免傷心肌 |
 | **穩定、確定 VT** | **IV amiodarone**（monomorphic VT 首選） |
 | **穩定、不確定** | **Adenosine 試驗**：多數 PSVT 會被終止，VT 不會；**adenosine 無效 → 可能是 VT** → IV amiodarone |
 
