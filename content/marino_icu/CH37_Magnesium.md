@@ -105,7 +105,7 @@ format: "精讀筆記"
 **利尿劑**
 
 - ICU 缺 Mg 的主要原因：抑制 Na 再吸收的同時也抑制 Mg 再吸收，尿 Mg 流失與尿 Na 流失平行
-- **Loop diuretics（furosemide、ethacrynic acid）**最明顯；長期 furosemide 約 **50%** 缺 Mg
+- **Loop diuretics（furosemide、ethacrynic acid）** 最明顯；長期 furosemide 約 **50%** 缺 Mg
 - Thiazide 也會；**potassium-sparing diuretics 不會**
 
 **其他藥物**

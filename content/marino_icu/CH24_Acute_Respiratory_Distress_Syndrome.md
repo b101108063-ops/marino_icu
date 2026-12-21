@@ -23,7 +23,7 @@ format: "精讀筆記"
 - 輸液：避免正平衡，但也要避免容積不足
 - 類固醇：COVID-19 用 **dexamethasone 6 mg × 10 天**；中重度 ARDS 有弱建議用 **methylprednisolone**
 - **俯臥**：插管、中重度（P/F < 150）、VT 約 6 mL/kg 者有存活好處，**每天 ≥ 16 小時**
-- **VILI**：volutrauma、atelectrauma、biotrauma；**lung protective ventilation（VT 6 mL/kg PBW、Pplat ≤ 30）**是唯一有存活好處的呼吸器策略
+- **VILI**：volutrauma、atelectrauma、biotrauma；**lung protective ventilation（VT 6 mL/kg PBW、Pplat ≤ 30）** 是唯一有存活好處的呼吸器策略
 - ARDS 死亡多來自**多重器官衰竭（可達 70%）**，不是呼吸衰竭
 
 | 關鍵數值 | 內容 |

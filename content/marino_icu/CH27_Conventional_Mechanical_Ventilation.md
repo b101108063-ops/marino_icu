@@ -266,7 +266,7 @@ format: "精讀筆記"
 
 1. 起始 **5–8 cm H₂O**
 2. 需要再提高的情況：
-   - 需要**有毒濃度 FiO₂（> 60%）**才能維持 SaO₂ ≥ 90% 時，用 PEEP 提高 P/F
+   - 需要**有毒濃度 FiO₂（> 60%）** 才能維持 SaO₂ ≥ 90% 時，用 PEEP 提高 P/F
    - 找該病人的 **best PEEP**
 
 #### Occult PEEP
@@ -275,7 +275,7 @@ format: "精讀筆記"
 2. 有 occult PEEP → 用上述方法**拉長吐氣時間**
 3. 無法拉長或無效 → **量 occult PEEP**，並加**略低於 occult PEEP** 的 extrinsic PEEP（理由見 Ch28）
 
-> 原書此處寫用「end-inspiratory occlusion」量 occult PEEP；依同章前文與 Ch28，occult PEEP 應以**吐氣末閉合（end-expiratory occlusion）**測量。
+> 原書此處寫用「end-inspiratory occlusion」量 occult PEEP；依同章前文與 Ch28，occult PEEP 應以**吐氣末閉合（end-expiratory occlusion）** 測量。
 
 ---
 

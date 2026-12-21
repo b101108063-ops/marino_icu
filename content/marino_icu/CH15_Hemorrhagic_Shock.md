@@ -245,7 +245,7 @@ format: "精讀筆記"
 **終點**
 
 - **Fibrinogen > 100 mg/dL、INR < 1.5、aPTT < 1.5 倍正常、PLT ≥ 100,000/μL**
-- 但這些傳統指標不擅長偵測 TIC 的止血缺陷 → **viscoelastic assays（如 TEG）**較敏感
+- 但這些傳統指標不擅長偵測 TIC 的止血缺陷 → **viscoelastic assays（如 TEG）** 較敏感
 
 #### Thromboelastography（TEG）
 
@@ -320,7 +320,7 @@ format: "精讀筆記"
 2. 輸血品前 **crystalloid 盡量限制在 1–2 L**
 3. 以**模擬全血**的比例補充血品，考慮 Figure 15.4 的輔助措施
 4. 止血前考慮 **permissive hypotension**：SBP 80–90 或 MAP 50，只要組織灌流足夠（如 lactate < 2）
-5. 可行時用 **TEG（或 ROTEM）**導引止血處置
+5. 可行時用 **TEG（或 ROTEM）** 導引止血處置
 
 復甦成功之後，要**持續警覺復甦後器官傷害與腸道來源的 sepsis**。
 

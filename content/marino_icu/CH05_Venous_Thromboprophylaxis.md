@@ -20,7 +20,7 @@ format: "精讀筆記"
 - 抗凝預防的**絕對禁忌**：顱內出血、臨床重要出血；**月經不是禁忌**
 - **UFH 5,000 U SC q8–12h**；**enoxaparin 40 mg qd**（高風險 30 mg q12h）；CrCl < 30 減為 30 mg qd 或改 UFH
 - **LMWH 優於 UFH**：可預測、生體可用率高（90% vs 15–30%）、給藥次數少、**HIT 少很多**（0.2% vs 2.6%）
-- 病態肥胖（BMI ≥ 40）：UFH 7,500 U q8h、enoxaparin 40 mg q12h；可用 **anti-Xa（峰值 0.2–0.5 IU/mL）**確認
+- 病態肥胖（BMI ≥ 40）：UFH 7,500 U q8h、enoxaparin 40 mg q12h；可用 **anti-Xa（峰值 0.2–0.5 IU/mL）** 確認
 - **DOAC** 目前只建議用於**髖、膝關節置換**；嚴重腎功能不全時只有 warfarin 可用
 - **IPC** 是標準的機械性預防，可與抗凝相當並能加成；**彈性襪最弱**，不單獨使用；IVC filter 不用於預防
 - **ICU 與內科高風險病人：LMWH，不需加機械性預防、出院後不需延長**

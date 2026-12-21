@@ -11,7 +11,7 @@ format: "精讀筆記"
 
 > 本頁是依原書第 35 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 35.x）供對照原書使用。
 
-**本章主軸**：先從 osmotic activity 解釋為什麼 Na⁺ 決定了細胞內外水分的分佈，再以**細胞外液容積（ECV）**為主軸，把 hypernatremia 與 hyponatremia 各分成 hypovolemic、normovolemic、hypervolemic 三類處理。Marino 的結論是：**dysnatremia 本質上是水的問題，不是鈉的問題。**
+**本章主軸**：先從 osmotic activity 解釋為什麼 Na⁺ 決定了細胞內外水分的分佈，再以**細胞外液容積（ECV）** 為主軸，把 hypernatremia 與 hyponatremia 各分成 hypovolemic、normovolemic、hypervolemic 三類處理。Marino 的結論是：**dysnatremia 本質上是水的問題，不是鈉的問題。**
 
 ## 導讀摘要
 
@@ -264,7 +264,7 @@ format: "精讀筆記"
 
 - 即使有預防措施，仍可高達 **25%** 發生
 - 原因：治療中出現**自發性 water diuresis** → ECV 下降、Na 被濃縮
-- 較常見於**藥物（尤其 thiazide）**與 **water intoxication** 造成的低鈉
+- 較常見於**藥物（尤其 thiazide）** 與 **water intoxication** 造成的低鈉
 
 **Desmopressin（Table 35.4 整理）**
 

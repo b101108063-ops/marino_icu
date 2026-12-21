@@ -24,7 +24,7 @@ format: "精讀筆記"
 - DO₂ 下降時 extraction 代償增加、VO₂ 不變；**extraction 達 50%** 時 VO₂ 開始 delivery-dependent = O₂ 受限代謝門檻
 - **SvO₂**：正常 65–75%；**< 65%** DO₂ 下降；**≤ 50%** 組織氧合受威脅；**> 80%** O₂ 利用障礙（多為 sepsis）；變化 > 5% 才有意義
 - **ScvO₂**：重症病人比 SvO₂ 高約 7%（休克可達 18%）；看趨勢；休克目標 70%
-- **StO₂（NIRS）**主要反映靜脈血氧；正常與異常值難定義
+- **StO₂（NIRS）** 主要反映靜脈血氧；正常與異常值難定義
 - **Lactate** 與死亡率相關，但**不代表缺氧**：大多數高 lactate 來自**有氧產生**（sepsis 抑制 PDH、壓力、thiamine 缺乏）
 - Lactate 是**氧化燃料**：熱量與 glucose 相當，壓力下可供心肌約 60%、腦約 25–30% 能量
 - Marino：細胞內本來就是低 O₂ 環境，多重器官衰竭更可能是**發炎性傷害**而非缺氧
@@ -279,7 +279,7 @@ format: "精讀筆記"
 - 加上 catecholamine 刺激 → 有氧 glycolysis 速率增加約 **40–50%** → lactate 增加
 
 **Thiamine 缺乏**
-- PDH 需要 **thiamine pyrophosphate（TPP）**作為輔因子
+- PDH 需要 **thiamine pyrophosphate（TPP）** 作為輔因子
 - 缺乏時 pyruvate 被導向 lactate → 有氧高乳酸血症
 - 在重症病人中**常見且常被忽略**（見 Ch48）
 

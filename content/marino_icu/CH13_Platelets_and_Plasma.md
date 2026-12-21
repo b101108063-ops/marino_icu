@@ -133,7 +133,7 @@ format: "精讀筆記"
 
 #### 致病機轉
 
-- Heparin 本身不具抗原性，但與血小板上的 **platelet factor 4（PF4）**結合成抗原複合體 → 產生 **IgG 抗體**
+- Heparin 本身不具抗原性，但與血小板上的 **platelet factor 4（PF4）** 結合成抗原複合體 → 產生 **IgG 抗體**
 - 抗體結合血小板 → **強烈活化血小板** → 促進血栓
 - 網狀內皮系統清除被抗體包覆的血小板，某程度限制血栓
 - 停用 heparin 後抗體通常在 **3 個月內**消失
@@ -188,7 +188,7 @@ format: "精讀筆記"
 > **急性 HIT 絕對禁用 warfarin**：有促血栓作用，可造成**肢體壞疽**與皮膚壞死；診斷前幾天內用過 warfarin 者應給 **vitamin K** 逆轉。
 
 - 選項：**argatroban、bivalirudin、fondaparinux、DOACs**
-- 原書：argatroban 是美國唯一核准用於 HIT 的藥；**ASH 指引**建議 HIT 病人 PCI 用 **bivalirudin**；**fondaparinux 與 DOACs（主要是 rivaroxaban）**用於臨床穩定者是合理選擇
+- 原書：argatroban 是美國唯一核准用於 HIT 的藥；**ASH 指引**建議 HIT 病人 PCI 用 **bivalirudin**；**fondaparinux 與 DOACs（主要是 rivaroxaban）** 用於臨床穩定者是合理選擇
 
 **Argatroban**（直接 thrombin 抑制劑，持續輸注）
 

@@ -318,7 +318,7 @@ format: "精讀筆記"
 
 - **Dopamine 拮抗劑**：鎮靜但不太抑制呼吸或循環（低血容量者有低血壓風險）
 - 主要用於**非酒精或藥物戒斷**造成的躁動與譫妄
-- Dexmedetomidine 是院內譫妄首選，但**無法耐受 dexmedetomidine（心搏過緩、低血壓）**時仍有角色
+- Dexmedetomidine 是院內譫妄首選，但**無法耐受 dexmedetomidine（心搏過緩、低血壓）** 時仍有角色
 - IV 後 10–20 分鐘起效，持續 3–4 小時
 
 **IV 給藥流程（Table 6.8）**
