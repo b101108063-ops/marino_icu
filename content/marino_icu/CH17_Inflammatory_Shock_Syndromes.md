@@ -152,6 +152,14 @@ format: "精讀筆記"
 | **Corticosteroid** | NE（或 epinephrine）**≥ 0.25 µg/kg/min** → **hydrocortisone 50 mg IV q6h** |
 | **抗生素** | **到院 1 小時內**開始；第一劑前**先採培養** |
 
+> **更新（Surviving Sepsis Campaign 2026）**：原書依據 2021 年版，2026 年 3 月已有新版。與本節有關的重點：
+> - **MAP**：初始目標 65 mm Hg；**≥ 65 歲可用 60–65 mm Hg**（suggest）
+> - **抗生素**：septic shock，或 probable/definite sepsis → **1 小時內**；**possible sepsis 沒有休克** → 先快速評估，仍懷疑感染時 **3 小時內**給
+> - **輸液**：前 3 小時至少 30 mL/kg（suggest）；偏好 **balanced crystalloid**，合併 TBI 用 0.9% saline；用動態指標與 **capillary refill time** 輔助
+> - **Vasopressor**：norepinephrine 首選，劑量上升時加 vasopressin，再加 epinephrine；可先從周邊給；**不建議 terlipressin**
+> - **Corticosteroid**：septic shock 建議使用（suggest）；**不建議 IV vitamin C**
+> - 來源：[SSC 2026 成人指引](https://survivingsepsis.org/survivingsepsiscampaign/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines)
+
 **輸液**
 - 任何休克的第一步都是輸液
 - 大量輸液在 septic shock 很常見，但**體液堆積降低存活** → 初期復甦後，每日輸液應**配合每日流失量**
@@ -161,6 +169,13 @@ format: "精讀筆記"
 - Marino 的評論：
   1. **Norepinephrine 有免疫抑制作用**（抑制促發炎 cytokines），臨床意義不明，但值得警惕
   2. 對 vasopressor 難治的休克，**加 vasopressin 或第三種 vasopressor 並沒有令人信服的預後改善證據**
+
+**難治性 vasoplegia 的 off-label 選項（Little ICU Book 3e）**
+- **Methylene blue**：證據主要來自心肺繞道後的 vasoplegia，septic shock 只有部分資料；**SSC 2026 認為證據不足**，不建議也不反對
+- **Hydroxocobalamin**：抑制 NO 與 NO synthase；繞道後 vasoplegia 有幫助，septic shock 結果不一致（氰化物中毒用法見 Ch53）
+- **Angiotensin II**：見 Ch14
+
+> 註：該書 Table 18.3 把 vasopressin 寫成 0.01–0.04 U/**h**，正確單位是 **U/min**。
 
 **Corticosteroid**
 - 兩個潛在好處：抗發炎、增強 catecholamine 的血管收縮反應

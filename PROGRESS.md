@@ -1,6 +1,23 @@
 # Marino's The ICU Book 5e — 精讀筆記改寫進度
 
-最後更新：2026-12-14
+最後更新：2026-12-22
+
+## 補充：Little ICU Book 3e（2026）更新（2026-12-22）
+
+來源是 *Marino's The Little ICU Book* 第 3 版（Galvagno & Sing，2026）。它是另一本精簡版，不是 *The ICU Book* 6e，所以 5e 章節保留原編號，新內容用 **S 編號**。
+
+- **新增 4 章**：S01 Airway、S02 Bedside Echo、S03 ECMO、S04 TBI
+- **更新現有章節**：CH04、06、15、16、17、21、24、41、47、51（另在 CH45、CH46 加互相參照）
+- **已查證的現行指引／公告**（網頁來源寫在各章）：
+  - Andexanet alfa 美國停售：FDA 2025-12-18（CH47）
+  - AHA 2025 ACLS 與 post-cardiac arrest care（CH21）
+  - Surviving Sepsis Campaign 2026（CH04、CH17）
+  - Bezlotoxumab 停產（CH41）
+- **待人工核對**：
+  - CH51：非休克 CIRCI 的 hydrocortisone 劑量，兩書差很多（60 vs 200–300 mg/day）
+  - S01：hyomental distance 門檻（原書數值不合理，未採用）
+  - S02：fractional shortening 男性下限
+  - S03：VA-ECMO sweep gas 過低的說明是依生理推論
 
 ## 🎉 專案完成（2026-12-14）
 

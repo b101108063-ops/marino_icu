@@ -297,7 +297,7 @@ format: "精讀筆記"
 
 #### Succinylcholine
 
-- 唯一的 depolarizing agent；起效快、恢復快 → **RSI 常用**
+- 唯一的 depolarizing agent；起效快、恢復快 → **RSI 常用**（插管流程見 S01）
 - 去極化使 K⁺ 從肌肉流出，血清 K⁺ 最多升約 0.5 mEq/L；baseline 正常時無妨
 - ⚠️ **禁忌**（可能造成致命 hyperkalemia）：
   - 已有 **hyperkalemia**

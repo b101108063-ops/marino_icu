@@ -280,6 +280,8 @@ format: "精讀筆記"
 - → **管灌就是所需要的全部預防**
 
 > 註：原書出版後，大型 RCT **REVISE**（NEJM 2024）顯示呼吸器病人使用 pantoprazole 可降低臨床重要的上消化道出血，且死亡率、肺炎、C. difficile 無明顯增加；與 Marino「PPI 預防無淨效益」的論點不完全一致。實務請依最新證據與院內規範，對高風險病人個別評估。
+>
+> **更新**：SSC 2026 建議有 GI 出血危險因子的 sepsis 病人用 **PPI**（suggest）。Little ICU Book 3e 仍寫 PPI 沒有優於 H2RA，但沒有引用 REVISE。
 
 ---
 
