@@ -1,0 +1,8 @@
+{{- $t := .Text | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- $k := "" -}}
+{{- if hasPrefix $t "本頁" }}{{ $k = "source" -}}
+{{- else if hasPrefix $t "更新" }}{{ $k = "update" -}}
+{{- else if hasPrefix $t "⚠️" }}{{ $k = "warn" -}}
+{{- else if findRE `^[^，。；：、]{1,40}\s[=→]\s` $t 1 }}{{ $k = "formula" -}}
+{{- end -}}
+<blockquote{{ with $k }} class="{{ . }}"{{ end }}>{{ .Text }}</blockquote>
