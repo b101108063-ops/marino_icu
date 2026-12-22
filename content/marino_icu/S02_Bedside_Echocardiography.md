@@ -26,7 +26,7 @@ format: "精讀筆記"
 
 | 關鍵數值 | 內容 |
 |---|---|
-| Fractional shortening | 女 27–45%；男見下方註 |
+| Fractional shortening | 男 25–43%、女 27–45% |
 | LVEF | 男 52–72%、女 54–74% |
 | MAPSE | > 10 mm 正常；< 7 mm 嚴重下降 |
 | EPSS | > 18 mm → EF < 30% |
@@ -59,7 +59,7 @@ format: "精讀筆記"
 - **EPSS**：parasternal long axis，M-mode 量二尖瓣 E 點到中隔的距離；越大 EF 越差
 - **Modified Simpson's**：apical 4- 與 2-chamber 描心內膜，切成約 20 片圓盤算體積 → **最準**
 
-> 註：原書 fractional shortening 男性正常值印成 21–43%，ASE 常用值下限是 25%，21 可能是誤植（筆記補充，請以 ASE 指引核對）。
+> 註：原書 fractional shortening 男性正常值印成 21–43%；ASE 參考值是 **25–43%**，20–24% 已屬輕度異常（[ASE 參考值整理](https://echopedia.org/index.php/Normal_Values)）。
 
 ---
 

@@ -33,7 +33,7 @@ format: "精讀筆記"
 | VV 全身 DO₂ | ≥ 300 mL/m²/min |
 | VV aPTT / 血小板 / Hb | 45–55 秒 / 40,000/μL / 7 g/dL（PaO₂ < 60 時考慮 9–10） |
 | VA 流量 | 3–4 L/min |
-| VA sweep gas | 1–10 L/min，**不可 < 0.5 L/min** |
+| VA sweep gas | 1–10 L/min，**不可關掉**（下限 0.5–1 L/min） |
 | VA aPTT / anti-Xa | 60–90 秒 / 0.3–0.7 IU/mL |
 | Harlequin syndrome | > 8% |
 | 下肢缺血 | 13–35% |
@@ -124,9 +124,9 @@ Ch16 已整理迴路、流量與預後；此處補上監測與問題處理。
 #### 設定
 
 - 流量逐步加到 **3–4 L/min**，看灌流與 lactate
-- ⚠️ Sweep gas **不可低於 0.5 L/min**：VA 是右到左分流，關掉 sweep 等於把沒氧合的血直接打進動脈
+- ⚠️ Sweep gas **絕對不可關掉**，原書下限 0.5 L/min，脫離試驗的綜論建議**至少 1 L/min**：VA 是右到左分流，關掉 sweep 等於把沒氧合的血直接打進動脈
 
-> 註：原書的理由寫「會造成局部 alkalemia」；依生理，sweep gas 太低時回輸動脈的血會是**低氧、高 CO₂**（偏酸），不是偏鹼（筆記補充，非原書內容）。
+> 註：原書的理由寫「會造成局部 alkalemia」，方向相反。Sweep gas 太低時 CO₂ 排不掉，回輸血是**呼吸性酸中毒**（[Crit Care 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10612193)）；關掉則形成**右到左的低氧分流**（[ICM 2024 position paper](https://link.springer.com/article/10.1007/s00134-024-07645-8)）。下半身 alkalemia 是 sweep gas **太高**造成的。1 L/min 的建議見 [J Clin Med 2020](https://doi.org/10.3390/jcm9040992)。
 
 #### LV distention
 

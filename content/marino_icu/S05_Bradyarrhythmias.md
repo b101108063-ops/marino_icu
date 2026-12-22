@@ -106,7 +106,7 @@ format: "精讀筆記"
 5. 尖端應在 **RV apex**，用 subcostal echo 確認
 6. 慢慢降低輸出找到失去 capture 的**閾值**，再設為閾值的 **2.5 倍**
 
-> 註：原書建議模式設 **DDD**，但 DDD 需要心房與心室**兩條**導線。只有一條 RV 導線時應使用 **VVI**（緊急且感知不良時可用 VOO）（筆記補充，非原書內容）。
+> 註：原書建議模式設 **DDD**，但 DDD 需要心房與心室**兩條**導線。只有一條 RV 導線時應使用 **VVI**；感知不可靠時才用 VOO（[ICU OnePager](https://openanesthesia.org/wp-content/uploads/2024/11/04/ICU_one_pager_external_pacemakers_v11.pdf)、[CCAT guideline](https://webarchive.library.unt.edu/web/20161018234341/http:/usaisr.amedd.army.mil/cpgs/CCATCPGTempTransvenousPacemakerMay2013.pdf)）。
 
 ---
 

@@ -119,7 +119,9 @@ format: "精讀筆記"
 > **劑量差異（Little ICU Book 3e）**：該書對**不是 septic shock 的 CIRCI** 只給 hydrocortisone **60 mg/day**（早 40 mg、晚 20 mg，模擬日夜節律），比本章的 200–300 mg/day 低很多。
 > - 兩者用意不同：60 mg/day 接近**生理補充**，200 mg/day 以上是**休克劑量**
 > - **休克病人不要用 60 mg/day**：該書對難治性休克同樣建議 200–400 mg/day；SCCM/ESICM 2017 對升壓劑無效的 septic shock 建議 < 400 mg/day、至少 3 天
-> - 非休克的 CIRCI 沒有找到明確的劑量共識，請個別評估
+> - **60 mg/day 的出處**是 Téblick 等人的綜論（JCEM 2022），是**專家提議**，不是指引建議，也沒有大型試驗支持；2024 年一篇綜論也寫確切劑量仍不明，傳統範圍是 200–400 mg/day（[Acute Crit Care 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11392695/)）
+> - SCCM/ESICM 2017 **沒有**給非休克 CIRCI 的通用劑量，並建議 **sepsis 沒有休克時不要用** corticosteroid
+> - → 非休克者請依原因個別評估，不要直接套用任一數字
 >
 > **Fludrocortisone**：該書引用 FluDReSS 試驗，加用沒有好處；但 APROCCHSS 的合併治療有存活好處（見章末註）→ 仍屬可選。
 

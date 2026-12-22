@@ -66,10 +66,13 @@ format: "精讀筆記"
 
 #### 超音波
 
-- 看不到 hyoid bone、頸前軟組織過厚，都提示困難
+- 提示插管困難（多為小型研究）：
+  - **看不到 hyoid bone**
+  - **頸前軟組織厚**：聲帶高度平均 28 mm（容易者約 18 mm）；hyoid 或 thyrohyoid membrane 高度 > 2.8 cm
+  - **Hyomental distance ratio 小**（頸部伸展 ÷ 中立）：病態肥胖者困難組 1–1.05，容易組 1.12–1.16
 - 更實用的是**先標出 cricothyroid membrane**，為 cricothyrotomy 做準備
 
-> 註：原書寫 pretracheal tissue「> 28 **cm**」，依常理應為 **28 mm（2.8 cm）**。原書的 hyomental distance「< 1 cm」也明顯小於一般使用的範圍，此處不列數值，使用前請查原始文獻。
+> 註：原書寫 pretracheal tissue「> 28 **cm**」，查其引用的綜論（[Osman & Sum 2016](https://doi.org/10.1186/s40560-016-0174-z)）為 **28 mm**，單位印錯。原書的 hyomental distance「< 1 cm」在該綜論中也找不到；綜論寫的是 **ratio 1–1.05**，沒有單位，原書應是誤引。
 
 ---
 
