@@ -291,6 +291,17 @@ format: "精讀筆記"
 | **Demeclocycline** | Tetracycline 衍生物，阻斷腎小管 ADH 作用；用於無法限水的慢性 SIADH；600–1,200 mg/day 分次；數天才達最大效果、效果不一；有腎毒性，要監測腎功能 |
 | **Vaptans**（vasopressin antagonists） | Conivaptan（IV）、tolvaptan（口服）；可讓 Na 上升約 6–7 mEq/L；昂貴，目前不常用 |
 
+### 補充：Chloride 異常（Little ICU Book 3e 第 34 章）
+
+正常 **96–106 mEq/L**；很少單獨出現，通常反映輸液或酸鹼問題。
+
+| | Hyperchloremia（> 106） | Hypochloremia（< 96） |
+|---|---|---|
+| **原因** | **0.9% saline 過多**（Cl 154）、腎小管功能異常、DKA 恢復期 | 嘔吐或 NG 引流、利尿劑、腎上腺功能不足、Bartter syndrome |
+| **酸鹼** | **Non-AG metabolic acidosis**（SID 下降） | **Metabolic alkalosis**（見 Ch33） |
+| **影響** | 與 AKI、多重器官衰竭相關；sepsis 中 > 110 與死亡率上升相關 | 多來自原發病因 |
+| **處置** | 限制 NS、改用 balanced crystalloid | 治療原因、補容積與 KCl |
+
 ---
 
 ### 五、A Final Word：眼見不一定為憑

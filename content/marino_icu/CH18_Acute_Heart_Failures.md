@@ -212,6 +212,38 @@ aliases: ["/marino_icu/ch18_acute_heart_failure(s)/"]
 | ≥ 30 | **5 mg/hr** 起；尿量未達 ≥ 100 mL/hr → 再 bolus 並加到 10 mg/hr；最多 40 mg/hr |
 | < 30 | **20 mg/hr** 起；尿量未達 ≥ 100 mL/hr → 再 bolus 並加到 40 mg/hr |
 
+#### 急性右心衰竭的處置（Little ICU Book 3e 第 19 章）
+
+5e 只談診斷，處置補在這裡。同時做五件事：
+
+| 步驟 | 做法 |
+|---|---|
+| **排除 tamponade** | 床邊超音波（見 S02） |
+| **治療原因** | PE → 抗凝、再灌流（Ch22）；RV infarction → 再灌流（Ch20）；sepsis（Ch17） |
+| **維持 sinus rhythm** | 積極處理心律不整 |
+| **調整 preload** | 見下 |
+| **維持灌流** | 見下 |
+
+**Preload**
+- RV 壁薄、順應性高，**怕容積過多**：擴大 → TR 加重、中隔推向 LV
+- 多數病人需要的是**利尿，不是輸液**；體液過多時，**低血壓也不是停利尿劑的理由**
+- 體液過多：利尿目標 3–5 L/天、CVP 8–12 mm Hg；無效考慮 CVVH 或 ultrafiltration
+- 確定容積不足才小量補，用超音波追蹤
+
+**灌流**（CI > 2.2 L/min/m²、MAP > 60–65 mm Hg）
+
+| 藥物 | 重點 |
+|---|---|
+| **Milrinone** | 肺血管擴張較強、心搏過速較少；要小心低血壓 |
+| **Dobutamine** | 臨床結果與 milrinone 相近 |
+| **Norepinephrine** | 低血壓時維持 RV 冠狀動脈灌流 |
+| **Vasopressin** | **肺血管收縮較少**，可能有助維持 GFR |
+| **吸入 epoprostenol 或 NO** | 有肺動脈高壓時加上，較不影響全身血壓 |
+
+- 插管與高 PEEP 會增加 RV afterload，誘導時容易崩潰（筆記補充，非原書內容）
+
+> 註：以 CVP 當目標是該書流程圖的做法，但 Ch11 指出 CVP 不能反映血容量；CVP 只當趨勢參考，要搭配超音波與尿量。
+
 #### 長期治療（Table 18.5 整理）
 
 - 證實能改善 **HFrEF** 長期預後、減少住院；HFpEF 也常使用（若可耐受）

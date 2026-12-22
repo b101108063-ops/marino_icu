@@ -187,6 +187,16 @@ Marino 延續第 9 章的論點，挑戰傳統教學：
 - 呼吸器病人要**提高 minute ventilation** 以排出多產生的 CO₂
 - 另有 4.2%、5% 製劑，但少用
 
+#### THAM（tromethamine，Little ICU Book 3e 補充）
+
+- 不產生 CO₂ 的替代鹼劑；矯正效果與 bicarbonate 相當，**高血鈉與 CO₂ 上升較少**
+
+> 0.3 M THAM（mL）= 體重（kg）× base deficit（mEq/L）× 1.1
+
+- 副作用：**低血糖、高血鉀、呼吸抑制**、外滲造成組織壞死
+- 經腎排除，**無尿或腎衰竭者避免**（筆記補充，非原書內容）
+- 與 bicarbonate 一樣，沒有改善預後的證據；取得也不易
+
 ---
 
 ### 六、Ketoacids 基本概念

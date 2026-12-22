@@ -6,14 +6,20 @@
 
 來源是 *Marino's The Little ICU Book* 第 3 版（Galvagno & Sing，2026）。它是另一本精簡版，不是 *The ICU Book* 6e，所以 5e 章節保留原編號，新內容用 **S 編號**。
 
-- **新增 4 章**：S01 Airway、S02 Bedside Echo、S03 ECMO、S04 TBI
-- **更新現有章節**：CH04、06、15、16、17、21、24、41、47、51（另在 CH45、CH46 加互相參照）
+- **新增 5 章**：S01 Airway、S02 Bedside Echo、S03 ECMO、S04 TBI、S05 Bradyarrhythmias
+- **更新現有章節**：CH04、05、06、11、13、15、16、17、18、21、24、29、32、35、39、41、44、47、51、53、54（另在 CH19、CH45、CH46 加互相參照）
 - **已查證的現行指引／公告**（網頁來源寫在各章）：
   - Andexanet alfa 美國停售：FDA 2025-12-18（CH47）
   - AHA 2025 ACLS 與 post-cardiac arrest care（CH21）
   - Surviving Sepsis Campaign 2026（CH04、CH17）
   - Bezlotoxumab 停產（CH41）
+  - SIR 2019 影像導引處置抗凝指引（CH05）
+  - BTS 2023 pleural disease（CH29）
+  - AHA 2025 bradycardia：atropine 1 mg（S05）
+  - SOFA-2，JAMA 2025（CH54）
 - **待人工核對**：
+  - CH05：ASRA 2025 的時間間隔來自多個整理來源交叉比對，沒有直接讀到指引全文
+  - CH53：atropine challenge 的判讀方向與原書相反，已加註
   - CH51：非休克 CIRCI 的 hydrocortisone 劑量，兩書差很多（60 vs 200–300 mg/day）
   - S01：hyomental distance 門檻（原書數值不合理，未採用）
   - S02：fractional shortening 男性下限

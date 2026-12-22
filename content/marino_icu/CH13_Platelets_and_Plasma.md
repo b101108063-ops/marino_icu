@@ -248,6 +248,21 @@ format: "精讀筆記"
 - 致命出血 → 補充血品，但通常止不住，且補血小板與凝血因子可能「**火上加油**」加重微血管血栓
 - 合併多重器官衰竭死亡率 **≥ 80%**
 
+**ISTH overt DIC score（Little ICU Book 3e Table 13.5）**
+
+前提：有會造成 DIC 的原發疾病。
+
+| 項目 | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| **血小板**（×10³/μL） | > 100 | 50–100 | < 50 | — |
+| **D-dimer** 等 fibrin marker | 正常 | — | 中度上升 | 明顯上升 |
+| **PT 延長**（秒） | < 3 | 3–6 | > 6 | — |
+| **Fibrinogen**（g/L） | > 1 | < 1 | — | — |
+
+- **≥ 5 分** = overt DIC，每天重算；< 5 分 1–2 天後再評估
+
+> 註：原書寫「> 5」，ISTH 原始定義是 **≥ 5**。
+
 #### TTP
 
 - 可治療，但**未治療 24–48 小時內可致死**
@@ -277,6 +292,7 @@ format: "精讀筆記"
 - 首選：**plasma exchange**（病人血漿分離丟棄，紅血球加健康供者血漿回輸）
 - 每次交換約 **1.5 倍**正常血漿量，**每天**做，直到**血小板連續 2 天正常**
 - 急性猛爆型未治療幾乎必死；**48 小時內**開始 plasma exchange，存活**可達 90%**
+- 併用藥物（Little ICU Book 3e）：**steroid、rituximab、caplacizumab**（多數 TTP 是自體免疫）
 
 #### HUS
 
@@ -301,6 +317,13 @@ format: "精讀筆記"
 - 感染相關：支持性照護 + 治療感染
 - **Atypical HUS**：**eculizumab**（抗 C5 單株抗體，阻斷補體活化的促血栓作用）可逆轉；無此藥時用 **plasma exchange**
 - 腎衰竭照常處理，需要時 RRT；atypical HUS 曾行**腎移植**
+
+#### HELLP（Little ICU Book 3e 補充）
+
+- **H**emolysis、**E**levated **L**iver enzymes、**L**ow **P**latelets；懷孕晚期或產後早期，屬 preeclampsia 譜系
+- 最常見症狀是**腹痛**
+- 與 DIC 區別：HELLP 的 **INR、aPTT 通常正常**
+- **產科急症**：有多重器官功能障礙時，不論週數都要**盡快生產**；產後以支持治療為主，不建議 steroid
 
 ---
 

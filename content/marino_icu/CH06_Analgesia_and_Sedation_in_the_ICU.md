@@ -339,6 +339,20 @@ format: "精讀筆記"
 2. **QT 延長 → torsades de pointes**（見 Ch19）：IV 使用約 3–4%；多發生在 **QTc > 500 ms** 或每日劑量 **> 35 mg**
 3. **Neuroleptic malignant syndrome**：特異體質反應，高燒、嚴重肌肉僵硬、橫紋肌溶解；ICU IV 使用有報告，沒發現可能致命（見 Ch43）
 
+#### Atypical antipsychotics（Little ICU Book 3e 補充）
+
+- 指引**不建議常規**用於預防或治療譫妄；可在其他鎮靜藥不適合時短期使用
+- 依受體特性選藥：
+
+| 藥物 | 特性 | 適合 |
+|---|---|---|
+| **Quetiapine** | H₁ 強、D₂ 弱 | 需要**鎮靜**、怕 EPS |
+| **Olanzapine** | H₁ 強、α₁ 較弱 | 需要鎮靜、怕姿勢性低血壓 |
+| **Risperidone** | D₂、α₁ 強 | 鎮靜較少；**低血壓、EPS** 較多 |
+| **Ziprasidone** | D₂ 強、α₁ 較弱 | 注意 **QT 延長** |
+
+- 都要追蹤 **QTc**；**出院或轉出前記得停**，避免變成長期用藥（筆記補充，非原書內容）
+
 ---
 
 ### 八、A Final Word：從 opioid 恐懼到 opioid 濫用，再回到恐懼

@@ -137,6 +137,7 @@ format: "精讀筆記"
 |---|---|---|
 | **Lactulose** | **口服/NG**：20–30 g（30–45 mL）q1h 直到排便 → 20 g（30 mL）q8h，調整到**每天 2–3 次軟便**；**保留灌腸**：200 g（300 mL）+ 700 mL 自來水，高位灌腸，Trendelenburg 姿勢保留 30–60 分鐘 | 被腸道乳酸菌代謝成短鏈脂肪酸，**酸化腸腔**消滅產 ammonia 細菌；腹瀉時減量或暫停 |
 | **Rifaximin** | **400 mg TID，至少 10 天** | 不吸收的廣效抗生素；單用有效，但通常與 lactulose 併用 |
+| **Polyethylene glycol**（Little ICU Book 3e 補充） | **4 L 腸道給，4 小時內** | Lactulose 的替代，用於明顯腦病變；大量液體，要先確認氣道安全 |
 | **CVVH** | 盡快開始（效果有時間依賴性） | 可降低 ammonia、改善 ALF 預後；**ALF 合併肝性腦病變時優於 lactulose 或 rifaximin**；適應症：① 持續少尿 ② **ammonia > 150 µmol/L** ③ **腦水腫**（不論 Cr） |
 
 #### 肝移植
