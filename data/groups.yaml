@@ -1,0 +1,18 @@
+# 首頁章節分組（依 weight 起訖）。只供瀏覽，不是原書的 Section 名稱。
+- { name: 血管通路, from: 1, to: 3 }
+- { name: 預防與鎮靜, from: 4, to: 6 }
+- { name: 監測, from: 7, to: 9 }
+- { name: 輸液與輸血, from: 10, to: 13 }
+- { name: 休克, from: 14, to: 17 }
+- { name: 心臟急症, from: 18, to: 21 }
+- { name: 肺部急症, from: 22, to: 24 }
+- { name: 氧氣與呼吸器, from: 25, to: 30 }
+- { name: 酸鹼, from: 31, to: 33 }
+- { name: 腎臟與電解質, from: 34, to: 38 }
+- { name: 腹部與泌尿, from: 39, to: 42 }
+- { name: 體溫與發燒, from: 43, to: 44 }
+- { name: 神經, from: 45, to: 47 }
+- { name: 營養與內分泌, from: 48, to: 51 }
+- { name: 中毒, from: 52, to: 53 }
+- { name: 附錄, from: 54, to: 54 }
+- { name: 補充章節, from: 55, to: 999 }

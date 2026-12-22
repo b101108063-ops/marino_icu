@@ -1,0 +1,3 @@
+{{- $c := .Params.chapter | default "" -}}
+{{- $c = replaceRE `^CH0*` "" $c -}}
+{{- replaceRE `^S0*` "S" $c -}}

@@ -1,0 +1,14 @@
+{{- $pages := where site.RegularPages.ByWeight "Params.chapter" "!=" nil -}}
+<nav class="index" aria-label="章節">
+{{ range $g := hugo.Data.groups -}}
+  {{ with where (where $pages "Weight" "ge" $g.from) "Weight" "le" $g.to }}
+  <section>
+    <h2>{{ $g.name }}</h2>
+    <ul>
+      {{ range . }}<li><a href="{{ .RelPermalink }}"><span class="num">{{ partial "num.html" . }}</span><span>{{ .Title }}</span></a></li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+{{- end }}
+</nav>

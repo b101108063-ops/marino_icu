@@ -135,3 +135,11 @@
 - 改正 CH12、18、26、28 的檔名與標題，所有標題對齊 5e 目錄
 - 補齊 front matter，source 從 4th 改為 5th Edition
 - 移除根目錄的舊 CH11–20、已 commit 的 `public/`、`.hugo_build.lock`、`layouts/tintinalli/`，並新增 `.gitignore`
+
+## 版面（2026-12 改版）
+
+- 樣式集中在 `assets/css/site.css`；共用外框在 `layouts/_default/baseof.html`
+- 首頁分組在 `data/groups.yaml`，依 `weight` 起訖；分組是瀏覽用，不是原書的 Section
+- 引用區塊依開頭文字自動套樣式：`本頁…` 來源說明、`**更新` 黃底、`⚠️` 紅底、`x = …` 公式、其他為一般註解
+- 第一欄標題為「關鍵…」的表格會套關鍵數值樣式
+- 含「（精讀筆記）」的 h2 不顯示，因為頁面標題已有章名

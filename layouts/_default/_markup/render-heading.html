@@ -1,0 +1,3 @@
+{{- if not (and (eq .Level 2) (in .PlainText "（精讀筆記）")) -}}
+<h{{ .Level }} id="{{ .Anchor }}">{{ .Text }}</h{{ .Level }}>
+{{- end -}}
