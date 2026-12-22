@@ -246,6 +246,15 @@ format: "精讀筆記"
 3. 口服或腸道攝取足夠時，**不要給每日 maintenance fluid**
 4. **注意每日 I/O**，正平衡及時矯正（需要時用利尿劑），避免常被忽略的 **fluid creep**
 
+#### De-resuscitation（Little ICU Book 3e 補充）
+
+休克穩定後，**主動移除**多餘液體。
+
+- **時機**：血行動力學穩定、不再需要補液、vasopressor 已停或極低劑量
+- **線索**：肺水腫、肋膜積液、周邊水腫、累積正平衡；VExUS 可協助評估靜脈鬱血（見 S02）
+- **做法**：利尿劑；無效時用 ultrafiltration
+- 過程中持續看灌流，惡化就停
+
 ---
 
 ### 五、A Final Word：排出液體很難

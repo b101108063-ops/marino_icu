@@ -22,7 +22,7 @@ format: "精讀筆記"
 - ***C. difficile***：最常見的醫療照護相關感染；危險因子：高齡、接觸醫療機構、**抗生素**；**PPI** 也增加風險
 - 表現：水瀉、低燒、輕度白血球上升；**fulminant CDI 3–5%**（低血壓、腹脹、**toxic megacolon**）
 - 診斷：**PCR（toxin B 基因）陰性 → 排除**；陽性只代表有產毒菌 → 再驗 **toxin ELISA**；**不要只憑 PCR 治療**
-- 治療：**PO vancomycin 125 mg QID 或 fidaxomicin 200 mg BID × 10 天**；fulminant：**vancomycin 500 mg q6h 腸道給 + metronidazole 500 mg IV q8h**；第 2 次復發：**糞便菌叢移植**（治癒率 80–100%）
+- 治療：**fidaxomicin 200 mg BID × 10 天（IDSA 首選）**，或 PO vancomycin 125 mg QID × 10 天；fulminant：**vancomycin 500 mg q6h 腸道給 + metronidazole 500 mg IV q8h**；第 2 次復發：**糞便菌叢移植**（治癒率 80–100%）
 - 益生菌：美國腸胃科醫學會**不建議**
 - **腸穿孔**：直立 CXR 膈下游離氣體（敏感度最高 85%）、CT 更敏感；術後游離氣體可持續 ≥ 1 週
 - 腸穿孔抗生素：無抗藥疑慮 → **piperacillin-tazobactam**；懷疑 ESBL → **meropenem**（septic shock 首選）、tigecycline、ceftazidime/avibactam；上消化道穿孔考慮 **echinocandin**
@@ -140,13 +140,19 @@ format: "精讀筆記"
 
 | 情境 | 建議 |
 |---|---|
-| **初次發作** | **Vancomycin 125 mg PO QID × 10 天**，或 **fidaxomicin 200 mg PO BID × 10 天** |
+| **初次發作** | **Fidaxomicin 200 mg PO BID × 10 天**（首選），或 **vancomycin 125 mg PO QID × 10 天**（可接受的替代；原書兩者並列） |
 | **Fulminant CDI** | **Vancomycin 500 mg q6h**（口服、NG 或灌腸）**+ metronidazole 500 mg IV q8h**；toxic megacolon 需手術時偏好 **subtotal colectomy** |
 | **第一次復發** | Vancomycin 125 mg PO QID × 10–14 天 → BID × 7 天 → qd × 7 天 → q2–3 天 × 2–8 週（tapered/pulsed）；或 **fidaxomicin 200 mg PO BID × 10 天**（僅限初次用 vancomycin 者） |
 | **第二次復發** | **糞便菌叢移植（FMT）** |
 
 - 發燒 24–48 小時內緩解，腹瀉 4–5 天改善，但**療程仍要 10 天**
 - 復發（多在 3 週內）：vancomycin 約 25%、fidaxomicin 約 13%
+
+> **更新（Little ICU Book 3e，依 IDSA/SHEA 指引）**：
+> - **初次與第一次復發都以 fidaxomicin 為首選**，主要好處是復發較少；vancomycin 是可接受的替代
+> - 復發時 fidaxomicin 可用延長間隔法：200 mg BID × 5 天 → 隔日一次 × 20 天
+> - Metronidazole 口服只在前兩者都沒有、且非嚴重時使用
+> - **Bezlotoxumab（Zinplava）已停產**（Merck，2025 年 1 月）。該書仍列為復發的輔助治療，**已不適用**
 
 **糞便菌叢移植（FMT）**
 - 約 5% 病人**多次復發**，最有效的治療是 FMT

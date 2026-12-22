@@ -1,6 +1,26 @@
 # Marino's The ICU Book 5e — 精讀筆記改寫進度
 
-最後更新：2026-12-14
+最後更新：2026-12-22
+
+## 補充：Little ICU Book 3e（2026）更新（2026-12-22）
+
+來源是 *Marino's The Little ICU Book* 第 3 版（Galvagno & Sing，2026）。它是另一本精簡版，不是 *The ICU Book* 6e，所以 5e 章節保留原編號，新內容用 **S 編號**。
+
+- **新增 5 章**：S01 Airway、S02 Bedside Echo、S03 ECMO、S04 TBI、S05 Bradyarrhythmias
+- **更新現有章節**：CH04、05、06、11、13、15、16、17、18、21、24、29、32、35、39、41、44、47、51、53、54（另在 CH19、CH45、CH46 加互相參照）
+- **已查證的現行指引／公告**（網頁來源寫在各章）：
+  - Andexanet alfa 美國停售：FDA 2025-12-18（CH47）
+  - AHA 2025 ACLS 與 post-cardiac arrest care（CH21）
+  - Surviving Sepsis Campaign 2026（CH04、CH17）
+  - Bezlotoxumab 停產（CH41）
+  - SIR 2019 影像導引處置抗凝指引（CH05）
+  - BTS 2023 pleural disease（CH29）
+  - AHA 2025 bradycardia：atropine 1 mg（S05）
+  - SOFA-2，JAMA 2025（CH54）
+- **已查證（2026-12-22）**：CH53 atropine challenge、S01 頸部超音波數值、S02 fractional shortening、S03 sweep gas、S05 pacing 模式；出處寫在各章註解
+- **待人工核對**：
+  - CH05：ASRA 2025 間隔為二手整理交叉比對；apixaban 拔管後給藥時間與 IV heparin 只有單一來源
+  - CH51：非休克 CIRCI 的 hydrocortisone 沒有指引劑量（60 mg/day 為專家提議）
 
 ## 🎉 專案完成（2026-12-14）
 

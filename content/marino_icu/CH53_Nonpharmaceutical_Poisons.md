@@ -11,7 +11,7 @@ format: "精讀筆記"
 
 > 本頁是依原書第 53 章整理的中文精讀筆記，不是原文翻譯；圖表編號（Figure/Table 53.x）供對照原書使用。
 
-**本章主軸**：非藥物毒物：**一氧化碳（CO）**、**氰化物**、**毒性醇類（ethylene glycol、methanol）**。比藥物過量少見，但沒認出來就可能致命。
+**本章主軸**：非藥物毒物：**一氧化碳（CO）**、**氰化物**、**毒性醇類（ethylene glycol、methanol）**，另補 **organophosphate**。比藥物過量少見，但沒認出來就可能致命。
 
 ## 導讀摘要
 
@@ -24,6 +24,8 @@ format: "精讀筆記"
 - 毒性醇類：**高 AG 代謝性酸中毒 + 高 osmolal gap**，沒有酒味
 - Ethylene glycol：**草酸鈣結晶尿**（約 50%，單水合針狀結晶較特異）、腎衰竭；methanol：**視覺障礙**、基底核病變
 - 治療：**fomepizole**（15 mg/kg → 10 mg/kg q12h），**pH < 7.1 或終端器官損傷 → 透析**；EG 加 thiamine + pyridoxine，methanol 加 **folinic acid**
+
+- **Organophosphate**（補充）：SLUDGE + 3B；**atropine 2–5 mg，每 3–5 分鐘加倍**到分泌物與喘鳴停止，並給 **pralidoxime**；插管**不用 succinylcholine**
 
 | 關鍵數值 | 內容 |
 |---|---|
@@ -293,7 +295,47 @@ format: "精讀筆記"
 
 ---
 
-### 四、A Final Word：重點回顧
+### 四、Organophosphate 與 carbamate（Little ICU Book 3e 補充）
+
+> 5e 沒有收錄，依 Little ICU Book 3e 第 51 章整理。
+
+- 來源：**殺蟲劑**、神經毒劑（sarin）；經腸胃道、皮膚、肺吸收
+- 機轉：抑制 **acetylcholinesterase** → ACh 堆積
+- Carbamate 抑制是**可逆**的，病程較短
+
+#### 臨床表現
+
+| 受體 | 表現 |
+|---|---|
+| **Muscarinic** | **SLUDGE**：流涎、流淚、尿失禁、腹瀉、腸胃絞痛、嘔吐；**3B**：**bronchorrhea、bronchospasm、bradycardia**（致命） |
+| **Nicotinic** | 肌束顫動、無力、**橫膈麻痺** |
+| **CNS** | 意識下降、seizure |
+
+- 瞳孔縮小是重要線索（筆記補充）
+- 臨床診斷；AChE 活性太慢，不要等
+- 不確定時：**atropine 1 mg IV 試驗**，若**沒有**出現心搏過速、瞳孔放大、口乾，支持中毒
+
+> 註：原書寫「出現抗膽鹼徵象支持診斷」，方向與常見教學相反。文獻寫法是給 1 mg 後**沒有**口乾、心率上升、瞳孔放大，支持診斷（[PMC6720043](https://pmc.ncbi.nlm.nih.gov/articles/PMC6720043/)）；給藥後 muscarinic 症狀**改善**也支持（Merck Manual）。
+>
+> 這個試驗證據很弱：唯一的小型研究（20 人，陽性 3 人）以心率上升定義陽性，陽性者 cholinesterase 反而較低（[PMC6785209](https://pmc.ncbi.nlm.nih.gov/articles/PMC6785209/)）。→ **臨床懷疑高就直接治療，不要靠它排除**。
+
+#### 處置（Table 51.5）
+
+1. **除污與防護**：脫衣、清洗皮膚，醫護戴手套與護具（筆記補充）；1 小時內服毒可給 activated charcoal 50 g；**不洗胃、不催吐**
+2. **Atropine 2–5 mg IV**，**每 3–5 分鐘劑量加倍**
+   - 終點是**分泌物與喘鳴消失**，不是瞳孔或心率
+   - 重症可能要 > 100 mg；之後每小時輸注累積劑量的 10–20%
+3. **Pralidoxime（2-PAM）30 mg/kg IV**，15–30 分鐘 → **8–10 mg/kg/hr**（最多 500 mg/hr）；**一定要與 atropine 併用**
+4. **Diazepam 10 mg IV**，治療 seizure 與躁動；**不用 phenytoin**
+5. **呼吸**：意識差或呼吸肌無力就插管
+   - 用 **rocuronium**，可能需要較高劑量
+   - **避免 succinylcholine**：同樣由 cholinesterase 代謝，麻痺會大幅延長
+   - 支氣管痙攣：ipratropium 0.5 mg 吸入
+6. Atropine 後仍心搏過慢 → epinephrine 輸注
+
+---
+
+### 五、A Final Word：重點回顧
 
 1. 依賴 **pulse oximetry** 偵測氧飽和下降，會**漏掉 CO 中毒**；要用多數檢驗室都有的 **8 波長 CO-oximeter** 驗 COHb
 2. 火災吸入者有**嚴重 lactic acidosis 或血行動力學不穩** → **經驗性治療氰化物中毒**

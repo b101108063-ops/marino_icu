@@ -20,7 +20,7 @@ format: "精讀筆記"
 - 血糖 > 180 才治療，目標 **140–180**；**前 24–48 小時積極退燒**；aspirin 325 mg 第 1 天開始（lytic 後等 24 小時）；LMWH 預防 DVT
 - **tPA 後症狀性 ICH** 6.4–8.8%：cryoprecipitate（或 fibrinogen concentrate）、TXA、會診神經外科
 - 腦水腫：不建議 ICP monitoring；惡化時用 **hypertonic saline**（優於 mannitol），目標 Na 145–155
-- **ICH**：首要是**阻止血腫擴大** → 立刻反轉抗栓藥（warfarin → **4F-PCC + vit K**；dabigatran → **idarucizumab**；Xa inhibitor → **andexanet**）；SBP **< 140**
+- **ICH**：首要是**阻止血腫擴大** → 立刻反轉抗栓藥（warfarin → **4F-PCC + vit K**；dabigatran → **idarucizumab**；Xa inhibitor → **4F-PCC**，andexanet 已在美國停售）；SBP **< 140**
 - **SAH**：SBP ≤ 140、**盡早處理動脈瘤（3 天內）**、**nimodipine 60 mg PO q4h × 3 週**預防 DCI；TXA 不建議
 - Final word：reperfusion therapy 真正受益的只佔 ischemic stroke 約 **0.8%**
 
@@ -215,12 +215,14 @@ format: "精讀筆記"
 |---|---|
 | **Warfarin** | **Vitamin K 10 mg IV** + **4F-PCC**：INR 2–4 → 25 U/kg；4–6 → 35 U/kg；> 6 → 50 U/kg |
 | **Dabigatran** | **Idarucizumab** 2.5 g IV bolus，15 分鐘內重複（共 5 g）；沒有時考慮高劑量 4F-PCC（50 IU/kg） |
-| **Apixaban、rivaroxaban** | **Andexanet alfa**（見 Table 47.5）；沒有時考慮高劑量 4F-PCC（50 IU/kg） |
+| **Apixaban、rivaroxaban** | **高劑量 4F-PCC（50 IU/kg）**；原書首選 **andexanet alfa** 已在美國停售（見下方更新） |
 | Unfractionated heparin | **Protamine 1 mg / 100 U** heparin（以最後一劑計） |
 | Enoxaparin | **Protamine 1 mg / 1 mg** enoxaparin（以最後一劑計）；效果不如對 UFH |
 | Aspirin、clopidogrel | **Desmopressin**，可重複一次 |
 
 > 註：原書 Table 47.4 把 idarucizumab 寫成「2.5 mg」，實際劑量單位為 **g**（2.5 g × 2 = 5 g）。Desmopressin 原書寫「3 μg/kg」，一般用於抗血小板相關出血的劑量是 **0.3 μg/kg**，原書數值應為漏了小數點。
+>
+> Little ICU Book 3e 沿用同樣的 3 μg/kg 錯誤（其第 14 章寫 0.3 μg/kg 才正確）；該書 Table 14.2 另把 idarucizumab 寫成「5 g × 2」，正確是 **2.5 g × 2**。
 
 **Warfarin**
 
@@ -234,12 +236,15 @@ format: "精讀筆記"
 
 **Factor Xa inhibitors**
 
+> **更新（2025-12）**：**andexanet alfa（Andexxa）已在美國停售**（2025-12-22 起），FDA 認為風險大於效益。上市後試驗 ANNEXA-I 中，血栓 **14.6% vs 6.9%**（一般治療），第 30 天血栓相關死亡 **2.5% vs 0.9%**。
+> → 實務以 **4F-PCC** 為主：原書建議 50 IU/kg，Little ICU Book 3e 列 **25–50 IU/kg**，edoxaban 50 IU/kg（可能只有部分反轉）。以下 andexanet 內容保留供對照原書，**不是現行建議**。
+> 來源：[FDA Safety Communication](https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa)。其他國家供應情形不同，請以院內藥局為準。
+
 - **Andexanet alfa**：假的 factor Xa，結合藥物但不具抗凝作用
 - 出血病人使用後約 10 分鐘 anti-Xa 活性下降 90%，約 12 小時止血完全恢復
 - ⚠️ 約 **10%** 發生 VTE
-- 沒有 andexanet 時：高劑量 4F-PCC（50 IU/kg）
 
-**Andexanet 劑量（Table 47.5）**
+**Andexanet 劑量（Table 47.5，美國已停售，僅供對照）**
 
 | 方案 | 條件 | 劑量 |
 |---|---|---|

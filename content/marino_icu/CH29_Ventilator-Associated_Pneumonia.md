@@ -240,7 +240,17 @@ aliases: ["/marino_icu/ch29_hemodynamic_monitoring/"]
 
 - Loculated 積液不好引流 → 可加放一根管子（最好 CT 導引）
 - 仍有問題 → 會診胸腔外科做 **VATS**（不開胸即可打散沾黏）
-- **肋膜腔內纖溶劑一般不建議**用於 complicated effusion 與 empyema
+- 5e 原書：肋膜腔內纖溶劑一般不建議用於 complicated effusion 與 empyema（**與現行指引不同，見下**）
+
+> **更新（BTS 2023）**：
+> - 胸管引流停止但仍有殘留積液 → **可考慮 tPA + DNase 併用**（conditional）
+> - 劑量：**tPA 10 mg + DNase 5 mg，各每日 2 次 × 3 天**；出血風險高者可減為 tPA 5 mg
+> - **不建議單用 tPA、單用 DNase 或 streptokinase**
+> - 引流先用 **≤ 14 Fr** 小管；手術優先選 VATS，但不建議一開始就以手術取代胸管
+> - pH ≤ 7.2 放胸管；7.2–7.4 加驗 LDH，> 900 IU/L 考慮引流
+> - 來源：[BTS Pleural Disease Guideline 2023](https://thorax.bmj.com/content/78/11/1143)
+>
+> Little ICU Book 3e 建議單用 tPA 4 mg，可重複一次；這與 BTS「不單用 tPA」**不一致**，此處以 BTS 為準。
 
 ---
 

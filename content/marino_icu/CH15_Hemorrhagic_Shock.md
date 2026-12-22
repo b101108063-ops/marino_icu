@@ -276,6 +276,31 @@ format: "精讀筆記"
 
 > 註：TEG 的「正常值」與「處置門檻」來自不同文獻，數字並不完全對應（例如 LY30 正常值寫 2.3–5.7%，但處置門檻是 > 3%）；另外 Figure 15.6 的復甦目標把 R、k 寫成「> 9 分鐘」、「> 2.5 分鐘」，依 Table 15.5 應為 **≤ 9 分鐘、≤ 2.5 分鐘**。實際以院內 TEG/ROTEM 流程為準。
 
+#### ROTEM（Little ICU Book 3e 第 14 章）
+
+與 TEG 原理相同，但**杯子不動、針旋轉**；用不同試劑分開看各段凝血：
+
+| Assay | 試劑 | 看什麼 |
+|---|---|---|
+| **INTEM** | Kaolin 或 ellagic acid | 內生性路徑（類似 aPTT） |
+| **EXTEM** | Tissue factor | 外生性路徑（類似 PT） |
+| **FIBTEM** | Cytochalasin（抑制血小板） | **Fibrinogen**；< 5 分鐘有結果（傳統 Clauss 法 30–60 分鐘） |
+| **APTEM** | Aprotinin（抑制纖溶） | 與 EXTEM 比較，確認**纖溶亢進** |
+| **HEPTEM** | Heparinase | 與 INTEM 比較，確認 **heparin 效應** |
+
+| 異常 | 處置 |
+|---|---|
+| CT > 74 秒 | FFP 或 PCC |
+| **FIBTEM CA10 < 7 mm** | Cryoprecipitate 或 fibrinogen concentrate |
+| **EXTEM CA10 < 40 mm** | 血小板 |
+| EXTEM ML > 15% 或 EXTEM CT > APTEM CT | Tranexamic acid |
+
+**限制**
+- 一般 TEG/ROTEM **看不出 aspirin、clopidogrel 或 von Willebrand factor 的影響**
+- 結果正常**不能排除** warfarin、LMWH 或 DOAC
+
+> 註：該書 Table 14.1 把輸血小板的 MCF 門檻寫成「**>** 71 mm」，方向應該相反（MCF 低才代表血塊弱），此處不採用。
+
 #### 復甦目標（Figure 15.6）
 
 | 面向 | 目標 |
